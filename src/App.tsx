@@ -1,8 +1,11 @@
+import { useEffect } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { BookOpen, GraduationCap, Home, Languages, Settings } from 'lucide-react'
 import { ErrorBoundary } from './components/common/ErrorBoundary'
 import { ThemeToggle } from './components/common/ThemeToggle'
 import { cn } from '@/lib/utils'
+import { useStorage } from '@/storage/useStorage'
+import { notifyAvailable, syncNotifyDecks } from '@/features/notify/bridge'
 
 const NAV_ITEMS = [
   { to: '/', label: '首頁', icon: Home, end: true },
@@ -11,7 +14,28 @@ const NAV_ITEMS = [
   { to: '/settings', label: '設定', icon: Settings, end: false },
 ] as const
 
+/**
+ * App 裡的單字通知抽的是牌組的副本（鬧鐘響時讀不到 IndexedDB），
+ * 打開 App 和切回 App 時各同步一次，上次改過的牌組就會跟上。
+ *
+ * 不在離開時同步：WebView 一進背景 JavaScript 就被暫停，讀 IndexedDB 的非同步工作
+ * 跑不完（BlueStacks 實測副本沒更新）。
+ */
+function useNotifyDeckSync() {
+  const storage = useStorage()
+  useEffect(() => {
+    if (!notifyAvailable()) return
+    void syncNotifyDecks(storage)
+    const onShow = () => {
+      if (document.visibilityState === 'visible') void syncNotifyDecks(storage)
+    }
+    document.addEventListener('visibilitychange', onShow)
+    return () => document.removeEventListener('visibilitychange', onShow)
+  }, [storage])
+}
+
 export default function App() {
+  useNotifyDeckSync()
   return (
     <div className="min-h-dvh bg-background text-foreground">
       {/* Header */}

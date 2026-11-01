@@ -2,12 +2,23 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!--
-      唯一的權限是 INTERNET，只用來在背景下載中文字型（沒打包進 APK，見
-      MainActivity）。沒有網路時改用系統字，其餘功能完全離線。不讀檔案、不碰通訊錄
-      或位置：匯入單字用的檔案選擇器走系統的 ACTION_GET_CONTENT，拿到的是使用者
-      當下挑的那一個檔，不需要儲存權限。
+      INTERNET 只用來在背景下載中文字型（沒打包進 APK，見 MainActivity），沒有網路時
+      改用系統字，其餘功能完全離線。不讀檔案、不碰通訊錄或位置：匯入單字用的檔案選擇器
+      走系統的 ACTION_GET_CONTENT，拿到的是使用者當下挑的那一個檔，不需要儲存權限。
     -->
     <uses-permission android:name="android.permission.INTERNET" />
+
+    <!--
+      單字通知（NotifyScheduler）：發通知、準時的鬧鐘、開機後把鬧鐘排回來。
+      USE_EXACT_ALARM 在 Android 13 以上安裝時就給；Android 12 沒有它，改用
+      SCHEDULE_EXACT_ALARM（在 12 上預設是允許的）。和 Routina Flow 同一套組合。
+    -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <application
         android:allowBackup="false"
@@ -46,6 +57,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- 單字通知的鬧鐘，以及開機、更新、改時間後重排。只收系統和自己的廣播 -->
+        <receiver
+            android:name=".NotifyReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
 
         <!-- 桌面小工具「每日單字」。只有系統和自己的 PendingIntent 會送來，不需要對外開放 -->
         <receiver

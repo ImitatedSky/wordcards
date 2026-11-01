@@ -137,4 +137,6 @@ dependencies {
     // 拉進整套 Compose 執行期只會讓 APK 白白變大
     implementation(libs.androidx.activity)
     implementation(libs.androidx.webkit)
+
+    testImplementation(libs.junit)
 }

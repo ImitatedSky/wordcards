@@ -1,9 +1,13 @@
 package com.routina.words
 
+import android.Manifest
 import android.annotation.SuppressLint
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
+import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import android.webkit.JavascriptInterface
 import android.webkit.ValueCallback
@@ -45,6 +49,19 @@ class MainActivity : ComponentActivity() {
             WebChromeClient.FileChooserParams.parseResult(result.resultCode, result.data)
         )
         filePathCallback = null
+    }
+
+    // 單字通知的權限（Android 13 以上要執行期詢問）。被拒絕到系統不再跳詢問時，改開通知設定頁
+    private val notificationPermission = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (!granted &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            !shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS)
+        ) {
+            openNotificationSettings()
+        }
+        notifyWebPermissionChanged()
     }
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -143,6 +160,10 @@ class MainActivity : ComponentActivity() {
         }
 
         webView.addJavascriptInterface(SpeechBridge(), BRIDGE_NAME)
+        webView.addJavascriptInterface(
+            NotifyBridge(applicationContext) { runOnUiThread { requestNotificationPermission() } },
+            NOTIFY_BRIDGE_NAME
+        )
         tts = TextToSpeech(this) { status ->
             ttsReady = status == TextToSpeech.SUCCESS
             if (ttsReady) {
@@ -197,6 +218,36 @@ class MainActivity : ComponentActivity() {
                 RemoteAssetPathHandler(File(cacheDir, "remote/$dir"), baseUrl + dir)
             )
         }
+    }
+
+    // 使用者可能剛從系統設定把通知打開或關掉回來，讓設定頁重新讀一次狀態
+    override fun onResume() {
+        super.onResume()
+        if (::webView.isInitialized) notifyWebPermissionChanged()
+    }
+
+    private fun requestNotificationPermission() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) {
+            notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            // 權限本身有，但通知被使用者在系統設定關掉了
+            openNotificationSettings()
+        }
+    }
+
+    private fun openNotificationSettings() {
+        runCatching {
+            startActivity(
+                Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                    .putExtra(Settings.EXTRA_APP_PACKAGE, packageName)
+            )
+        }
+    }
+
+    private fun notifyWebPermissionChanged() {
+        webView.evaluateJavascript("window.dispatchEvent(new Event('routina-notify-permission'))", null)
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -256,6 +307,7 @@ class MainActivity : ComponentActivity() {
         private const val BASE_PATH = "/wordcards/"
         private const val INDEX = "index.html"
         private const val BRIDGE_NAME = "RoutinaSpeech"
+        private const val NOTIFY_BRIDGE_NAME = "RoutinaNotify"
 
         private val SPEECH_SHIM = """
             (function () {

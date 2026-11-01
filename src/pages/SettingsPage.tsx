@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { useTheme } from 'next-themes'
-import { Monitor, Moon, Sun } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { Bell, ChevronRight, Monitor, Moon, Sun } from 'lucide-react'
+import { notifyAvailable } from '@/features/notify/bridge'
 import { TagManager } from '@/features/tags/TagManager'
 import { ConstructionBadge } from '@/components/common/ConstructionBadge'
 import {
@@ -120,6 +122,23 @@ export function SettingsPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-8 p-4 sm:p-6">
       <h1 className="text-2xl font-bold tracking-tight">設定</h1>
+
+      {/* 只在 Android App 裡出現：網頁分頁關掉就發不了通知 */}
+      {notifyAvailable() && (
+        <Link
+          to="/settings/notifications"
+          className="flex max-w-md items-center gap-3 rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/40"
+        >
+          <span className="flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
+            <Bell className="size-5" aria-hidden="true" />
+          </span>
+          <span className="flex-1">
+            <span className="block font-semibold">單字通知</span>
+            <span className="block text-sm text-muted-foreground">設定什麼時候、從哪個牌組發幾個單字</span>
+          </span>
+          <ChevronRight className="size-5 text-muted-foreground" aria-hidden="true" />
+        </Link>
+      )}
 
       <ThemeSection />
 
