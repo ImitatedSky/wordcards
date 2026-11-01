@@ -111,7 +111,8 @@ BlueStacks 上實測過：網路卡住時畫面會停好幾秒。
 1. 讓建置流程把檔案產生到 `public/<某目錄>/`（可參考 `tools/build-fonts.mjs`，掛在 `prebuild`），
    並把產物加進 `.gitignore`。
 2. 在 `remote_assets.json` 的 `dirs` 加一行 `"<某目錄>/"`。
-3. 先把網站部署上去，再發 APK：App 抓的是網站上**現在**的檔案。
+3. 打版本 tag 發版：網站和 APK 由同一個 tag 一起發（見下方「發版」），網站部署比 APK 建置快，
+   使用者裝到新 APK 時，網站上早就有它要抓的檔案。
 
 ### 規矩（照抄這套機制時一定要守）
 
@@ -125,3 +126,15 @@ BlueStacks 上實測過：網路卡住時畫面會停好幾秒。
   只有 `fonts/files/` 在遠端。`<link>` 會擋住畫面渲染；CSS 如果也要走網路，
   網路不穩時畫面就會卡住。
 - 這些檔存在 `cacheDir`，系統空間不足時可能被清掉，清掉就重新抓一次。
+
+## 發版
+
+網頁版和 Android 版一律用同一個 tag 一起發，平常推 master 不會部署任何東西。
+
+1. 改 `android/app/build.gradle.kts` 的 `versionName`（並把 `versionCode` 加一），commit 並推上 master。
+2. 打 tag 並推上去：`git tag v<versionName>`、`git push origin v<versionName>`。
+3. 這個 tag 會同時觸發兩個 workflow：
+   - `deploy.yml`：建置網頁並部署到 GitHub Pages。
+   - `android.yml`：檢查 tag 是否等於 `versionName`，再建置簽章 APK 並發 GitHub Release。
+
+tag 和 `versionName` 不一致時，兩個 workflow 都會在第一步停下來，網頁和 APK 都不會發。

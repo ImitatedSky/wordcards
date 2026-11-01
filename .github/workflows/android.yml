@@ -1,7 +1,7 @@
 name: Build APK
 
-# 只在推送版本標籤時跑。平常 push master 只會觸發 deploy.yml（網頁版），
-# 這兩條線互不干擾，日常開發的節奏不受影響。
+# 只在推送版本標籤時跑。deploy.yml（網頁版）也是同一個觸發條件，
+# 所以一個 tag 會同時發出網頁和 APK，兩邊永遠是同一個版本。
 on:
   push:
     tags: ['v*']

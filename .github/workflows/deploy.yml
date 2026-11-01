@@ -1,8 +1,10 @@
 name: Deploy to GitHub Pages
 
+# 跟 android.yml 一樣只在推版本標籤時跑：網頁和手機版永遠是同一個版本一起發。
+# 平常推 master 只是存檔，網站不會變。
 on:
   push:
-    branches: [master]
+    tags: ['v*']
   workflow_dispatch:
 
 permissions:
@@ -17,6 +19,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # 跟 android.yml 同一道檢查：版號不對時兩邊都不發，
+      # 不會出現網頁已經更新、手機版卻沒出來的情況
+      - name: Check the tag matches versionName
+        if: github.ref_type == 'tag'
+        run: |
+          VN=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' android/app/build.gradle.kts | head -1)
+          if [ "$GITHUB_REF_NAME" != "v$VN" ]; then
+            echo "::error::tag $GITHUB_REF_NAME does not match versionName $VN (expected v$VN)"
+            exit 1
+          fi
 
       - uses: actions/setup-node@v4
         with:
