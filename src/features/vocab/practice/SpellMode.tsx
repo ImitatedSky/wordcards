@@ -1,9 +1,11 @@
 import { useState } from 'react'
-import { ArrowRight, Check } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import type { Card } from '@/types/deck'
 import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
 import { cn } from '@/lib/utils'
 import { headwordOf } from '@/utils/headword'
+import { ChoiceButton } from './ChoiceButton'
 import type { FlipResult } from './usePracticeSession'
 
 type Props = {
@@ -58,13 +60,13 @@ export function SpellMode({ card, choices, correctIndex, phase, onSubmit, onNext
   }
 
   return (
-    <div className="mx-auto max-w-xl space-y-6">
-      <div className="flex min-h-40 flex-col items-center justify-center gap-3 rounded-2xl border border-border bg-card p-8 text-center shadow-md">
-        <span className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
+    <div className="space-y-6">
+      <div className="flex min-h-32 flex-col items-center justify-center gap-3 text-center">
+        <span className="text-sm text-muted-foreground">
           {stage === 'type' && !revealed ? '照著灰字打出單字' : '這個單字的意思是？'}
         </span>
         {/* 灰字是提示，打對的字母變深、打錯的變紅 */}
-        <span lang="en" aria-hidden="true" className="font-heading text-3xl font-bold tracking-wide">
+        <span lang="en" aria-hidden="true" className="text-3xl font-bold tracking-wide">
           {[...target].map((ch, i) => {
             const t = typed[i]
             const done = stage === 'choose' || revealed
@@ -76,7 +78,7 @@ export function SpellMode({ card, choices, correctIndex, phase, onSubmit, onNext
                     ? 'text-foreground'
                     : t != null
                       ? 'text-destructive'
-                      : 'text-muted-foreground/35',
+                      : 'text-muted-foreground/50',
                 )}
               >
                 {ch}
@@ -85,7 +87,7 @@ export function SpellMode({ card, choices, correctIndex, phase, onSubmit, onNext
           })}
         </span>
         {stage === 'type' && !revealed && (
-          <input
+          <Input
             type="text"
             value={typed}
             onChange={(e) => handleType(e.target.value)}
@@ -97,7 +99,7 @@ export function SpellMode({ card, choices, correctIndex, phase, onSubmit, onNext
             autoCorrect="off"
             spellCheck={false}
             lang="en"
-            className="mt-1 w-full max-w-xs rounded-lg border border-border bg-background px-3 py-2 text-center text-lg outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="text-center"
           />
         )}
         {wrongPick != null && stage === 'type' && !revealed && (
@@ -108,41 +110,27 @@ export function SpellMode({ card, choices, correctIndex, phase, onSubmit, onNext
       </div>
 
       {(stage === 'choose' || revealed) && (
-        <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-          {order.map((i) => {
-            const isCorrect = i === correctIndex
-            return (
-              <li key={i}>
-                <button
-                  type="button"
-                  disabled={revealed}
-                  onClick={() => handlePick(i)}
-                  className={cn(
-                    'flex w-full min-h-12 items-center justify-between gap-2 rounded-xl border border-border bg-card px-4 py-3 text-left text-sm font-medium shadow-sm transition-all',
-                    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                    !revealed &&
-                      'hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md active:translate-y-0 active:scale-[0.99]',
-                    revealed && isCorrect && 'border-success bg-success/10 text-success animate-in zoom-in-95',
-                    revealed && !isCorrect && 'opacity-50',
-                  )}
-                >
-                  <span>{choices[i]}</span>
-                  {revealed && isCorrect && <Check className="size-5 shrink-0" aria-label="正確答案" />}
-                </button>
-              </li>
-            )
-          })}
+        <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {order.map((i) => (
+            <li key={i}>
+              <ChoiceButton
+                disabled={revealed}
+                onClick={() => handlePick(i)}
+                state={!revealed ? undefined : i === correctIndex ? 'correct' : 'dim'}
+              >
+                {choices[i]}
+              </ChoiceButton>
+            </li>
+          ))}
         </ul>
       )}
 
       {revealed && (
-        <div className="flex justify-center animate-in fade-in slide-in-from-bottom-2">
-          {/* 自動聚焦，打字的人按 Enter 就能到下一題 */}
-          <Button type="button" size="lg" onClick={onNext} autoFocus className="min-w-36">
-            下一題
-            <ArrowRight data-icon="inline-end" aria-hidden="true" />
-          </Button>
-        </div>
+        // 自動聚焦，打字的人按 Enter 就能到下一題
+        <Button type="button" size="lg" onClick={onNext} autoFocus className="w-full">
+          下一題
+          <ArrowRight data-icon="inline-end" aria-hidden="true" />
+        </Button>
       )}
     </div>
   )

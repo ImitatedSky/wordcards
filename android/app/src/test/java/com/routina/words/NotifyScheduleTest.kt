@@ -60,4 +60,21 @@ class NotifyScheduleTest {
         val r = rule(NotifyTiming.Daily(LocalTime.of(3, 0)), days = emptySet())
         assertNull(NotifySchedule.nextFire(r, at(2, 1)))
     }
+
+    @Test
+    fun todayOffsetStaysAtTheStartForADailyRule() {
+        assertEquals(0, NotifySchedule.todayOffset(NotifyTiming.Daily(LocalTime.of(8, 0)), hour = 20, count = 2, size = 10))
+    }
+
+    @Test
+    fun todayOffsetMovesOnWithEachFiringAndWrapsAround() {
+        val every2 = NotifyTiming.Interval(everyHours = 2, fromHour = 8, toHour = 22)
+        assertEquals(0, NotifySchedule.todayOffset(every2, hour = 8, count = 3, size = 10))
+        assertEquals(3, NotifySchedule.todayOffset(every2, hour = 10, count = 3, size = 10))
+        // 第 5 次：12 個字過去了，繞回第 2 個
+        assertEquals(2, NotifySchedule.todayOffset(every2, hour = 16, count = 3, size = 10))
+        // 試發可能在時間窗之前，當成第一次
+        assertEquals(0, NotifySchedule.todayOffset(every2, hour = 3, count = 3, size = 10))
+        assertEquals(0, NotifySchedule.todayOffset(every2, hour = 10, count = 3, size = 0))
+    }
 }

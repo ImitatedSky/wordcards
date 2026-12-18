@@ -19,9 +19,9 @@ export function FavoriteStarButtons({ tags, onToggle }: Props) {
         aria-pressed={isFavorite}
         onClick={() => onToggle(BUILTIN_FAVORITE_ID)}
         className={cn(
-          'flex size-9 items-center justify-center rounded-lg transition-colors pointer-coarse:size-11',
-          'hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-          isFavorite ? 'text-destructive' : 'text-muted-foreground/60 hover:text-muted-foreground',
+          'flex size-11 items-center justify-center rounded-lg transition-colors',
+          'hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+          isFavorite ? 'text-destructive' : 'text-muted-foreground hover:text-foreground',
         )}
       >
         <Heart className="size-4.5 transition-transform active:scale-90" fill={isFavorite ? 'currentColor' : 'none'} aria-hidden="true" />
@@ -32,9 +32,9 @@ export function FavoriteStarButtons({ tags, onToggle }: Props) {
         aria-pressed={isStar}
         onClick={() => onToggle(BUILTIN_STAR_ID)}
         className={cn(
-          'flex size-9 items-center justify-center rounded-lg transition-colors pointer-coarse:size-11',
-          'hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-          isStar ? 'text-chart-3' : 'text-muted-foreground/60 hover:text-muted-foreground',
+          'flex size-11 items-center justify-center rounded-lg transition-colors',
+          'hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+          isStar ? 'text-star' : 'text-muted-foreground hover:text-foreground',
         )}
       >
         <Star className="size-4.5 transition-transform active:scale-90" fill={isStar ? 'currentColor' : 'none'} aria-hidden="true" />

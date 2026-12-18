@@ -5,7 +5,7 @@ export function PracticePage() {
   const { id } = useParams()
   if (!id) return <p>缺少牌組 id。</p>
   return (
-    <div className="mx-auto max-w-4xl p-4 sm:p-6">
+    <div className="mx-auto max-w-2xl p-4 sm:p-6">
       <PracticeSession deckId={id} />
     </div>
   )

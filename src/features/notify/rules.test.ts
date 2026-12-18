@@ -40,4 +40,10 @@ describe('ruleProblem', () => {
     ).toBe('開始時間要早於結束時間')
     expect(ruleProblem(newRule(['d']))).toBeNull()
   })
+
+  it('daily words need no deck', () => {
+    expect(ruleProblem({ ...newRule([]), content: 'today' })).toBeNull()
+    expect(ruleProblem({ ...newRule([]), content: 'weak' })).toBe('至少選一個牌組')
+    expect(ruleProblem({ ...newRule([]), content: 'today', days: [] })).toBe('至少選一天')
+  })
 })

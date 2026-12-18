@@ -45,7 +45,7 @@ describe('WordCardDialog display prefs', () => {
     renderDialog()
     const dialog = screen.getByRole('dialog', { name: '單字卡：Circumscribe' })
     expect(dialog.className).toContain('max-w-sm')
-    expect(screen.getByRole('heading', { name: 'Circumscribe (v.)' }).className).toContain('text-2xl')
+    expect(screen.getByRole('heading', { name: 'Circumscribe' }).className).toContain('text-2xl')
   })
 
   it('applies the configured size and font level', () => {
@@ -53,6 +53,6 @@ describe('WordCardDialog display prefs', () => {
     renderDialog()
     const dialog = screen.getByRole('dialog', { name: '單字卡：Circumscribe' })
     expect(dialog.className).toContain('max-w-2xl')
-    expect(screen.getByRole('heading', { name: 'Circumscribe (v.)' }).className).toContain('text-4xl')
+    expect(screen.getByRole('heading', { name: 'Circumscribe' }).className).toContain('text-4xl')
   })
 })

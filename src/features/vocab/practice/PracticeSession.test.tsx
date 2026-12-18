@@ -104,7 +104,7 @@ describe('PracticeSession', () => {
     expect(screen.getByRole('radiogroup', { name: '模式比例' })).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: '100%' })) // practice all 4
     await user.click(screen.getByRole('radio', { name: '50%' }))
-    expect(screen.getByText('翻牌 (自評) 前 2 題 → 選擇題 後 2 題')).toBeInTheDocument()
+    expect(screen.getByText('翻牌 前 2 題 → 選擇題 後 2 題')).toBeInTheDocument()
 
     const shuffle = screen.getByLabelText('隨機出題') as HTMLInputElement
     if (shuffle.checked) await user.click(shuffle)
@@ -165,7 +165,7 @@ describe('PracticeSession', () => {
     expect(await screen.findByRole('heading', { name: '本次結果' })).toBeInTheDocument()
     expect(screen.getByText('1 / 1')).toBeInTheDocument()
     // every practiced word is listed with its verdict
-    expect(screen.getByText(/本次練習的單字/)).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: '本次練習單字' })).toBeInTheDocument()
     expect(screen.getByText('f0')).toBeInTheDocument()
     expect(screen.getByText('b0')).toBeInTheDocument()
     // clicking a listed word opens its full flashcard

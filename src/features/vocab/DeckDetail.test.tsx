@@ -76,9 +76,12 @@ describe('DeckDetail', () => {
     await user.type(screen.getByLabelText('正面'), 'x')
     await user.type(screen.getByLabelText('背面'), 'y')
     await user.click(screen.getByRole('button', { name: '儲存' }))
-    await screen.findByText('x')
+    // 刪除在單字卡裡，而且要再確認一次
+    await user.click(await screen.findByRole('button', { name: /^x/ }))
     await user.click(screen.getByRole('button', { name: '刪除' }))
-    expect(screen.queryByText('x')).not.toBeInTheDocument()
+    expect(screen.getByRole('dialog', { name: '刪除單字確認' })).toHaveTextContent(/無法復原/)
+    await user.click(screen.getByRole('button', { name: '刪除' }))
+    expect(await screen.findByText('這個牌組還沒有單字。')).toBeInTheDocument()
   })
 
   it('disables Start Practice when the deck has no cards', async () => {
@@ -111,13 +114,53 @@ describe('DeckDetail', () => {
     renderIt(storage, id)
     await screen.findByText('hello')
 
-    await user.click(screen.getByRole('button', { name: 'hello' }))
+    await user.click(screen.getByRole('button', { name: /^hello/ }))
     const dialog = screen.getByRole('dialog', { name: '單字卡：hello' })
     expect(dialog).toHaveTextContent('你好')
     expect(dialog).toHaveTextContent('【精準字義】打招呼')
 
     await user.click(screen.getByRole('button', { name: '關閉單字卡' }))
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+  })
+
+  it('cancelling the delete confirmation keeps the card', async () => {
+    const user = userEvent.setup()
+    const id = await seedDeckWithCard(storage)
+    renderIt(storage, id)
+    await user.click(await screen.findByRole('button', { name: /^hello/ }))
+    await user.click(screen.getByRole('button', { name: '刪除' }))
+    await user.click(screen.getByRole('button', { name: '取消' }))
+    // 取消後回到單字卡，卡片還在
+    expect(screen.queryByRole('dialog', { name: '刪除單字確認' })).not.toBeInTheDocument()
+    expect(screen.getByRole('dialog', { name: '單字卡：hello' })).toBeInTheDocument()
+    expect((await storage.getDeck(id))?.cards).toHaveLength(1)
+  })
+
+  it('search filters by front or back, and the list grows 60 at a time', async () => {
+    const user = userEvent.setup()
+    const d = newDeck({ name: 'Big' })
+    d.cards = Array.from({ length: 130 }, (_, i) => ({
+      id: `c${i}`,
+      front: `word${i}`,
+      back: i === 129 ? '最後一個' : `意思${i}`,
+      tags: [],
+      stats: { correctCount: 0, incorrectCount: 0, lastReviewedAt: null },
+    }))
+    await storage.saveDeck(d)
+    renderIt(storage, d.id)
+    await screen.findByText('word0')
+    expect(screen.getAllByRole('listitem')).toHaveLength(60)
+
+    await user.click(screen.getByRole('button', { name: '顯示更多' }))
+    expect(screen.getAllByRole('listitem')).toHaveLength(120)
+
+    await user.type(screen.getByLabelText('搜尋單字'), '最後')
+    expect(screen.getAllByRole('listitem')).toHaveLength(1)
+    expect(screen.getByText('word129')).toBeInTheDocument()
+
+    // 搜尋字變了就回到 60 筆
+    await user.clear(screen.getByLabelText('搜尋單字'))
+    expect(screen.getAllByRole('listitem')).toHaveLength(60)
   })
 
   it('grid view shows card blocks with working edit, delete, and open actions', async () => {
@@ -132,14 +175,15 @@ describe('DeckDetail', () => {
     // block click opens the dialog
     await user.click(screen.getByRole('button', { name: '查看單字卡 hello' }))
     expect(screen.getByRole('dialog', { name: '單字卡：hello' })).toBeInTheDocument()
-    await user.click(screen.getByRole('button', { name: '關閉單字卡' }))
 
     // edit opens the editor prefilled
     await user.click(screen.getByRole('button', { name: '編輯' }))
     expect(screen.getByLabelText('正面')).toHaveValue('hello')
     await user.click(screen.getByRole('button', { name: '取消' }))
 
-    // delete removes the block
+    // delete (inside the card dialog, then confirm) removes the block
+    await user.click(await screen.findByRole('button', { name: '查看單字卡 hello' }))
+    await user.click(screen.getByRole('button', { name: '刪除' }))
     await user.click(screen.getByRole('button', { name: '刪除' }))
     expect(await screen.findByText('這個牌組還沒有單字。')).toBeInTheDocument()
   })

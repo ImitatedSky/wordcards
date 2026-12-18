@@ -33,7 +33,12 @@ export function notifyAvailable(): boolean {
 export function loadRules(): NotifyRule[] {
   try {
     const parsed: unknown = JSON.parse(window.RoutinaNotify?.getRules() ?? '[]')
-    return Array.isArray(parsed) ? (parsed as NotifyRule[]) : []
+    if (!Array.isArray(parsed)) return []
+    // 舊規則沒有 content，看不懂的值也一律當隨機
+    return (parsed as NotifyRule[]).map((r) => ({
+      ...r,
+      content: r.content === 'today' || r.content === 'weak' ? r.content : 'random',
+    }))
   } catch {
     return []
   }
@@ -55,10 +60,19 @@ export function sendTest(ruleId: string): TestResult {
   return (window.RoutinaNotify?.sendTest(ruleId) ?? 'missing') as TestResult
 }
 
-/** 只帶通知會用到的欄位：{ deckId: { name, cards: [[front, back], ...] } } */
+/**
+ * 只帶通知會用到的欄位：{ deckId: { name, cards: [[front, back, 常錯], ...] } }
+ * 第三格是 1 代表答錯比答對多，「常錯」通知只抽這些。
+ */
 export function buildDeckSnapshot(decks: Deck[]) {
   return Object.fromEntries(
-    decks.map((d) => [d.id, { name: d.name, cards: d.cards.map((c) => [c.front, c.back]) }]),
+    decks.map((d) => [
+      d.id,
+      {
+        name: d.name,
+        cards: d.cards.map((c) => [c.front, c.back, c.stats.incorrectCount > c.stats.correctCount ? 1 : 0]),
+      },
+    ]),
   )
 }
 
@@ -69,7 +83,8 @@ export function buildDeckSnapshot(decks: Deck[]) {
 export async function syncNotifyDecks(storage: IStorage) {
   const bridge = window.RoutinaNotify
   if (!bridge) return
-  const ids = [...new Set(loadRules().flatMap((r) => r.deckIds))]
+  // 每日單字不看牌組；它留著 deckIds 只是為了改回別種內容時不用重選
+  const ids = [...new Set(loadRules().filter((r) => r.content !== 'today').flatMap((r) => r.deckIds))]
   const decks = (await Promise.all(ids.map((id) => storage.getDeck(id)))).filter(
     (d): d is Deck => d != null,
   )

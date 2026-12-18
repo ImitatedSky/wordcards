@@ -12,7 +12,7 @@ function renderIt(onSubmit = vi.fn(), phase: 'prompting' | 'revealed' = 'prompti
 }
 
 function dragCard(dx: number, dy: number) {
-  const surface = screen.getByText('Circumscribe (v.)').closest('.touch-none')!
+  const surface = screen.getByText('Circumscribe').closest('.touch-none')!
   fireEvent.pointerDown(surface, { clientX: 200, clientY: 200, pointerId: 1 })
   fireEvent.pointerMove(surface, { clientX: 200 + dx, clientY: 200 + dy, pointerId: 1 })
   fireEvent.pointerUp(surface, { pointerId: 1 })

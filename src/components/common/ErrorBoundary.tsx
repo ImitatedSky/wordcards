@@ -1,4 +1,5 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react'
+import { Button } from '@/components/ui/button'
 
 type Props = { children: ReactNode }
 type State = { error: Error | null }
@@ -24,17 +25,13 @@ export class ErrorBoundary extends Component<Props, State> {
       return (
         <div className="min-h-[40vh] flex items-center justify-center p-6">
           <div className="max-w-md text-center">
-            <h2 className="text-2xl font-semibold text-slate-800 mb-3">發生錯誤</h2>
-            <p className="text-sm text-slate-600 mb-4 font-mono break-words">
+            <h2 className="mb-3 text-xl font-bold">發生錯誤</h2>
+            <p className="mb-4 break-words text-sm text-muted-foreground">
               {this.state.error.message}
             </p>
-            <button
-              type="button"
-              onClick={this.handleReset}
-              className="px-4 py-2 rounded bg-slate-800 text-white text-sm"
-            >
+            <Button type="button" onClick={this.handleReset}>
               重試
-            </button>
+            </Button>
           </div>
         </div>
       )

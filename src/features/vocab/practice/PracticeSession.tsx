@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { ArrowLeftRight, Keyboard, Layers, ListChecks, Percent, Play, Shuffle, Tag as TagIcon, TextCursorInput, X } from 'lucide-react'
+import { Play, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { BackLink } from '@/components/common/BackLink'
 import { cn } from '@/lib/utils'
 import { useTags } from '@/features/tags/hooks'
 import { useDecks } from '../hooks'
@@ -35,11 +36,11 @@ type Phase =
 // Adding a future mode = one more entry here; the ratio UI covers two modes,
 // three or more split into equal consecutive segments.
 const MODE_META = [
-  { value: 'flip', label: '翻牌 (自評)', desc: '看正面回想意思，自評會不會', icon: Layers },
-  { value: 'multiple_choice', label: '選擇題', desc: '四選一，即時對答案', icon: ListChecks },
-  { value: 'cloze', label: '例句填空', desc: '例句挖空，選出正確單字（無例句的字自動改出選擇題）', icon: TextCursorInput },
-  { value: 'match', label: '配對', desc: '左英文右中文，一次 3~5 對點選配對', icon: ArrowLeftRight },
-  { value: 'spell', label: '拼字選義', desc: '照著灰字打出單字，再選中文意思；選錯要重打再選', icon: Keyboard },
+  { value: 'flip', label: '翻牌' },
+  { value: 'multiple_choice', label: '選擇題' },
+  { value: 'cloze', label: '例句填空' },
+  { value: 'match', label: '配對' },
+  { value: 'spell', label: '拼字選義' },
 ] as const
 
 const RATIO_OPTIONS = [25, 50, 75] as const
@@ -83,211 +84,193 @@ export function PracticeSession({ deckId }: Props) {
       setSelectedTagIds((ids) => (ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id]))
     }
 
+    const legendClass = 'mb-2 text-sm font-medium text-muted-foreground'
+    // 色塊按鈕：沒選是色塊，選中是實心主色
+    const tileClass = (checked: boolean) =>
+      cn(
+        'font-medium transition-colors',
+        checked ? 'bg-primary text-primary-foreground' : 'bg-secondary hover:bg-accent',
+      )
+
     return (
-      <div className="mx-auto max-w-md space-y-5">
+      <div className="space-y-6">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight">練習設定</h1>
-          <p className="mt-0.5 text-sm text-muted-foreground tabular-nums">
-            已選 {selectedDecks.length} 副牌組 · 共 {totalCards} 張單字卡
-          </p>
+          <BackLink to={`/vocab/${deckId}`}>{decks.find((d) => d.id === deckId)?.name ?? '牌組'}</BackLink>
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <h1 className="text-xl font-bold">練習設定</h1>
+              <p className="mt-1 text-sm text-muted-foreground tabular-nums">
+                已選 {selectedDecks.length} 副牌組 · 共 {totalCards} 張單字卡
+              </p>
+            </div>
+            <Button
+              type="button"
+              disabled={totalCards === 0 || selectedModes.length === 0}
+              onClick={() =>
+                setPhase({
+                  kind: 'running',
+                  deckIds: selectedIds,
+                  modes: selectedModes,
+                  modeRatio: ratioPct / 100,
+                  shuffle,
+                  limit: resolveSessionLimit(size, totalCards),
+                  tagIds: selectedTagIds,
+                })
+              }
+              className="h-11 shrink-0"
+            >
+              <Play data-icon="inline-start" aria-hidden="true" />
+              開始
+            </Button>
+          </div>
         </div>
 
-        <fieldset className="space-y-2">
-          <legend className="mb-2 text-sm font-medium">牌組（可複選）</legend>
-          {loading ? (
-            <div className="h-12 animate-pulse rounded-xl bg-muted" aria-hidden="true" />
-          ) : (
-            <ul className="max-h-56 space-y-2 overflow-y-auto">
-              {decks.map((d) => {
-                const checked = selectedIds.includes(d.id)
-                return (
-                  <li key={d.id}>
-                    <label
-                      className={cn(
-                        'flex min-h-11 cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-2.5 transition-all',
-                        'has-focus-visible:ring-2 has-focus-visible:ring-ring',
-                        checked
-                          ? 'border-primary bg-primary/5'
-                          : 'border-border bg-card hover:border-primary/40',
-                      )}
+        <fieldset>
+          <legend className={legendClass}>模式</legend>
+          <div className="grid grid-cols-2 gap-2">
+            {MODE_META.map(({ value, label }) => {
+              const order = selectedModes.indexOf(value)
+              const checked = order >= 0
+              return (
+                <label
+                  key={value}
+                  className={cn(
+                    'flex min-h-14 cursor-pointer items-center justify-between gap-2 rounded-xl px-4',
+                    'has-focus-visible:ring-2 has-focus-visible:ring-ring',
+                    tileClass(checked),
+                  )}
+                >
+                  <input
+                    type="checkbox"
+                    aria-label={label}
+                    checked={checked}
+                    onChange={() => toggleMode(value)}
+                    className="sr-only"
+                  />
+                  {label}
+                  {checked && selectedModes.length > 1 && (
+                    <span
+                      className="flex size-6 shrink-0 items-center justify-center rounded-full bg-primary-foreground text-xs font-bold text-primary"
+                      aria-label={`第 ${order + 1} 順位`}
                     >
-                      <input
-                        type="checkbox"
-                        checked={checked}
-                        onChange={() => toggleDeck(d.id)}
-                        aria-label={`牌組 ${d.name}`}
-                        className="size-4 accent-[var(--primary)]"
-                      />
-                      <span className={cn('flex-1 truncate text-sm font-medium', checked && 'text-primary')}>
-                        {d.name}
-                      </span>
-                      <span className="shrink-0 text-xs text-muted-foreground tabular-nums">
-                        {d.cards.length} 張
-                      </span>
-                    </label>
-                  </li>
-                )
-              })}
+                      {order + 1}
+                    </span>
+                  )}
+                </label>
+              )
+            })}
+          </div>
+        </fieldset>
+
+        {selectedModes.length === 2 && (
+          <fieldset>
+            <legend className={legendClass}>比例</legend>
+            <div className="space-y-2 rounded-xl bg-secondary p-4">
+              <div
+                role="radiogroup"
+                aria-label="模式比例"
+                className="grid grid-cols-3 rounded-lg bg-background"
+              >
+                {RATIO_OPTIONS.map((pct) => (
+                  <button
+                    key={pct}
+                    type="button"
+                    role="radio"
+                    aria-checked={ratioPct === pct}
+                    onClick={() => setRatioPct(pct)}
+                    className={cn(
+                      'h-11 rounded-lg text-sm font-medium tabular-nums transition-colors',
+                      'outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                      ratioPct === pct
+                        ? 'bg-primary text-primary-foreground'
+                        : 'text-muted-foreground hover:text-foreground',
+                    )}
+                  >
+                    {pct}%
+                  </button>
+                ))}
+              </div>
+              <p className="text-sm text-muted-foreground tabular-nums">
+                {effectiveTotal > 0
+                  ? `${modeLabel(selectedModes[0])} 前 ${firstCount} 題 → ${modeLabel(selectedModes[1])} 後 ${secondCount} 題`
+                  : '選擇牌組後顯示題數分配'}
+              </p>
+            </div>
+          </fieldset>
+        )}
+
+        <div className="space-y-2">
+          <SessionSizeField total={totalCards} value={size} onChange={setSize} />
+          <label className="flex min-h-14 cursor-pointer items-center justify-between gap-3 rounded-xl bg-secondary px-4 has-focus-visible:ring-2 has-focus-visible:ring-ring">
+            <span className="font-medium">隨機出題</span>
+            <input
+              type="checkbox"
+              checked={shuffle}
+              onChange={(e) => setShuffle(e.target.checked)}
+              className="size-5 accent-[var(--primary)] outline-none"
+            />
+          </label>
+        </div>
+
+        <fieldset>
+          <legend className={legendClass}>牌組</legend>
+          {loading ? (
+            <div className="h-14 animate-pulse rounded-xl bg-secondary" aria-hidden="true" />
+          ) : (
+            <ul className="divide-y divide-border overflow-hidden rounded-xl bg-secondary">
+              {decks.map((d) => (
+                <li key={d.id}>
+                  <label className="flex min-h-14 cursor-pointer items-center gap-3 px-4 hover:bg-accent has-focus-visible:ring-2 has-focus-visible:ring-inset has-focus-visible:ring-ring">
+                    <input
+                      type="checkbox"
+                      checked={selectedIds.includes(d.id)}
+                      onChange={() => toggleDeck(d.id)}
+                      aria-label={`牌組 ${d.name}`}
+                      className="size-5 accent-[var(--primary)] outline-none"
+                    />
+                    <span className="flex-1 truncate font-medium">{d.name}</span>
+                    <span className="shrink-0 text-sm text-muted-foreground tabular-nums">
+                      {d.cards.length}
+                    </span>
+                  </label>
+                </li>
+              ))}
             </ul>
           )}
         </fieldset>
 
-        <fieldset className="space-y-2">
-          <legend className="mb-2 flex items-center gap-1.5 text-sm font-medium">
-            <TagIcon className="size-4 text-muted-foreground" aria-hidden="true" />
-            標籤篩選（可複選，不選＝全部單字）
-          </legend>
-          <div className="flex flex-wrap gap-2">
-            {tags.map((t) => {
-              const checked = selectedTagIds.includes(t.id)
-              const count = pooledCards.filter((c) => c.tags.includes(t.id)).length
-              return (
-                <button
-                  key={t.id}
-                  type="button"
-                  role="checkbox"
-                  aria-checked={checked}
-                  aria-label={`標籤 ${t.name}`}
-                  disabled={count === 0 && !checked}
-                  onClick={() => toggleTag(t.id)}
-                  className={cn(
-                    'inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-medium transition-all',
-                    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                    'disabled:cursor-not-allowed disabled:opacity-40',
-                    checked
-                      ? 'border-primary bg-primary/10 text-primary'
-                      : 'border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground',
-                  )}
-                >
-                  {t.icon && <span aria-hidden="true">{t.icon}</span>}
-                  <span>{t.name}</span>
-                  <span className="text-xs tabular-nums opacity-70">{count}</span>
-                </button>
-              )
-            })}
-          </div>
-          {selectedTagIds.length > 0 && (
-            <p className="text-xs text-muted-foreground tabular-nums">
-              符合標籤的單字：{totalCards} 張
-            </p>
-          )}
-        </fieldset>
-
-        <fieldset className="space-y-2">
-          <legend className="mb-2 text-sm font-medium">模式（可複選，依點選順序出題）</legend>
-          {MODE_META.map(({ value, label, desc, icon: Icon }) => {
-            const order = selectedModes.indexOf(value)
-            const checked = order >= 0
-            return (
-              <label
-                key={value}
-                className={cn(
-                  'flex cursor-pointer items-center gap-3 rounded-xl border p-4 transition-all',
-                  'has-focus-visible:ring-2 has-focus-visible:ring-ring',
-                  checked
-                    ? 'border-primary bg-primary/5 shadow-sm'
-                    : 'border-border bg-card hover:border-primary/40',
-                )}
-              >
-                <input
-                  type="checkbox"
-                  aria-label={label}
-                  checked={checked}
-                  onChange={() => toggleMode(value)}
-                  className="sr-only"
-                />
-                <span
-                  className={cn(
-                    'flex size-10 shrink-0 items-center justify-center rounded-lg',
-                    checked ? 'bg-primary/10 text-primary' : 'bg-muted text-muted-foreground',
-                  )}
-                >
-                  <Icon className="size-5" aria-hidden="true" />
-                </span>
-                <span className="flex-1">
-                  <span className={cn('block text-sm font-medium', checked && 'text-primary')}>{label}</span>
-                  <span className="block text-xs text-muted-foreground">{desc}</span>
-                </span>
-                {checked && selectedModes.length > 1 && (
-                  <span
-                    className="flex size-6 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-foreground"
-                    aria-label={`第 ${order + 1} 順位`}
+        {tags.length > 0 && (
+          <fieldset>
+            <legend className={legendClass}>標籤</legend>
+            <div className="flex flex-wrap gap-2">
+              {tags.map((t) => {
+                const checked = selectedTagIds.includes(t.id)
+                const count = pooledCards.filter((c) => c.tags.includes(t.id)).length
+                return (
+                  <button
+                    key={t.id}
+                    type="button"
+                    role="checkbox"
+                    aria-checked={checked}
+                    aria-label={`標籤 ${t.name}`}
+                    disabled={count === 0 && !checked}
+                    onClick={() => toggleTag(t.id)}
+                    className={cn(
+                      'inline-flex h-11 items-center gap-1.5 rounded-full px-4 text-sm',
+                      'outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                      'disabled:cursor-not-allowed disabled:opacity-50',
+                      tileClass(checked),
+                    )}
                   >
-                    {order + 1}
-                  </span>
-                )}
-              </label>
-            )
-          })}
-        </fieldset>
-
-        {selectedModes.length === 2 && (
-          <fieldset className="space-y-2 rounded-xl border border-border bg-card p-4">
-            <legend className="flex items-center gap-1.5 px-1 text-sm font-medium">
-              <Percent className="size-4 text-muted-foreground" aria-hidden="true" />
-              模式比例（第一順位所佔比例）
-            </legend>
-            <div role="radiogroup" aria-label="模式比例" className="grid grid-cols-3 gap-2">
-              {RATIO_OPTIONS.map((pct) => (
-                <button
-                  key={pct}
-                  type="button"
-                  role="radio"
-                  aria-checked={ratioPct === pct}
-                  onClick={() => setRatioPct(pct)}
-                  className={cn(
-                    'min-h-10 rounded-lg border text-sm font-medium tabular-nums transition-all',
-                    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                    ratioPct === pct
-                      ? 'border-primary bg-primary/10 text-primary'
-                      : 'border-border text-muted-foreground hover:border-primary/40 hover:text-foreground',
-                  )}
-                >
-                  {pct}%
-                </button>
-              ))}
+                    {t.icon && <span aria-hidden="true">{t.icon}</span>}
+                    <span>{t.name}</span>
+                    <span className="tabular-nums">{count}</span>
+                  </button>
+                )
+              })}
             </div>
-            <p className="text-xs text-muted-foreground tabular-nums">
-              {effectiveTotal > 0
-                ? `${modeLabel(selectedModes[0])} 前 ${firstCount} 題 → ${modeLabel(selectedModes[1])} 後 ${secondCount} 題`
-                : '選擇牌組後顯示題數分配'}
-            </p>
           </fieldset>
         )}
-
-        <label className="flex min-h-11 cursor-pointer items-center gap-2.5 rounded-xl border border-border bg-card px-4 py-3 transition-colors hover:border-primary/40">
-          <input
-            type="checkbox"
-            checked={shuffle}
-            onChange={(e) => setShuffle(e.target.checked)}
-            className="size-4 accent-[var(--primary)]"
-          />
-          <Shuffle className="size-4 text-muted-foreground" aria-hidden="true" />
-          <span className="text-sm font-medium">隨機出題</span>
-        </label>
-
-        <SessionSizeField total={totalCards} value={size} onChange={setSize} />
-
-        <Button
-          type="button"
-          size="lg"
-          disabled={totalCards === 0 || selectedModes.length === 0}
-          onClick={() =>
-            setPhase({
-              kind: 'running',
-              deckIds: selectedIds,
-              modes: selectedModes,
-              modeRatio: ratioPct / 100,
-              shuffle,
-              limit: resolveSessionLimit(size, totalCards),
-              tagIds: selectedTagIds,
-            })
-          }
-          className="w-full"
-        >
-          <Play data-icon="inline-start" aria-hidden="true" />
-          開始
-        </Button>
       </div>
     )
   }
@@ -332,9 +315,9 @@ function RunningSession({
 
   if (state.phase === 'loading') {
     return (
-      <div className="mx-auto max-w-xl space-y-4" aria-label="載入中">
-        <div className="h-2 animate-pulse rounded-full bg-muted" />
-        <div className="h-56 animate-pulse rounded-2xl bg-muted" />
+      <div className="space-y-4" aria-label="載入中">
+        <div className="h-2 animate-pulse rounded-full bg-secondary" />
+        <div className="h-64 animate-pulse rounded-xl bg-secondary" />
       </div>
     )
   }
@@ -374,9 +357,9 @@ function RunningSession({
   const total = state.queue.length
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       {/* Session progress */}
-      <div className="mx-auto flex max-w-xl items-center gap-3">
+      <div className="flex items-center gap-3">
         <div
           role="progressbar"
           aria-label="練習進度"
@@ -384,7 +367,7 @@ function RunningSession({
           aria-valuemax={total}
           aria-valuenow={position}
           aria-valuetext={`${position} / ${total}`}
-          className="h-2 flex-1 overflow-hidden rounded-full bg-muted"
+          className="h-2 flex-1 overflow-hidden rounded-full bg-secondary"
         >
           <div
             className="h-full rounded-full bg-primary transition-[width] duration-200 ease-out"
@@ -394,7 +377,14 @@ function RunningSession({
         <span className="text-sm font-medium tabular-nums text-muted-foreground">
           {position} / {total}
         </span>
-        <Button type="button" variant="ghost" size="icon-sm" aria-label="結束練習" onClick={onExit}>
+        <Button
+          type="button"
+          variant="ghost"
+          size="icon"
+          aria-label="結束練習"
+          onClick={onExit}
+          className="size-11"
+        >
           <X aria-hidden="true" />
         </Button>
       </div>
@@ -452,9 +442,7 @@ function MatchSessionView(props: {
   onNext: () => void
 }) {
   const { start, end } = matchChunkBounds(props.queueModes, props.index)
-  const chunkCards = props.queue
-    .slice(start, end + 1)
-    .flatMap((id) => props.cards.filter((c) => c.id === id))
+  const chunkCards = props.queue.slice(start, end + 1).flatMap((id) => props.cards.filter((c) => c.id === id))
   return (
     <MatchMode
       cards={chunkCards}

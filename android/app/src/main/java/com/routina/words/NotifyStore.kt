@@ -8,7 +8,7 @@ import java.time.DayOfWeek
 import java.time.LocalTime
 
 /** 通知要用到的一個單字 */
-data class NotifyWord(val front: String, val back: String, val deckId: String)
+data class NotifyWord(val front: String, val back: String, val deckId: String, val weak: Boolean = false)
 
 /**
  * 通知規則與牌組單字的本機副本。
@@ -17,7 +17,8 @@ data class NotifyWord(val front: String, val back: String, val deckId: String)
  * App 不一定開著，讀不到 WebView 的 IndexedDB，所以把需要的東西存一份在這裡。
  *
  * 規則的 JSON 格式（網頁 src/features/notify/rules.ts 是同一份定義）：
- * { id, enabled, deckIds: [...], count, days: [1..7, 一=1], timing:
+ * { id, enabled, content: "random" | "today" | "weak"（沒有就是 random）,
+ *   deckIds: [...], count, days: [1..7, 一=1], timing:
  *   { kind: "daily", time: "03:00" } | { kind: "interval", everyHours, fromHour, toHour } }
  */
 class NotifyStore(context: Context) {
@@ -38,7 +39,7 @@ class NotifyStore(context: Context) {
 
     fun rule(id: String): NotifyRule? = rules().firstOrNull { it.id == id }
 
-    /** 格式：{ deckId: { name, cards: [[front, back], ...] } } */
+    /** 格式：{ deckId: { name, cards: [[front, back, 常錯 0|1], ...] } }；舊資料沒有第三格，當 0 */
     fun saveDecksJson(json: String) = decksFile.writeText(json)
 
     fun deckName(deckId: String): String? = decks()?.optJSONObject(deckId)?.optString("name")
@@ -49,7 +50,7 @@ class NotifyStore(context: Context) {
             val cards = decks.optJSONObject(deckId)?.optJSONArray("cards") ?: return@flatMap emptyList()
             (0 until cards.length()).mapNotNull { i ->
                 val card = cards.optJSONArray(i) ?: return@mapNotNull null
-                NotifyWord(card.optString(0), card.optString(1), deckId)
+                NotifyWord(card.optString(0), card.optString(1), deckId, weak = card.optInt(2, 0) == 1)
             }
         }
     }
@@ -73,6 +74,11 @@ class NotifyStore(context: Context) {
             count = o.getInt("count").coerceIn(1, MAX_WORDS),
             days = days,
             timing = timing,
+            content = when (o.optString("content", "random")) {
+                "today" -> NotifyContent.TODAY
+                "weak" -> NotifyContent.WEAK
+                else -> NotifyContent.RANDOM
+            },
         )
     }
 

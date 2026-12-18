@@ -1,4 +1,7 @@
 import { useState } from 'react'
+import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
+import { Label } from '@/components/ui/label'
 import { cardFields, lookupAll } from '@/features/lookup/fill'
 
 export type CardEditorValues = {
@@ -55,76 +58,69 @@ export function CardEditor({ mode, initial, onSave, onCancel }: Props) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-3">
-      <h2 className="text-lg font-semibold">{mode === 'create' ? '新增單字' : '編輯單字'}</h2>
-      <label className="block">
-        <span className="block text-sm">正面</span>
-        <input
-          aria-label="正面"
-          value={front}
-          onChange={(e) => setFront(e.target.value)}
-          onBlur={() => {
-            if (!back.trim()) void fillFromDict()
-          }}
-          className="w-full rounded border px-2 py-1"
-        />
-      </label>
-      <div className="flex items-center gap-2 text-sm">
-        <button type="button" onClick={fillFromDict} className="rounded border px-2 py-1">
-          查字典帶入
-        </button>
-        <span role="status" className="text-muted-foreground">
+    <form onSubmit={handleSubmit} className="space-y-4">
+      <h2 className="text-xl font-bold">{mode === 'create' ? '新增單字' : '編輯單字'}</h2>
+      <div className="space-y-1.5">
+        <Label htmlFor="card-front">正面</Label>
+        <div className="flex gap-2">
+          <Input
+            id="card-front"
+            aria-label="正面"
+            value={front}
+            onChange={(e) => setFront(e.target.value)}
+            onBlur={() => {
+              if (!back.trim()) void fillFromDict()
+            }}
+          />
+          <Button type="button" variant="outline" className="h-11" onClick={fillFromDict}>
+            查字典帶入
+          </Button>
+        </div>
+        <p role="status" className="text-sm text-muted-foreground">
           {lookupNote}
-        </span>
+        </p>
       </div>
-      <label className="block">
-        <span className="block text-sm">背面</span>
-        <input
-          aria-label="背面"
-          value={back}
-          onChange={(e) => setBack(e.target.value)}
-          className="w-full rounded border px-2 py-1"
-        />
-      </label>
-      <label className="block">
-        <span className="block text-sm">例句</span>
-        <input
-          aria-label="例句"
-          value={example}
-          onChange={(e) => setExample(e.target.value)}
-          className="w-full rounded border px-2 py-1"
-        />
-      </label>
-      <label className="block">
-        <span className="block text-sm">發音</span>
-        <input
+      <div className="space-y-1.5">
+        <Label htmlFor="card-back">背面</Label>
+        <Input id="card-back" aria-label="背面" value={back} onChange={(e) => setBack(e.target.value)} />
+      </div>
+      <div className="space-y-1.5">
+        <Label htmlFor="card-example">例句</Label>
+        <Input id="card-example" aria-label="例句" value={example} onChange={(e) => setExample(e.target.value)} />
+      </div>
+      <div className="space-y-1.5">
+        <Label htmlFor="card-pronunciation">發音</Label>
+        <Input
+          id="card-pronunciation"
           aria-label="發音"
           value={pronunciation}
           onChange={(e) => setPronunciation(e.target.value)}
-          className="w-full rounded border px-2 py-1"
         />
-      </label>
-      <label className="block">
-        <span className="block text-sm">備註</span>
+      </div>
+      <div className="space-y-1.5">
+        <Label htmlFor="card-notes">備註</Label>
         <textarea
+          id="card-notes"
           aria-label="備註"
           value={notes}
           onChange={(e) => setNotes(e.target.value)}
-          className="w-full rounded border px-2 py-1"
+          className="block min-h-24 w-full rounded-lg border border-input bg-card px-3 py-2 text-base outline-none focus-visible:ring-2 focus-visible:ring-ring"
         />
-      </label>
-      {errors.map((e) => (
-        <p key={e} className="text-sm text-red-600">
-          {e}
-        </p>
-      ))}
-      <div className="flex gap-2 justify-end">
-        <button type="button" onClick={onCancel} className="rounded px-3 py-1 border">
+      </div>
+      {errors.length > 0 && (
+        <div role="alert" className="text-sm text-destructive">
+          {errors.map((e) => (
+            <p key={e}>{e}</p>
+          ))}
+        </div>
+      )}
+      <div className="flex justify-end gap-2">
+        <Button type="button" variant="ghost" className="h-11" onClick={onCancel}>
           取消
-        </button>
-        <button type="submit" className="rounded px-3 py-1 bg-slate-800 text-white">
+        </Button>
+        <Button type="submit" className="h-11">
           儲存
-        </button>
+        </Button>
       </div>
     </form>
   )

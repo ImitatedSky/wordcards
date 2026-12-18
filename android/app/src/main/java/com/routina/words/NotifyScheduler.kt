@@ -33,7 +33,9 @@ object NotifyScheduler {
         val alarms = context.getSystemService(AlarmManager::class.java)
         val intent = fireIntent(context, rule.id)
         alarms.cancel(intent)
-        if (!rule.enabled || rule.deckIds.isEmpty()) return
+        if (!rule.enabled) return
+        // 每日單字不看牌組，其他兩種沒選牌組就沒東西可發
+        if (rule.content != NotifyContent.TODAY && rule.deckIds.isEmpty()) return
         val next = NotifySchedule.nextFire(rule, LocalDateTime.now()) ?: return
         val at = next.atZone(ZoneId.systemDefault()).toInstant().toEpochMilli()
 

@@ -2,11 +2,11 @@
 <resources>
     <!-- 與圖示原稿的米色底一致，前景只有書本和字，任何形狀的遮罩都不會露出接縫 -->
     <color name="ic_launcher_background">#FBF7EE</color>
-    <!-- WebView 載入前的底色。淺色用白、深色用近黑，避免深色模式下先閃一下白畫面 -->
-    <color name="window_background">#FFFFFF</color>
-    <!-- 小工具配色，取自網頁的淺色主題（slate / blue），深色版在 values-night -->
-    <color name="widget_background">#FFFFFF</color>
-    <color name="widget_text">#0F172A</color>
-    <color name="widget_muted">#62748E</color>
-    <color name="widget_accent">#155DFC</color>
+    <!-- WebView 載入前的底色，和網頁兩個主題的 background 同色，啟動時才不會閃一下 -->
+    <color name="window_background">#FBF7EE</color>
+    <!-- 小工具配色，取自網頁淺色主題的 background／foreground／muted-foreground／primary，深色版在 values-night -->
+    <color name="widget_background">#FBF7EE</color>
+    <color name="widget_text">#261D16</color>
+    <color name="widget_muted">#645850</color>
+    <color name="widget_accent">#3D4958</color>
 </resources>

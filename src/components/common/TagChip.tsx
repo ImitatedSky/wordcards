@@ -1,3 +1,4 @@
+import { X } from 'lucide-react'
 import type { Tag } from '@/types/tag'
 
 type Props = {
@@ -7,14 +8,14 @@ type Props = {
 }
 
 export function TagChip({ tag, onRemove, className = '' }: Props) {
-  const color = tag.color ?? '#e2e8f0'
   return (
     <span
       className={
-        'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium text-slate-800 ' +
+        'inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-sm font-medium text-accent-foreground ' +
         className
       }
-      style={{ backgroundColor: color }}
+      // 自訂顏色是使用者存的色碼，不跟主題變，所以字固定用黑色
+      style={tag.color ? { backgroundColor: tag.color, color: 'black' } : undefined}
     >
       {tag.icon && <span aria-hidden="true">{tag.icon}</span>}
       <span>{tag.name}</span>
@@ -23,9 +24,9 @@ export function TagChip({ tag, onRemove, className = '' }: Props) {
           type="button"
           aria-label={`移除 ${tag.name}`}
           onClick={() => onRemove(tag.id)}
-          className="ml-0.5 text-slate-600 hover:text-slate-900"
+          className="-mr-1 rounded-full opacity-70 outline-none hover:opacity-100 focus-visible:ring-2 focus-visible:ring-ring"
         >
-          ×
+          <X className="size-4" aria-hidden="true" />
         </button>
       )}
     </span>

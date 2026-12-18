@@ -1,4 +1,7 @@
 import { useState } from 'react'
+import { Minus, Plus } from 'lucide-react'
+import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
 import type { Question } from '@/types/quiz'
 
 export type QuestionEditorInitial =
@@ -46,6 +49,10 @@ type Props = {
 
 const DEFAULT_MC_OPTIONS = ['', '', '', '']
 const DEFAULT_FIB_ANSWERS = ['']
+
+const TEXTAREA_CLASS =
+  'min-h-24 w-full rounded-lg border border-input bg-card px-3 py-2 text-base outline-none focus-visible:ring-2 focus-visible:ring-ring'
+const CHECK_CLASS = 'size-5 shrink-0 accent-[var(--primary)]'
 
 export function QuestionEditor({ mode, initial, onSave, onCancel }: Props) {
   const [type, setType] = useState<Question['type']>(initial?.type ?? 'multiple_choice')
@@ -151,12 +158,12 @@ export function QuestionEditor({ mode, initial, onSave, onCancel }: Props) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-3">
-      <h2 className="text-lg font-semibold">{mode === 'create' ? '新增題目' : '編輯題目'}</h2>
+    <form onSubmit={handleSubmit} className="space-y-4">
+      <h2 className="font-bold">{mode === 'create' ? '新增題目' : '編輯題目'}</h2>
 
-      <fieldset className="flex gap-4">
+      <fieldset className="flex gap-6">
         <legend className="sr-only">題型</legend>
-        <label className="flex items-center gap-1">
+        <label className="flex min-h-11 items-center gap-2">
           <input
             type="radio"
             name="question-type"
@@ -164,10 +171,11 @@ export function QuestionEditor({ mode, initial, onSave, onCancel }: Props) {
             checked={type === 'multiple_choice'}
             disabled={typeLocked}
             onChange={() => switchType('multiple_choice')}
+            className={CHECK_CLASS}
           />
           <span>選擇題</span>
         </label>
-        <label className="flex items-center gap-1">
+        <label className="flex min-h-11 items-center gap-2">
           <input
             type="radio"
             name="question-type"
@@ -175,18 +183,19 @@ export function QuestionEditor({ mode, initial, onSave, onCancel }: Props) {
             checked={type === 'fill_in_blank'}
             disabled={typeLocked}
             onChange={() => switchType('fill_in_blank')}
+            className={CHECK_CLASS}
           />
           <span>填空</span>
         </label>
       </fieldset>
 
-      <label className="block">
-        <span className="block text-sm">題目</span>
+      <label className="block space-y-1.5">
+        <span className="block text-sm font-medium">題目</span>
         <textarea
           aria-label="題目"
           value={prompt}
           onChange={(e) => setPrompt(e.target.value)}
-          className="w-full rounded border px-2 py-1"
+          className={TEXTAREA_CLASS}
         />
       </label>
 
@@ -200,31 +209,31 @@ export function QuestionEditor({ mode, initial, onSave, onCancel }: Props) {
                 aria-label="此為正解"
                 checked={correctIndex === i}
                 onChange={() => setCorrectIndex(i)}
+                className={CHECK_CLASS}
               />
-              <input
+              <Input
                 aria-label={`選項 ${i + 1}`}
                 value={opt}
                 onChange={(e) => updateOption(i, e.target.value)}
-                className="flex-1 rounded border px-2 py-1"
+                className="flex-1"
               />
-              <button
+              <Button
                 type="button"
+                variant="ghost"
+                size="icon"
+                aria-label={`移除選項 ${i + 1}`}
                 onClick={() => removeOption(i)}
                 disabled={options.length <= 2}
-                className="rounded border px-2 py-1 text-sm disabled:opacity-50"
+                className="size-11"
               >
-                −
-              </button>
+                <Minus aria-hidden="true" />
+              </Button>
             </div>
           ))}
-          <button
-            type="button"
-            onClick={addOption}
-            disabled={options.length >= 6}
-            className="rounded border px-2 py-1 text-sm disabled:opacity-50"
-          >
-            + 加選項
-          </button>
+          <Button type="button" variant="outline" onClick={addOption} disabled={options.length >= 6}>
+            <Plus data-icon="inline-start" aria-hidden="true" />
+            加選項
+          </Button>
         </div>
       )}
 
@@ -232,69 +241,74 @@ export function QuestionEditor({ mode, initial, onSave, onCancel }: Props) {
         <div className="space-y-2">
           {answers.map((ans, i) => (
             <div key={i} className="flex items-center gap-2">
-              <input
+              <Input
                 aria-label={`答案 ${i + 1}`}
                 value={ans}
                 onChange={(e) => updateAnswer(i, e.target.value)}
-                className="flex-1 rounded border px-2 py-1"
+                className="flex-1"
               />
-              <button
+              <Button
                 type="button"
+                variant="ghost"
+                size="icon"
+                aria-label={`移除答案 ${i + 1}`}
                 onClick={() => removeAnswer(i)}
                 disabled={answers.length <= 1}
-                className="rounded border px-2 py-1 text-sm disabled:opacity-50"
+                className="size-11"
               >
-                −
-              </button>
+                <Minus aria-hidden="true" />
+              </Button>
             </div>
           ))}
-          <button type="button" onClick={addAnswer} className="rounded border px-2 py-1 text-sm">
-            + 加答案
-          </button>
-          <label className="flex items-center gap-2 pt-1">
+          <Button type="button" variant="outline" onClick={addAnswer}>
+            <Plus data-icon="inline-start" aria-hidden="true" />
+            加答案
+          </Button>
+          <label className="flex min-h-11 items-center gap-2">
             <input
               type="checkbox"
               aria-label="區分大小寫"
               checked={caseSensitive}
               onChange={(e) => setCaseSensitive(e.target.checked)}
+              className={CHECK_CLASS}
             />
             <span>區分大小寫</span>
           </label>
         </div>
       )}
 
-      <label className="block">
-        <span className="block text-sm">解說 (選填)</span>
+      <label className="block space-y-1.5">
+        <span className="block text-sm font-medium">解說</span>
         <textarea
           aria-label="解說"
           value={explanation}
           onChange={(e) => setExplanation(e.target.value)}
-          className="w-full rounded border px-2 py-1"
+          className={TEXTAREA_CLASS}
         />
       </label>
-      <label className="block">
-        <span className="block text-sm">備註 (選填)</span>
+      <label className="block space-y-1.5">
+        <span className="block text-sm font-medium">備註</span>
         <textarea
           aria-label="備註"
           value={notes}
           onChange={(e) => setNotes(e.target.value)}
-          className="w-full rounded border px-2 py-1"
+          className={TEXTAREA_CLASS}
         />
       </label>
 
       {errors.map((msg) => (
-        <p key={msg} className="text-sm text-red-600">
+        <p key={msg} role="alert" className="text-sm text-destructive">
           {msg}
         </p>
       ))}
 
-      <div className="flex gap-2 justify-end">
-        <button type="button" onClick={onCancel} className="rounded px-3 py-1 border">
+      <div className="flex justify-end gap-2">
+        <Button type="button" variant="ghost" onClick={onCancel} className="h-11">
           取消
-        </button>
-        <button type="submit" className="rounded px-3 py-1 bg-slate-800 text-white">
+        </Button>
+        <Button type="submit" className="h-11">
           儲存
-        </button>
+        </Button>
       </div>
     </form>
   )

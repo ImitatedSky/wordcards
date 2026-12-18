@@ -76,13 +76,13 @@ export function WordSearch({ initial = '', autoFocus, placeholder = '輸入英�
         autoComplete="off"
         spellCheck={false}
         autoFocus={autoFocus}
-        className="h-12 w-full rounded-xl border border-border bg-card pl-12 pr-4 text-base shadow-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        className="h-12 w-full rounded-xl border border-input bg-card pl-12 pr-4 text-base outline-none focus-visible:ring-2 focus-visible:ring-ring"
       />
       {shown && (
         <ul
           id={listId}
           role="listbox"
-          className="absolute inset-x-0 top-full z-30 mt-1 overflow-hidden rounded-xl border border-border bg-card shadow-lg"
+          className="absolute inset-x-0 top-full z-30 mt-1 overflow-hidden rounded-xl border border-input bg-popover"
         >
           {items.map((it, i) => (
             <li
@@ -95,7 +95,7 @@ export function WordSearch({ initial = '', autoFocus, placeholder = '輸入英�
               onClick={() => pick(it.word)}
               className={cn(
                 'flex min-h-11 cursor-pointer items-baseline gap-3 px-4 py-2',
-                i === active ? 'bg-muted' : 'hover:bg-muted',
+                i === active ? 'bg-accent' : 'hover:bg-secondary',
               )}
             >
               <span className="font-medium">{it.word}</span>

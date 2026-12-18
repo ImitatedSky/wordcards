@@ -91,7 +91,7 @@ export function ImportQuiz({ quizzes, onImported }: Props) {
           if (file) void handleFile(file)
         }}
       />
-      <Button type="button" variant="outline" onClick={() => inputRef.current?.click()}>
+      <Button type="button" variant="outline" className="h-11" onClick={() => inputRef.current?.click()}>
         <FileUp data-icon="inline-start" aria-hidden="true" />
         匯入測驗
       </Button>
@@ -99,23 +99,22 @@ export function ImportQuiz({ quizzes, onImported }: Props) {
       {phase.kind === 'error' && (
         <div
           role="alert"
-          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-md rounded-xl border border-destructive/40 bg-card p-4 shadow-lg animate-in fade-in slide-in-from-bottom-2 md:bottom-8"
+          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-md rounded-xl border border-input bg-card p-4 md:bottom-8"
         >
-          <p className="flex items-start gap-2 text-sm text-destructive">
-            <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+          <p className="flex items-start gap-2 font-medium text-destructive">
+            <AlertTriangle className="mt-0.5 size-5 shrink-0" aria-hidden="true" />
             {phase.message}
           </p>
           <p className="mt-2 text-sm text-muted-foreground">
-            要不要下載 JSON 模板？照模板格式填好再匯入就能成功。
+            照模板的格式填好再匯入。
           </p>
           <div className="mt-3 flex justify-end gap-2">
-            <Button type="button" variant="ghost" size="sm" onClick={() => setPhase({ kind: 'idle' })}>
+            <Button type="button" variant="ghost" onClick={() => setPhase({ kind: 'idle' })}>
               知道了
             </Button>
             <Button
               type="button"
               variant="outline"
-              size="sm"
               onClick={() => downloadTextFile('文法測驗模板.json', quizJsonTemplate(), 'application/json')}
             >
               <FileDown data-icon="inline-start" aria-hidden="true" />
@@ -129,17 +128,17 @@ export function ImportQuiz({ quizzes, onImported }: Props) {
         <div
           role="dialog"
           aria-label="匯入測驗預覽"
-          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-md rounded-xl border border-border bg-card p-5 shadow-lg animate-in fade-in slide-in-from-bottom-2 md:bottom-8"
+          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-md rounded-xl border border-input bg-card p-4 md:bottom-8"
         >
-          <h2 className="font-heading font-semibold">匯入測驗預覽</h2>
+          <h2 className="font-bold">匯入測驗預覽</h2>
           <p className="mt-1 text-sm text-muted-foreground tabular-nums">
             {phase.bundle.data.name} · {phase.bundle.data.questions.length} 題
           </p>
 
           {phase.duplicate ? (
             <>
-              <p className="mt-3 flex items-start gap-2 rounded-lg bg-destructive/10 p-3 text-sm text-destructive">
-                <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+              <p className="mt-3 flex items-start gap-2 text-sm text-destructive">
+                <AlertTriangle className="mt-0.5 size-5 shrink-0" aria-hidden="true" />
                 已存在同名測驗。「取代」將刪除原測驗的 {phase.duplicate.questions.length}{' '}
                 題與其作答統計，無法復原。
               </p>

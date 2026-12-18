@@ -8,9 +8,15 @@ export type NotifyTiming =
   /** 每 everyHours 小時一次，整點發，只在 fromHour～toHour（含）之間 */
   | { kind: 'interval'; everyHours: number; fromHour: number; toHour: number }
 
+/** 通知裡放什麼：牌組隨機抽、App 的每日單字、牌組裡答錯比答對多的字 */
+export type NotifyContent = 'random' | 'today' | 'weak'
+
 export type NotifyRule = {
   id: string
   enabled: boolean
+  /** 沒有這個欄位（舊規則）當作 'random' */
+  content?: NotifyContent
+  /** 'today' 不看牌組，存空陣列 */
   deckIds: string[]
   /** 一次發幾個字，1～MAX_WORDS */
   count: number
@@ -28,6 +34,7 @@ export function newRule(deckIds: string[]): NotifyRule {
   return {
     id: crypto.randomUUID(),
     enabled: true,
+    content: 'random',
     deckIds,
     count: 2,
     days: [...ALL_DAYS],
@@ -57,9 +64,16 @@ export function describeTiming(rule: Pick<NotifyRule, 'days' | 'timing'>): strin
   return `${days} ${every}${window}`
 }
 
+/** 例：「隨機 2 個字」、「每日單字 2 個」、「常錯 2 個字」 */
+export function describeContent(rule: Pick<NotifyRule, 'content' | 'count'>): string {
+  if (rule.content === 'today') return `每日單字 ${rule.count} 個`
+  if (rule.content === 'weak') return `常錯 ${rule.count} 個字`
+  return `隨機 ${rule.count} 個字`
+}
+
 /** 規則不能儲存的原因；可以儲存時回 null */
 export function ruleProblem(rule: NotifyRule): string | null {
-  if (rule.deckIds.length === 0) return '至少選一個牌組'
+  if (rule.content !== 'today' && rule.deckIds.length === 0) return '至少選一個牌組'
   if (rule.days.length === 0) return '至少選一天'
   if (rule.timing.kind === 'interval' && rule.timing.fromHour > rule.timing.toHour) {
     return '開始時間要早於結束時間'

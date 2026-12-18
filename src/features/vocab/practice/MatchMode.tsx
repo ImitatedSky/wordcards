@@ -84,30 +84,25 @@ export function MatchMode({ cards, onComplete, onNext, isLast }: Props) {
 
   const itemClass = (opts: { locked: boolean; selected: boolean; wrong: boolean }) =>
     cn(
-      'flex w-full min-h-12 items-center justify-center rounded-xl border px-3 py-2.5 text-center text-sm font-medium shadow-sm transition-all',
-      'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+      'flex min-h-14 w-full items-center justify-center rounded-xl px-3 py-2 text-center font-medium transition-colors',
+      'outline-none focus-visible:ring-2 focus-visible:ring-ring',
       opts.locked
-        ? 'cursor-default border-success bg-success/10 text-success'
+        ? 'cursor-default bg-success text-success-foreground'
         : opts.wrong
-          ? 'border-destructive bg-destructive/10 text-destructive animate-shake'
+          ? 'animate-shake bg-destructive text-destructive-foreground'
           : opts.selected
-            ? 'border-primary bg-primary/10 text-primary'
-            : 'border-border bg-card hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md active:translate-y-0',
+            ? 'bg-primary text-primary-foreground'
+            : 'bg-secondary hover:bg-accent',
     )
 
   return (
-    <div className="mx-auto max-w-xl space-y-6">
-      <div className="text-center">
-        <span className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
-          點選左右兩邊，把英文和中文配成對
-        </span>
-        <p className="mt-1 text-sm text-muted-foreground tabular-nums">
-          {lockedLeft.size} / {cards.length} 對
-        </p>
-      </div>
+    <div className="space-y-6">
+      <p className="text-center text-sm text-muted-foreground tabular-nums">
+        {lockedLeft.size} / {cards.length} 對
+      </p>
 
-      <div className="grid grid-cols-2 gap-3">
-        <ul className="space-y-2.5" aria-label="英文">
+      <div className="grid grid-cols-2 gap-2">
+        <ul className="space-y-2" aria-label="英文">
           {cards.map((c) => {
             const locked = lockedLeft.has(c.id)
             return (
@@ -131,7 +126,7 @@ export function MatchMode({ cards, onComplete, onNext, isLast }: Props) {
             )
           })}
         </ul>
-        <ul className="space-y-2.5" aria-label="中文">
+        <ul className="space-y-2" aria-label="中文">
           {rightItems.map((r) => {
             const locked = lockedRight.has(r.id)
             return (
@@ -157,11 +152,11 @@ export function MatchMode({ cards, onComplete, onNext, isLast }: Props) {
       </div>
 
       {done && (
-        <div className="space-y-3 text-center animate-in fade-in slide-in-from-bottom-2">
-          <p className="text-sm font-medium tabular-nums">
+        <div className="space-y-3 text-center">
+          <p className="font-medium tabular-nums">
             本組完成：一次配對 {correctCount} / {cards.length}
           </p>
-          <Button type="button" size="lg" onClick={onNext} className="min-w-36">
+          <Button type="button" size="lg" onClick={onNext} className="w-full">
             {isLast ? '看結果' : '下一組'}
             <ArrowRight data-icon="inline-end" aria-hidden="true" />
           </Button>

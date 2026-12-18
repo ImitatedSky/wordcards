@@ -27,8 +27,8 @@ export function AppStorage({ children }: Props) {
     return (
       <div className="min-h-screen flex items-center justify-center p-6">
         <div className="max-w-md text-center">
-          <h2 className="text-xl font-semibold mb-2">無法開啟資料庫</h2>
-          <p className="text-sm text-slate-600 font-mono break-words">{error.message}</p>
+          <h2 className="text-xl font-bold mb-2">無法開啟資料庫</h2>
+          <p className="text-sm text-muted-foreground font-mono break-words">{error.message}</p>
         </div>
       </div>
     )
@@ -36,7 +36,7 @@ export function AppStorage({ children }: Props) {
 
   if (!storage) {
     return (
-      <div className="min-h-screen flex items-center justify-center text-slate-500 text-sm">
+      <div className="min-h-screen flex items-center justify-center text-muted-foreground text-sm">
         {message}
       </div>
     )

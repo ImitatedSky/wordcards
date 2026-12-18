@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { useTags } from './hooks'
 import { TagChip } from '@/components/common/TagChip'
+import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
 
 export function TagManager() {
   const { tags, loading, create, rename, remove } = useTags()
@@ -10,7 +12,7 @@ export function TagManager() {
   const [error, setError] = useState<string | null>(null)
 
   if (loading) {
-    return <p className="text-slate-500 text-sm">載入中…</p>
+    return <p className="text-sm text-muted-foreground">載入中…</p>
   }
 
   const handleCreate = async () => {
@@ -48,80 +50,72 @@ export function TagManager() {
   }
 
   return (
-    <section className="space-y-4">
-      <h2 className="text-lg font-semibold">Tag 管理</h2>
+    <section className="space-y-3">
+      <h2 className="text-xl font-bold">標籤</h2>
 
       <div className="flex gap-2">
-        <input
+        <Input
           type="text"
           value={newName}
           onChange={e => setNewName(e.target.value)}
-          placeholder="新增 tag 名稱"
-          className="flex-1 rounded border border-slate-300 px-3 py-1.5 text-sm"
-          aria-label="新增 tag 名稱"
+          placeholder="標籤名稱"
+          aria-label="標籤名稱"
         />
-        <button
-          type="button"
-          onClick={handleCreate}
-          disabled={!newName.trim()}
-          className="px-3 py-1.5 rounded bg-slate-800 text-white text-sm disabled:opacity-50"
-        >
+        <Button type="button" className="h-11" onClick={handleCreate} disabled={!newName.trim()}>
           新增
-        </button>
+        </Button>
       </div>
 
-      {error && <p className="text-sm text-red-600">{error}</p>}
+      {error && <p className="text-sm text-destructive">{error}</p>}
 
-      <ul className="space-y-2">
+      <ul className="divide-y divide-border rounded-xl bg-secondary">
         {tags.map(tag => (
-          <li key={tag.id} className="flex items-center gap-2">
-            <TagChip tag={tag} />
+          <li key={tag.id} className="flex min-h-14 flex-wrap items-center gap-1 px-4 py-1.5">
             {renamingId === tag.id ? (
               <>
-                <input
+                <Input
                   type="text"
                   value={renameValue}
                   onChange={e => setRenameValue(e.target.value)}
                   aria-label={`重新命名 ${tag.name}`}
-                  className="rounded border border-slate-300 px-2 py-1 text-sm"
+                  className="mr-1 min-w-32 flex-1"
                   autoFocus
                 />
-                <button
-                  type="button"
-                  onClick={() => handleRename(tag.id)}
-                  className="text-sm text-slate-800 underline"
-                >
+                <Button type="button" className="h-11" onClick={() => handleRename(tag.id)}>
                   儲存
-                </button>
-                <button
+                </Button>
+                <Button
                   type="button"
+                  variant="ghost"
+                  className="h-11"
                   onClick={() => { setRenamingId(null); setRenameValue('') }}
-                  className="text-sm text-slate-500"
                 >
                   取消
-                </button>
+                </Button>
               </>
             ) : (
-              <button
-                type="button"
-                onClick={() => { setRenamingId(tag.id); setRenameValue(tag.name) }}
-                className="text-sm text-slate-600 underline"
-              >
-                重新命名
-              </button>
-            )}
-            {!tag.builtIn && (
-              <button
-                type="button"
-                onClick={() => handleRemove(tag.id)}
-                aria-label={`刪除 ${tag.name}`}
-                className="text-sm text-red-600 underline ml-auto"
-              >
-                刪除
-              </button>
-            )}
-            {tag.builtIn && (
-              <span className="text-xs text-slate-400 ml-auto">內建</span>
+              <>
+                <TagChip tag={tag} className="mr-auto" />
+                <Button
+                  type="button"
+                  variant="ghost"
+                  className="h-11"
+                  onClick={() => { setRenamingId(tag.id); setRenameValue(tag.name) }}
+                >
+                  重新命名
+                </Button>
+                {!tag.builtIn && (
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    className="h-11 text-destructive"
+                    onClick={() => handleRemove(tag.id)}
+                    aria-label={`刪除 ${tag.name}`}
+                  >
+                    刪除
+                  </Button>
+                )}
+              </>
             )}
           </li>
         ))}

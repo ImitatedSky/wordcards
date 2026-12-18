@@ -1,8 +1,10 @@
-import { useEffect, useState } from 'react'
-import { Check, CircleHelp, PartyPopper, RotateCcw, Target, Trophy, X } from 'lucide-react'
+import { useState } from 'react'
+import { Check, CircleHelp, RotateCcw, Target, X } from 'lucide-react'
 import type { Card } from '@/types/deck'
 import { Button } from '@/components/ui/button'
+import { PartOfSpeech } from '@/components/common/PartOfSpeech'
 import { WordCardDialog } from '@/components/common/WordCardDialog'
+import { headwordOf } from '@/utils/headword'
 import { cn } from '@/lib/utils'
 import type { FlipResult } from './usePracticeSession'
 
@@ -25,31 +27,9 @@ type Props = {
 }
 
 const VERDICT_META: Record<FlipResult, { label: string; icon: typeof Check; className: string }> = {
-  correct: { label: '會', icon: Check, className: 'bg-success/10 text-success' },
-  uncertain: { label: '不確定', icon: CircleHelp, className: 'bg-chart-3/15 text-foreground/70' },
-  incorrect: { label: '不會', icon: X, className: 'bg-destructive/10 text-destructive' },
-}
-
-/** Counts 0 → value over ~600ms; renders instantly under reduced motion. */
-function useCountUp(value: number) {
-  const [display, setDisplay] = useState(() =>
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches ? value : 0,
-  )
-  useEffect(() => {
-    // Initial state already equals `value` under reduced motion (and 0 → 0),
-    // so both early returns need no synchronous setState.
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || value === 0) return
-    let raf: number
-    const start = performance.now()
-    const tick = (now: number) => {
-      const t = Math.min((now - start) / 600, 1)
-      setDisplay(Math.round(value * (1 - Math.pow(1 - t, 3))))
-      if (t < 1) raf = requestAnimationFrame(tick)
-    }
-    raf = requestAnimationFrame(tick)
-    return () => cancelAnimationFrame(raf)
-  }, [value])
-  return display
+  correct: { label: '會', icon: Check, className: 'text-success' },
+  uncertain: { label: '不確定', icon: CircleHelp, className: 'text-muted-foreground' },
+  incorrect: { label: '不會', icon: X, className: 'text-destructive' },
 }
 
 export function ResultsSummary({
@@ -62,57 +42,41 @@ export function ResultsSummary({
   onReviewIncorrect,
   onFinish,
 }: Props) {
-  const displayed = useCountUp(correct)
-  const perfect = total > 0 && correct === total
   const wrong = total - correct - uncertain
   const [openCard, setOpenCard] = useState<Card | null>(null)
 
   return (
-    <div className="mx-auto max-w-md space-y-6 pt-4 text-center animate-in fade-in zoom-in-95">
-      <span
-        className={
-          'mx-auto flex size-16 items-center justify-center rounded-full ' +
-          (perfect ? 'bg-success/10 text-success' : 'bg-primary/10 text-primary')
-        }
-      >
-        {perfect ? <Trophy className="size-8" aria-hidden="true" /> : <PartyPopper className="size-8" aria-hidden="true" />}
-      </span>
+    <div className="space-y-6">
       <div className="space-y-1">
-        <h2 className="text-xl font-semibold">本次結果</h2>
-        <p
-          className={
-            'font-heading text-5xl font-bold tabular-nums ' + (perfect ? 'text-success' : 'text-primary')
-          }
-        >
-          {displayed} / {total}
+        <h2 className="text-xl font-bold">本次結果</h2>
+        <p className="text-3xl font-bold tabular-nums">
+          {correct} / {total}
         </p>
         {uncertain > 0 && (
           <p className="text-sm text-muted-foreground tabular-nums">
             會 {correct} · 不確定 {uncertain} · 不會 {wrong}
           </p>
         )}
-        <p className="text-sm text-muted-foreground">
-          {perfect ? '全對！太強了。' : hasIncorrect ? '把不熟的再練一次，記憶更深。' : '做得好！'}
-        </p>
       </div>
-      <div className="flex flex-wrap justify-center gap-2">
-        <Button type="button" variant="outline" onClick={onRestart}>
-          <RotateCcw data-icon="inline-start" aria-hidden="true" />
-          再練一次
-        </Button>
-        <Button type="button" disabled={!hasIncorrect} onClick={onReviewIncorrect}>
+      <div className="space-y-2">
+        <Button type="button" size="lg" disabled={!hasIncorrect} onClick={onReviewIncorrect} className="w-full">
           <Target data-icon="inline-start" aria-hidden="true" />
           複習不熟的
         </Button>
-        <Button type="button" variant="ghost" onClick={onFinish}>
-          完成
-        </Button>
+        <div className="grid grid-cols-2 gap-2">
+          <Button type="button" variant="secondary" onClick={onRestart} className="h-11">
+            <RotateCcw data-icon="inline-start" aria-hidden="true" />
+            再練一次
+          </Button>
+          <Button type="button" variant="secondary" onClick={onFinish} className="h-11">
+            完成
+          </Button>
+        </div>
       </div>
 
       {details && details.length > 0 && (
-        <section aria-label="本次練習單字" className="text-left">
-          <h3 className="mb-2 text-sm font-medium text-muted-foreground">本次練習的單字（點擊查看卡片）</h3>
-          <ul className="max-h-72 space-y-1 overflow-y-auto rounded-xl border border-border bg-card p-2 shadow-sm">
+        <section aria-label="本次練習單字">
+          <ul className="divide-y divide-border overflow-hidden rounded-xl bg-secondary">
             {details.map((d) => {
               const meta = VERDICT_META[d.result]
               const Icon = meta.icon
@@ -121,18 +85,11 @@ export function ResultsSummary({
                   <button
                     type="button"
                     onClick={() => setOpenCard(d.card)}
-                    className="flex w-full items-center gap-2.5 rounded-lg px-2 py-1.5 text-left text-sm transition-colors hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    className="flex min-h-14 w-full items-center gap-3 px-4 text-left outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
                   >
-                    <span
-                      className={cn(
-                        'flex size-6 shrink-0 items-center justify-center rounded-full',
-                        meta.className,
-                      )}
-                      title={meta.label}
-                    >
-                      <Icon className="size-3.5" aria-label={meta.label} />
-                    </span>
-                    <span className="font-medium">{d.card.front}</span>
+                    <Icon className={cn('size-5 shrink-0', meta.className)} aria-label={meta.label} />
+                    <span className="shrink-0 font-medium">{headwordOf(d.card)}</span>
+                    <PartOfSpeech card={d.card} className="shrink-0" />
                     <span className="ml-auto truncate pl-2 text-muted-foreground">{d.card.back}</span>
                   </button>
                 </li>

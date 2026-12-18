@@ -5,6 +5,7 @@ import { headwordOf } from '@/utils/headword'
 import { sampleDistractors } from './mcSampling'
 import { blankExample } from './clozeSampling'
 import { matchChunkBounds } from './matchChunk'
+import { notifyAvailable, syncNotifyDecks } from '@/features/notify/bridge'
 
 export type PracticeMode = 'flip' | 'multiple_choice' | 'cloze' | 'match' | 'spell'
 
@@ -210,6 +211,11 @@ export function usePracticeSession(
   }, [storage, idsKey, modesKey, tagsKey, ratio, options.shuffle, options.limit])
 
   const currentCardId = state.queue[state.index]
+
+  // 練習完答對答錯的次數變了，把牌組副本更新給 App，「常錯」通知才會抽到新的
+  useEffect(() => {
+    if (state.phase === 'finished' && notifyAvailable()) syncNotifyDecks(storage).catch(() => {})
+  }, [state.phase, storage])
 
   const persistStats = useCallback(
     async (cardId: string, result: FlipResult) => {

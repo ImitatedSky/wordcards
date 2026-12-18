@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { AlertTriangle, FileDown, FileUp } from 'lucide-react'
+import { FileDown, FileUp } from 'lucide-react'
 import type { Deck } from '@/types/deck'
 import type { VocabDeckExport } from '@/types/import-export'
 import { Button } from '@/components/ui/button'
@@ -37,6 +37,10 @@ const TEMPLATE_LABEL: Record<DeckTemplateKind, string> = {
   md: 'Markdown',
   xlsx: 'Excel',
 }
+
+// 和 DeckList 的刪除確認框同一套寫法
+const OVERLAY = 'fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4'
+const PANEL = 'w-full max-w-sm rounded-xl bg-popover p-5 text-popover-foreground'
 
 type Props = {
   decks: Deck[]
@@ -171,125 +175,161 @@ export function ImportDeck({ decks, onImported }: Props) {
           if (file) void handleFile(file)
         }}
       />
-      <Button type="button" variant="outline" onClick={() => inputRef.current?.click()}>
+      <Button type="button" variant="outline" className="h-11" onClick={() => inputRef.current?.click()}>
         <FileUp data-icon="inline-start" aria-hidden="true" />
         匯入牌組
       </Button>
 
       {phase.kind === 'error' && (
-        <div
-          role="alert"
-          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-md rounded-xl border border-destructive/40 bg-card p-4 shadow-lg animate-in fade-in slide-in-from-bottom-2 md:bottom-8"
-        >
-          <p className="flex items-start gap-2 text-sm text-destructive">
-            <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-            {phase.message}
-          </p>
-          <p className="mt-2 text-sm text-muted-foreground">
-            要不要下載 {TEMPLATE_LABEL[phase.template]} 模板？照模板格式填好再匯入就能成功。
-          </p>
-          <div className="mt-3 flex justify-end gap-2">
-            <Button type="button" variant="ghost" size="sm" onClick={() => setPhase({ kind: 'idle' })}>
-              知道了
-            </Button>
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              onClick={() => void downloadDeckTemplate(phase.template)}
-            >
-              <FileDown data-icon="inline-start" aria-hidden="true" />
-              下載模板
-            </Button>
+        <div className={OVERLAY}>
+          <div role="alert" className={PANEL}>
+            <p className="font-medium text-destructive">{phase.message}</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              照 {TEMPLATE_LABEL[phase.template]} 模板的格式填好再匯入。
+            </p>
+            <div className="mt-5 flex justify-end gap-2">
+              <Button type="button" variant="ghost" className="h-11" onClick={() => setPhase({ kind: 'idle' })}>
+                知道了
+              </Button>
+              <Button
+                type="button"
+                variant="outline"
+                className="h-11"
+                onClick={() => void downloadDeckTemplate(phase.template)}
+              >
+                <FileDown data-icon="inline-start" aria-hidden="true" />
+                下載模板
+              </Button>
+            </div>
           </div>
         </div>
       )}
 
       {phase.kind === 'preview' && (
-        <div
-          role="dialog"
-          aria-label="匯入預覽"
-          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-md rounded-xl border border-border bg-card p-5 shadow-lg animate-in fade-in slide-in-from-bottom-2 md:bottom-8"
-        >
-          <h2 className="font-heading font-semibold">匯入預覽</h2>
-          <p className="mt-1 text-sm text-muted-foreground tabular-nums">
-            {phase.bundle.data.name} · {phase.bundle.data.cards.length} 張單字卡
-          </p>
+        <div className={OVERLAY}>
+          <div role="dialog" aria-label="匯入預覽" className={PANEL}>
+            <h2 className="font-bold">匯入預覽</h2>
+            <p className="mt-1 text-sm text-muted-foreground tabular-nums">
+              {phase.bundle.data.name} · {phase.bundle.data.cards.length} 張單字卡
+            </p>
 
-          {phase.duplicate ? (
-            <>
-              <p className="mt-3 flex items-start gap-2 rounded-lg bg-destructive/10 p-3 text-sm text-destructive">
-                <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-                已存在同名牌組。「取代」將刪除原牌組的 {phase.duplicate.cards.length}{' '}
-                張卡片與其練習統計，無法復原。
-              </p>
-              <div className="mt-4 flex flex-wrap justify-end gap-2">
-                <Button type="button" variant="ghost" disabled={busy} onClick={() => setPhase({ kind: 'idle' })}>
+            {phase.duplicate ? (
+              <>
+                <p className="mt-3 text-sm text-destructive">
+                  已存在同名牌組。「取代」將刪除原牌組的 {phase.duplicate.cards.length}{' '}
+                  張卡片與其練習統計，無法復原。
+                </p>
+                <div className="mt-5 flex flex-wrap justify-end gap-2">
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    className="h-11"
+                    disabled={busy}
+                    onClick={() => setPhase({ kind: 'idle' })}
+                  >
+                    取消
+                  </Button>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="h-11"
+                    disabled={busy}
+                    onClick={() => void confirmImport('keep-both')}
+                  >
+                    另存新名
+                  </Button>
+                  <Button
+                    type="button"
+                    variant="destructive"
+                    className="h-11"
+                    disabled={busy}
+                    onClick={() => void confirmImport('replace')}
+                  >
+                    取代
+                  </Button>
+                </div>
+              </>
+            ) : (
+              <div className="mt-5 flex justify-end gap-2">
+                <Button
+                  type="button"
+                  variant="ghost"
+                  className="h-11"
+                  disabled={busy}
+                  onClick={() => setPhase({ kind: 'idle' })}
+                >
                   取消
                 </Button>
-                <Button type="button" variant="outline" disabled={busy} onClick={() => void confirmImport('keep-both')}>
-                  另存新名
-                </Button>
-                <Button type="button" variant="destructive" disabled={busy} onClick={() => void confirmImport('replace')}>
-                  取代
+                <Button type="button" className="h-11" disabled={busy} onClick={() => void confirmImport('normal')}>
+                  確認匯入
                 </Button>
               </div>
-            </>
-          ) : (
-            <div className="mt-4 flex justify-end gap-2">
-              <Button type="button" variant="ghost" disabled={busy} onClick={() => setPhase({ kind: 'idle' })}>
-                取消
-              </Button>
-              <Button type="button" disabled={busy} onClick={() => void confirmImport('normal')}>
-                確認匯入
-              </Button>
-            </div>
-          )}
+            )}
+          </div>
         </div>
       )}
 
       {phase.kind === 'csv-preview' && (
-        <div
-          role="dialog"
-          aria-label="CSV 匯入預覽"
-          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-md rounded-xl border border-border bg-card p-5 shadow-lg animate-in fade-in slide-in-from-bottom-2 md:bottom-8"
-        >
-          <h2 className="font-heading font-semibold">CSV 匯入預覽</h2>
-          <ul className="mt-2 max-h-40 space-y-1 overflow-y-auto text-sm text-muted-foreground tabular-nums">
-            {phase.decks.map((d) => (
-              <li key={d.id} className="flex items-center justify-between gap-2">
-                <span className="truncate">{d.name}</span>
-                <span className="shrink-0">{d.cards.length} 張</span>
-              </li>
-            ))}
-          </ul>
+        <div className={OVERLAY}>
+          <div role="dialog" aria-label="CSV 匯入預覽" className={PANEL}>
+            <h2 className="font-bold">匯入預覽</h2>
+            <ul className="mt-3 max-h-48 divide-y divide-border overflow-y-auto rounded-lg bg-secondary text-sm tabular-nums">
+              {phase.decks.map((d) => (
+                <li key={d.id} className="flex items-center justify-between gap-2 px-3 py-2">
+                  <span className="truncate">{d.name}</span>
+                  <span className="shrink-0 text-muted-foreground">{d.cards.length} 張</span>
+                </li>
+              ))}
+            </ul>
 
-          {phase.collisions.length > 0 && (
-            <p className="mt-3 flex items-start gap-2 rounded-lg bg-destructive/10 p-3 text-sm text-destructive">
-              <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-              {phase.collisions.length} 副牌組與現有牌組同名。「取代同名」將刪除原牌組（含練習統計，無法復原）；「全部另存新名」會以「名稱
-              (2)」保留兩者。
-            </p>
-          )}
-
-          <div className="mt-4 flex flex-wrap justify-end gap-2">
-            <Button type="button" variant="ghost" disabled={busy} onClick={() => setPhase({ kind: 'idle' })}>
-              取消
-            </Button>
-            {phase.collisions.length > 0 ? (
-              <>
-                <Button type="button" variant="outline" disabled={busy} onClick={() => void confirmCsvImport('keep-both')}>
-                  全部另存新名
-                </Button>
-                <Button type="button" variant="destructive" disabled={busy} onClick={() => void confirmCsvImport('replace')}>
-                  取代同名
-                </Button>
-              </>
-            ) : (
-              <Button type="button" disabled={busy} onClick={() => void confirmCsvImport('keep-both')}>
-                確認匯入
-              </Button>
+            {phase.collisions.length > 0 && (
+              <p className="mt-3 text-sm text-destructive">
+                {phase.collisions.length} 副牌組與現有牌組同名。「取代同名」將刪除原牌組和練習統計，無法復原；「全部另存新名」會兩副都留著。
+              </p>
             )}
+
+            <div className="mt-5 flex flex-wrap justify-end gap-2">
+              <Button
+                type="button"
+                variant="ghost"
+                className="h-11"
+                disabled={busy}
+                onClick={() => setPhase({ kind: 'idle' })}
+              >
+                取消
+              </Button>
+              {phase.collisions.length > 0 ? (
+                <>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="h-11"
+                    disabled={busy}
+                    onClick={() => void confirmCsvImport('keep-both')}
+                  >
+                    全部另存新名
+                  </Button>
+                  <Button
+                    type="button"
+                    variant="destructive"
+                    className="h-11"
+                    disabled={busy}
+                    onClick={() => void confirmCsvImport('replace')}
+                  >
+                    取代同名
+                  </Button>
+                </>
+              ) : (
+                <Button
+                  type="button"
+                  className="h-11"
+                  disabled={busy}
+                  onClick={() => void confirmCsvImport('keep-both')}
+                >
+                  確認匯入
+                </Button>
+              )}
+            </div>
           </div>
         </div>
       )}

@@ -77,7 +77,38 @@ describe('NotifySettings', () => {
 
     await waitFor(() => expect(bridge.syncDecks).toHaveBeenCalled())
     const decks = JSON.parse(state.decks)
-    expect(Object.values(decks)).toEqual([{ name: '高中7000 LV1', cards: [['ability (n.)', '能力']] }])
+    expect(Object.values(decks)).toEqual([{ name: '高中7000 LV1', cards: [['ability (n.)', '能力', 0]] }])
+  })
+
+  it('a daily-words rule hides the deck picker, saves no decks and works without any deck', async () => {
+    const user = userEvent.setup()
+    const { state } = fakeBridge()
+    for (const d of await storage.listDecks()) await storage.deleteDeck(d.id)
+    renderIt()
+
+    await user.click(await screen.findByRole('button', { name: /新增通知/ }))
+    screen.getByRole('radiogroup', { name: '通知內容' })
+    expect(screen.getByRole('radio', { name: '每日單字' })).toBeChecked()
+    expect(screen.queryByText('牌組')).not.toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: '儲存' }))
+
+    expect(JSON.parse(state.rules)[0]).toMatchObject({ content: 'today', deckIds: [], count: 2 })
+    expect(screen.getByText('每日單字 2 個')).toBeInTheDocument()
+  })
+
+  it('switching a rule to daily words keeps its decks but stops syncing them', async () => {
+    const user = userEvent.setup()
+    const { state } = fakeBridge()
+    renderIt()
+
+    await user.click(await screen.findByRole('button', { name: /新增通知/ }))
+    await user.click(screen.getByRole('radio', { name: '每日單字' }))
+    await user.click(screen.getByRole('button', { name: '儲存' }))
+
+    const rule = JSON.parse(state.rules)[0]
+    expect(rule.content).toBe('today')
+    expect(rule.deckIds).toHaveLength(1)
+    await waitFor(() => expect(state.decks).toBe('{}'))
   })
 
   it('test-send reports the result and delete removes the rule', async () => {
@@ -99,7 +130,7 @@ describe('NotifySettings', () => {
     fakeBridge()
     renderIt()
     await user.click(await screen.findByRole('button', { name: /新增通知/ }))
-    await user.click(screen.getByRole('checkbox', { name: '每隔幾小時' }))
+    await user.click(screen.getByRole('radio', { name: '每隔幾小時' }))
     await user.selectOptions(screen.getByLabelText('開始'), '20')
     await user.selectOptions(screen.getByLabelText('結束'), '8')
     expect(screen.getByRole('alert')).toHaveTextContent('開始時間要早於結束時間')

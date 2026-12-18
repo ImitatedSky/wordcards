@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { AlertTriangle, Clock, Layers, Plus, Trash2 } from 'lucide-react'
+import { Plus, Trash2 } from 'lucide-react'
 import type { Deck } from '@/types/deck'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -34,46 +34,38 @@ export function DeckList() {
   }
 
   if (loading) {
-    return (
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2" aria-label="載入中">
-        <div className="h-28 animate-pulse rounded-xl bg-muted" />
-        <div className="h-28 animate-pulse rounded-xl bg-muted" />
-      </div>
-    )
+    return <div className="h-28 animate-pulse rounded-xl bg-secondary" aria-label="載入中" />
   }
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-bold tracking-tight">單字牌組</h1>
+        <h1 className="text-xl font-bold">單字牌組</h1>
         <div className="flex gap-2">
-          <Button type="button" onClick={() => setShowForm(true)}>
+          <ImportDeck decks={decks} onImported={refresh} />
+          <Button type="button" className="h-11" onClick={() => setShowForm(true)}>
             <Plus data-icon="inline-start" aria-hidden="true" />
             新增牌組
           </Button>
-          <ImportDeck decks={decks} onImported={refresh} />
         </div>
       </div>
 
       {showForm && (
-        <form
-          onSubmit={handleCreate}
-          className="flex items-end gap-2 rounded-xl border border-border bg-card p-4 shadow-sm animate-in fade-in slide-in-from-top-2"
-        >
-          <label className="flex-1 space-y-1.5">
-            <span className="block text-sm font-medium">牌組名稱</span>
-            <Input
-              aria-label="牌組名稱"
-              value={name}
-              onChange={(e) => setName(e.target.value)}
-              placeholder="例如：C5 · Johnson's Dictionary"
-              autoFocus
-            />
-          </label>
-          <Button type="submit">建立</Button>
+        <form onSubmit={handleCreate} className="flex gap-2">
+          <Input
+            aria-label="牌組名稱"
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            placeholder="牌組名稱"
+            autoFocus
+          />
+          <Button type="submit" className="h-11">
+            建立
+          </Button>
           <Button
             type="button"
             variant="ghost"
+            className="h-11"
             onClick={() => {
               setShowForm(false)
               setName('')
@@ -85,48 +77,36 @@ export function DeckList() {
       )}
 
       {decks.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center">
-          <Layers className="mx-auto size-10 text-muted-foreground/40" aria-hidden="true" />
-          <p className="mt-3 font-medium">尚無牌組</p>
-          <p className="mt-1 text-sm text-muted-foreground">點「新增牌組」建立第一副，或用「匯入牌組」載入 JSON。</p>
-        </div>
+        <p className="text-muted-foreground">尚無牌組</p>
       ) : (
-        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {decks.map((d, i) => {
+        <ul className="divide-y divide-border overflow-hidden rounded-xl bg-secondary">
+          {decks.map((d) => {
             const lastReviewed = d.cards.reduce<number | null>((acc, c) => {
               if (c.stats.lastReviewedAt == null) return acc
               return acc == null || c.stats.lastReviewedAt > acc ? c.stats.lastReviewedAt : acc
             }, null)
             return (
-              <li
-                key={d.id}
-                className="relative animate-in fade-in slide-in-from-bottom-2 fill-mode-both"
-                style={{ animationDelay: `${Math.min(i, 8) * 40}ms` }}
-              >
+              <li key={d.id} className="flex items-center">
                 <Link
                   to={`/vocab/${d.id}`}
-                  className="group block h-full rounded-xl border border-border bg-card p-4 pb-10 shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="flex min-h-14 min-w-0 flex-1 items-center justify-between gap-3 py-2 pl-4 pr-2 outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
                 >
-                  <div className="flex items-start justify-between gap-2">
-                    <span className="font-heading font-semibold group-hover:text-primary">{d.name}</span>
-                    <span className="shrink-0 rounded-full bg-primary/10 px-2 py-0.5 text-xs font-medium tabular-nums text-primary">
-                      {d.cards.length} 張
-                    </span>
+                  <div className="min-w-0">
+                    <div className="truncate font-medium">{d.name}</div>
+                    {lastReviewed && (
+                      <div className="text-sm text-muted-foreground">
+                        最近練習 {new Date(lastReviewed).toLocaleDateString()}
+                      </div>
+                    )}
                   </div>
-                  {lastReviewed && (
-                    <p className="mt-2 flex items-center gap-1 text-xs text-muted-foreground">
-                      <Clock className="size-3.5" aria-hidden="true" />
-                      最近練習：{new Date(lastReviewed).toLocaleString()}
-                    </p>
-                  )}
+                  <span className="shrink-0 text-sm tabular-nums text-muted-foreground">{d.cards.length}</span>
                 </Link>
                 <Button
                   type="button"
                   variant="ghost"
-                  size="icon-sm"
                   aria-label={`刪除牌組 ${d.name}`}
                   onClick={() => setPendingDelete(d)}
-                  className="absolute bottom-2 right-2 text-muted-foreground/60 hover:bg-destructive/10 hover:text-destructive"
+                  className="mr-1 size-11 shrink-0 text-muted-foreground hover:text-destructive"
                 >
                   <Trash2 aria-hidden="true" />
                 </Button>
@@ -138,25 +118,36 @@ export function DeckList() {
 
       {pendingDelete && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-foreground/40 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4"
           onClick={() => setPendingDelete(null)}
         >
           <div
             role="dialog"
             aria-label="刪除牌組確認"
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-sm rounded-2xl border border-border bg-card p-5 shadow-lg animate-in fade-in zoom-in-95"
+            className="w-full max-w-sm rounded-xl bg-popover p-5 text-popover-foreground"
           >
-            <h2 className="font-heading font-semibold">刪除牌組「{pendingDelete.name}」？</h2>
-            <p className="mt-2 flex items-start gap-2 rounded-lg bg-destructive/10 p-3 text-sm text-destructive">
-              <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+            <h2 className="font-bold">刪除牌組「{pendingDelete.name}」？</h2>
+            <p className="mt-2 text-sm text-muted-foreground">
               將刪除 {pendingDelete.cards.length} 張單字卡與其練習統計，無法復原。
             </p>
-            <div className="mt-4 flex justify-end gap-2">
-              <Button type="button" variant="ghost" disabled={busy} onClick={() => setPendingDelete(null)}>
+            <div className="mt-5 flex justify-end gap-2">
+              <Button
+                type="button"
+                variant="ghost"
+                className="h-11"
+                disabled={busy}
+                onClick={() => setPendingDelete(null)}
+              >
                 取消
               </Button>
-              <Button type="button" variant="destructive" disabled={busy} onClick={() => void handleDelete()}>
+              <Button
+                type="button"
+                variant="destructive"
+                className="h-11"
+                disabled={busy}
+                onClick={() => void handleDelete()}
+              >
                 <Trash2 data-icon="inline-start" aria-hidden="true" />
                 刪除
               </Button>

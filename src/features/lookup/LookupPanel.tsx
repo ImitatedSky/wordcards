@@ -12,10 +12,10 @@ import { cardFields, lookupAll, type LookupResult } from './fill'
 import { WordSearch } from './WordSearch'
 
 const PIECE_STYLE = {
-  prefix: 'bg-blue-600 text-white',
-  root: 'bg-orange-600 text-white',
-  suffix: 'bg-teal-700 text-white',
-  link: 'bg-muted text-muted-foreground',
+  prefix: 'bg-chart-1 text-chart-foreground',
+  root: 'bg-chart-2 text-chart-foreground',
+  suffix: 'bg-chart-3 text-chart-foreground',
+  link: 'bg-secondary text-muted-foreground',
 } as const
 
 const LAST_DECK_KEY = 'lookup.lastDeck'
@@ -94,10 +94,10 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
         <article className="space-y-5">
           <header className="space-y-1">
             <div className="flex flex-wrap items-baseline gap-3">
-              <h1 className="text-3xl font-bold tracking-tight">{word}</h1>
+              <h1 className="text-3xl font-bold">{word}</h1>
               {result.entry?.phonetic && <span className="text-muted-foreground">/{result.entry.phonetic}/</span>}
               {canSpeak() && (
-                <Button type="button" variant="ghost" size="icon" aria-label="發音" onClick={() => speakWord(word)}>
+                <Button type="button" variant="ghost" size="icon" className="size-11" aria-label="發音" onClick={() => speakWord(word)}>
                   <Volume2 className="size-5" aria-hidden="true" />
                 </Button>
               )}
@@ -105,7 +105,7 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
             {result.entry?.tags.length ? (
               <div className="flex flex-wrap gap-1.5">
                 {result.entry.tags.map((t) => (
-                  <span key={t} className="rounded-md bg-muted px-2 py-0.5 text-xs">
+                  <span key={t} className="rounded-md bg-secondary px-2 py-0.5 text-sm">
                     {t}
                   </span>
                 ))}
@@ -124,7 +124,7 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
               {result.pieces.map((p, i) => (
                 <div key={i} className={cn('flex flex-col rounded-xl px-3 py-2', PIECE_STYLE[p.type])}>
                   <span className="text-2xl font-bold leading-tight">{p.part}</span>
-                  <span className="text-xs opacity-90">{p.meaning || ' '}</span>
+                  <span className="text-sm">{p.meaning || ' '}</span>
                 </div>
               ))}
             </div>
@@ -133,14 +133,14 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
           {result.entry?.forms.length ? (
             <p className="text-sm text-muted-foreground">{result.entry.forms.join('　')}</p>
           ) : null}
-          {example && <p className="italic">{example}</p>}
+          {example && <p>{example}</p>}
 
           {family.length > 0 && (
             <section aria-label="同根字" className="space-y-2">
               <h2 className="text-sm font-medium text-muted-foreground">同根字</h2>
               <div className="flex flex-wrap gap-2">
                 {family.map((w) => (
-                  <Button key={w} type="button" variant="outline" size="sm" onClick={() => go(w)}>
+                  <Button key={w} type="button" variant="secondary" className="h-11 text-base" onClick={() => go(w)}>
                     {w}
                   </Button>
                 ))}
@@ -148,7 +148,7 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
             </section>
           )}
 
-          <section aria-label="加入牌組" className="space-y-2 rounded-xl border border-border bg-card p-4">
+          <section aria-label="加入牌組" className="space-y-2">
             {inDecks.length > 0 && (
               <p className="text-sm text-muted-foreground">已在：{inDecks.map((d) => d.name).join('、')}</p>
             )}
@@ -160,7 +160,7 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
                   aria-label="加入哪副牌組"
                   value={target?.id}
                   onChange={(e) => setDeckId(e.target.value)}
-                  className="h-11 min-w-0 flex-1 rounded-lg border border-border bg-background px-3 text-base"
+                  className="h-11 min-w-0 flex-1 rounded-lg border border-input bg-card px-3 text-base outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   {decks.map((d) => (
                     <option key={d.id} value={d.id}>

@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { ArrowRight, Check, CircleHelp, Volume2, X } from 'lucide-react'
 import type { Card } from '@/types/deck'
 import { Button } from '@/components/ui/button'
+import { PartOfSpeech } from '@/components/common/PartOfSpeech'
 import { headwordOf } from '@/utils/headword'
 import { canSpeak, speakWord } from '@/utils/speech'
 import { cn } from '@/lib/utils'
@@ -55,7 +56,7 @@ export function FlipMode({ card, phase, onSubmit, onNext }: Props) {
   }
 
   return (
-    <div className="mx-auto max-w-xl space-y-6">
+    <div className="space-y-6">
       {/* Draggable 3D flip card */}
       <div
         className={cn('relative touch-none select-none', !revealed && 'cursor-grab active:cursor-grabbing')}
@@ -71,17 +72,17 @@ export function FlipMode({ card, phase, onSubmit, onNext }: Props) {
       >
         {/* Direction hints while dragging */}
         {hint === 'correct' && (
-          <span className="absolute -top-3 right-2 z-10 flex items-center gap-1 rounded-full bg-success px-2.5 py-1 text-xs font-bold text-success-foreground">
+          <span className="absolute -top-3 right-2 z-10 flex items-center gap-1 rounded-full bg-success px-3 py-1 text-sm font-bold text-success-foreground">
             <Check className="size-3.5" aria-hidden="true" /> 會
           </span>
         )}
         {hint === 'incorrect' && (
-          <span className="absolute -top-3 left-2 z-10 flex items-center gap-1 rounded-full bg-destructive px-2.5 py-1 text-xs font-bold text-destructive-foreground">
+          <span className="absolute -top-3 left-2 z-10 flex items-center gap-1 rounded-full bg-destructive px-3 py-1 text-sm font-bold text-destructive-foreground">
             <X className="size-3.5" aria-hidden="true" /> 不會
           </span>
         )}
         {hint === 'uncertain' && (
-          <span className="absolute -top-3 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1 rounded-full bg-chart-3 px-2.5 py-1 text-xs font-bold text-foreground">
+          <span className="absolute -top-3 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1 rounded-full bg-foreground px-3 py-1 text-sm font-bold text-background">
             <CircleHelp className="size-3.5" aria-hidden="true" /> 不確定
           </span>
         )}
@@ -96,70 +97,66 @@ export function FlipMode({ card, phase, onSubmit, onNext }: Props) {
             )}
           >
             {/* Front */}
-            <div className="overflow-y-auto rounded-2xl border border-border bg-card shadow-md backface-hidden [grid-area:1/1]">
+            <div className="overflow-y-auto rounded-xl bg-secondary backface-hidden [grid-area:1/1]">
               <div className="flex min-h-full flex-col items-center justify-center gap-2 p-8 text-center">
-                <span className="text-xs font-medium uppercase tracking-widest text-muted-foreground">正面</span>
-                <span className="flex items-center gap-1.5 font-heading text-3xl font-bold">
-                  {card.front}
+                <span className="flex items-center gap-1 text-3xl font-bold">
+                  {headwordOf(card)}
                   {canSpeak() && (
                     <Button
                       type="button"
                       variant="ghost"
-                      size="icon-sm"
+                      size="icon"
                       aria-label="唸出單字"
                       onClick={(e) => {
                         e.stopPropagation()
                         speakWord(headwordOf(card))
                       }}
                       onPointerDown={(e) => e.stopPropagation()}
-                      className="shrink-0 text-primary hover:bg-primary/10"
+                      className="shrink-0"
                     >
                       <Volume2 aria-hidden="true" />
                     </Button>
                   )}
                 </span>
-                {card.pronunciation && <span className="text-sm text-muted-foreground">{card.pronunciation}</span>}
+                <PartOfSpeech card={card} />
+                {card.pronunciation && <span className="text-muted-foreground">{card.pronunciation}</span>}
               </div>
             </div>
             {/* Back */}
-            <div className="rotate-y-180 overflow-y-auto rounded-2xl border border-primary/30 bg-card shadow-md backface-hidden [grid-area:1/1]">
+            <div className="rotate-y-180 overflow-y-auto rounded-xl bg-secondary backface-hidden [grid-area:1/1]">
               <div className="flex min-h-full flex-col items-center justify-center gap-2 p-8 text-center">
-                <span className="text-xs font-medium uppercase tracking-widest text-primary">背面</span>
-                <span className="text-2xl font-semibold">{card.back}</span>
-                {card.example && <p className="mt-1 text-sm italic text-muted-foreground">{card.example}</p>}
+                <span className="text-xl font-bold">{card.back}</span>
+                {card.example && <p className="mt-1 text-muted-foreground">{card.example}</p>}
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Always occupies its line so the buttons below never shift */}
-      <p className={cn('text-center text-sm text-muted-foreground', revealed && 'invisible')}>
-        自評後顯示背面 — 也可以直接拖卡片：<span className="text-destructive">← 不會</span>
-        <span className="mx-1 text-foreground/70">↑ 不確定</span>
-        <span className="text-success">會 →</span>
-      </p>
-
       {/* One shared grid row: verdicts and 下一題 sit at the same level,
           下一題 spans the full row width. */}
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid grid-cols-3 gap-2">
         {phase === 'prompting' ? (
           <>
-            <Button type="button" size="lg" variant="destructive" onClick={() => onSubmit('incorrect')}>
+            <Button
+              type="button"
+              size="lg"
+              onClick={() => onSubmit('incorrect')}
+              className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
+            >
               <X data-icon="inline-start" aria-hidden="true" />
               不會
             </Button>
             <Button
               type="button"
               size="lg"
-              variant="outline"
+              variant="secondary"
               onClick={() => onSubmit('uncertain')}
-              className="border-chart-3/60 text-foreground/80 hover:bg-chart-3/10"
             >
               <CircleHelp data-icon="inline-start" aria-hidden="true" />
               不確定
             </Button>
-            <Button type="button" size="lg" onClick={() => onSubmit('correct')} className="bg-success text-success-foreground hover:bg-success/85">
+            <Button type="button" size="lg" onClick={() => onSubmit('correct')} className="bg-success text-success-foreground hover:bg-success/90">
               <Check data-icon="inline-start" aria-hidden="true" />
               會
             </Button>
