@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { Check, Plus, Search, Volume2 } from 'lucide-react'
+import { Check, Plus, Volume2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import { useStorage } from '@/storage/useStorage'
@@ -9,6 +9,7 @@ import { newCard } from '@/features/vocab/factories'
 import { headwordOf } from '@/utils/headword'
 import { canSpeak, speakWord } from '@/utils/speech'
 import { cardFields, lookupAll, type LookupResult } from './fill'
+import { WordSearch } from './WordSearch'
 
 const PIECE_STYLE = {
   prefix: 'bg-blue-600 text-white',
@@ -29,30 +30,7 @@ export function LookupPanel() {
 
   return (
     <div className="space-y-5">
-      <form
-        key={q}
-        role="search"
-        onSubmit={(e) => {
-          e.preventDefault()
-          go(new FormData(e.currentTarget).get('q')?.toString() ?? '')
-        }}
-        className="flex gap-2"
-      >
-        <input
-          name="q"
-          aria-label="要查的英文單字"
-          defaultValue={q}
-          placeholder="輸入英文單字"
-          autoCapitalize="none"
-          autoCorrect="off"
-          spellCheck={false}
-          autoFocus={!q}
-          className="h-12 min-w-0 flex-1 rounded-xl border border-border bg-card px-4 text-base outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        />
-        <Button type="submit" className="h-12 rounded-xl px-5" aria-label="查">
-          <Search className="size-5" aria-hidden="true" />
-        </Button>
-      </form>
+      <WordSearch key={q} initial={q} autoFocus={!q} onGo={go} />
       {q && <WordView key={q} q={q} onGo={go} />}
     </div>
   )

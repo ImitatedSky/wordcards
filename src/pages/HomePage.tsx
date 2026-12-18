@@ -1,8 +1,9 @@
 import { Link, useNavigate } from 'react-router-dom'
-import { ArrowRight, BookOpen, GraduationCap, Layers, Play, Search, WholeWord } from 'lucide-react'
+import { ArrowRight, BookOpen, GraduationCap, Layers, Play, WholeWord } from 'lucide-react'
 import type { Deck } from '@/types/deck'
 import { FloatingWords, type FloatingWordItem } from '@/components/common/FloatingWords'
 import { useDecks } from '@/features/vocab/hooks'
+import { WordSearch } from '@/features/lookup/WordSearch'
 import { cn } from '@/lib/utils'
 
 /** Full word pool, round-robin across decks so early slots mix all decks.
@@ -67,26 +68,10 @@ export function HomePage() {
         <p className="text-muted-foreground">今天也來累積一點雅思單字量吧。</p>
       </section>
 
-      <form
-        role="search"
-        onSubmit={(e) => {
-          e.preventDefault()
-          const q = new FormData(e.currentTarget).get('q')?.toString().trim()
-          if (q) navigate(`/lookup?q=${encodeURIComponent(q.toLowerCase())}`)
-        }}
-        className="relative"
-      >
-        <Search className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-        <input
-          name="q"
-          aria-label="查單字"
-          placeholder="查單字，查到可以直接加入牌組"
-          autoCapitalize="none"
-          autoCorrect="off"
-          spellCheck={false}
-          className="h-12 w-full rounded-xl border border-border bg-card pl-12 pr-4 text-base shadow-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        />
-      </form>
+      <WordSearch
+        placeholder="查單字，查到可以直接加入牌組"
+        onGo={(w) => navigate(`/lookup?q=${encodeURIComponent(w.trim().toLowerCase())}`)}
+      />
 
       {loading ? (
         <div className="grid gap-3 sm:grid-cols-2" aria-hidden="true">

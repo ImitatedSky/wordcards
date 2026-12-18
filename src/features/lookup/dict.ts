@@ -14,7 +14,7 @@ export type DictEntry = {
   tags: string[]
 }
 
-type Raw = Record<string, [string, string, string, string]>
+type Raw = Record<string, [string, string, string, string, number]>
 
 const FORM_LABEL: Record<string, string> = {
   p: '過去式', d: '過去分詞', i: '現在分詞', '3': '第三人稱單數', r: '比較級', t: '最高級', s: '複數',
@@ -58,6 +58,19 @@ export function candidates(word: string): string[] {
   if (w.endsWith('ed')) c.push(w.slice(0, -2), w.slice(0, -1))
   if (w.endsWith('ing')) c.push(w.slice(0, -3), w.slice(0, -3) + 'e')
   return c.filter((x) => x.length > 1)
+}
+
+/** Up to n dictionary words starting with prefix, most common first. */
+export async function suggest(prefix: string, n = 8): Promise<{ word: string; meaning: string }[]> {
+  const p = prefix.toLowerCase().trim()
+  if (!/^[a-z][a-z'-]*$/.test(p)) return []
+  const data = await shard(p[0])
+  const rank = (w: string) => (w === p ? -1 : data[w][4] || 1e9)
+  return Object.keys(data)
+    .filter((w) => w.startsWith(p))
+    .sort((a, b) => rank(a) - rank(b) || a.localeCompare(b))
+    .slice(0, n)
+    .map((w) => ({ word: w, meaning: shortMeaning(data[w][1]).split('；')[0] }))
 }
 
 function toEntry(word: string, [phonetic, translation, exchange, tag]: Raw[string]): DictEntry {

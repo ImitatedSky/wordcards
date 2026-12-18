@@ -5,7 +5,9 @@
  * Traditional (Taiwan) with opencc-js.
  *
  * Output: public/dict/<hash>/<a-z>.json, one object per first letter:
- *   { "<word>": [phonetic, translation, exchange, tag] }
+ *   { "<word>": [phonetic, translation, exchange, tag, rank] }
+ * rank is the word's frequency rank (lower = more common, 0 = unranked), for
+ * ordering search suggestions.
  * and src/features/lookup/dict-version.json naming <hash>, which the app imports.
  * Android leaves dict/ out of the APK and fetches each file from the site
  * (remote_assets.json), like the fonts. The app caches those files forever,
@@ -65,7 +67,9 @@ for (const line of lines.slice(1)) {
   // drop the 「[網絡]」 web-sourced line; keep at most 4 senses
   const tr = r[col.translation].split('\\n').filter((s) => !s.startsWith('[网络]')).slice(0, 4).join('\n')
   if (!tr) continue
-  ;(shards[word[0]] ??= {})[word] = [r[col.phonetic], toTw(tr), r[col.exchange], tag]
+  const ranks = [bnc, frq].filter((n) => n > 0)
+  const rank = ranks.length ? Math.min(...ranks) : 0
+  ;(shards[word[0]] ??= {})[word] = [r[col.phonetic], toTw(tr), r[col.exchange], tag, rank]
   kept++
 }
 
