@@ -1,0 +1,225 @@
+{
+  "id": "21",
+  "unit": "E",
+  "title": "who / which / that / whose",
+  "rule": "人 who，東西 which，「他的 X」whose。",
+  "steps": [
+    "看空格前的名詞：人 who，東西 which",
+    "後面的名詞是「他的 X」：whose",
+    "that 可代替前兩者，逗號、介系詞後不行"
+  ],
+  "good": "The man who called you is my boss.",
+  "bad": "The man which called you is my boss.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The woman ___ lives next door is a nurse.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "what"
+      ],
+      "correctIndex": 0,
+      "explanation": "前面是人 the woman，用 who。which 給東西用；whose 後面要接名詞，lives 是動詞；what 前面不能有名詞。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This is the bus ___ goes to the airport.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "where"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面是東西 the bus，用 which。who 給人用；whose 後面要接名詞；where 後面要完整句子，這裡 goes 缺主詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I know a girl ___ mother is a famous singer.",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "correctIndex": 3,
+      "explanation": "mother 是「那個女孩的」媽媽，用 whose。who、whom、which 放進去，mother 前面都少了「她的」。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The phone ___ I bought last week is already broken.",
+      "options": [
+        "who",
+        "that",
+        "whose",
+        "what"
+      ],
+      "correctIndex": 1,
+      "explanation": "前面是東西，可以用 which 或 that，選項只有 that。who 給人用；whose 後面要接名詞，I 不是；what 前面不能有名詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "My sister, ___ lives in Tainan, visits us every month.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面是人，用 who。有逗號就不能用 that；which 給東西用；whose 後面要接名詞，lives 是動詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This is the company for ___ my father works.",
+      "options": [
+        "which",
+        "that",
+        "who",
+        "where"
+      ],
+      "correctIndex": 0,
+      "explanation": "前面是東西 the company，用 which。介系詞 for 後面不能用 that；who 給人用；for where 沒有這種寫法。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The students ___ study hard usually pass the test. (who / which / whose)",
+      "answers": [
+        "who",
+        "that"
+      ],
+      "explanation": "前面是人 the students，後面 study 缺主詞，用 who，寫 that 也對。which 給東西用；whose 後面要接名詞。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "She lives in a house ___ roof is red. (who / which / whose)",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "roof 是「那棟房子的」屋頂，用 whose。whose 不只給人用，東西也可以。which 放進去，roof 前面少了「它的」。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The doctor ___ helped my mother was very kind.",
+      "options": [
+        "which",
+        "who",
+        "what",
+        "where"
+      ],
+      "correctIndex": 1,
+      "explanation": "前面是人 the doctor，用 who。which 給東西用；what 前面不能有名詞；where 後面要完整句子，這裡 helped 缺主詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We stayed at a hotel ___ has a big pool.",
+      "options": [
+        "who",
+        "when",
+        "where",
+        "which"
+      ],
+      "correctIndex": 3,
+      "explanation": "has 前面缺主詞，hotel 是東西，用 which。別看到地方就選 where，where、when 後面要完整句子；who 給人用。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The boy ___ bike was stolen is crying.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "when"
+      ],
+      "correctIndex": 0,
+      "explanation": "bike 是「那個男孩的」腳踏車，用 whose。who、which 放進去，bike 前面少了「他的」；when 前面要是時間。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Taipei 101, ___ was built in 2004, is very tall.",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "what"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面是東西，用 which。有逗號不能用 that；who 給人用；what 前面不能有名詞。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "She is the teacher from ___ I learned English.",
+      "options": [
+        "that",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "correctIndex": 3,
+      "explanation": "介系詞後面，人要用 whom，不用 who。from 後面不能用 that；which 給東西用；whose 後面要接名詞，I 不是。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The people ___ we met at the party were friendly.",
+      "options": [
+        "which",
+        "whose",
+        "that",
+        "what"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面是人，可以用 who 或 that，選項只有 that。which 給東西用；whose 後面要接名詞，we 不是；what 前面不能有名詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "I have a friend ___ dog cries all night. (who / which / whose)",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "dog 是「那個朋友的」狗，用 whose。who、which 放進去，dog 前面少了「他的」。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "The train ___ leaves at nine is always full. (who / which / whose)",
+      "answers": [
+        "which",
+        "that"
+      ],
+      "explanation": "前面是東西 the train，後面 leaves 缺主詞，用 which，寫 that 也對。who 給人用；whose 後面要接名詞。"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "20",
+  "unit": "D",
+  "title": "和事實相反：if + 過去式，would + 原形",
+  "rule": "和事實相反：if 用過去式，另一半用 would。",
+  "steps": [
+    "另一半有 would / could：if 那半用過去式",
+    "if 那半是過去式：另一半用 would + 原形",
+    "if 那半的 be 動詞用 were，考試不寫 was"
+  ],
+  "good": "If I had more time, I would help you.",
+  "bad": "If I had more time, I will help you.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If I ___ more money, I would buy a new car.",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "correctIndex": 1,
+      "explanation": "另一半有 would，是在講和事實相反的假設，if 那半用過去式 had。have、will have 是真的可能發生時才用；having 不是動詞。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If we had a bigger office, we ___ more staff.",
+      "options": [
+        "would hire",
+        "will hire",
+        "hire",
+        "hired"
+      ],
+      "correctIndex": 0,
+      "explanation": "if 那半是過去式 had，另一半用 would 加原形。will hire、hire 要配現在式的 if；hired 少了 would。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If I ___ you, I would accept the offer.",
+      "options": [
+        "am",
+        "be",
+        "were",
+        "will be"
+      ],
+      "correctIndex": 2,
+      "explanation": "我不可能是你，和事實相反；if 那半的 be 動詞一律用 were。am、will be 是現在和未來的寫法；be 是原形，不能直接放。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If she ___ the answer, she would tell us.",
+      "options": [
+        "knows",
+        "will know",
+        "known",
+        "knew"
+      ],
+      "correctIndex": 3,
+      "explanation": "另一半有 would，if 那半用過去式，know 的過去式是 knew。knows、will know 不能配 would；known 是 p.p.，不是過去式。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If Ms. Lin ___ time tomorrow, she will join us.",
+      "options": [
+        "had",
+        "has",
+        "would have",
+        "having"
+      ],
+      "correctIndex": 1,
+      "explanation": "另一半是 will，表示真的可能發生，照第 19 課用現在式 has。had 要配 would；would have 不放在 if 那半；having 不是動詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I wish I ___ a bigger desk.",
+      "options": [
+        "had",
+        "have",
+        "will have",
+        "has"
+      ],
+      "correctIndex": 0,
+      "explanation": "I wish 講的是現在做不到的願望，跟 if 的假設一樣用過去式 had。have、has 是現在式；will have 是未來。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "If I ___ near the office, I would walk to work. (live)",
+      "answers": [
+        "lived"
+      ],
+      "explanation": "另一半有 would，是假設（其實不住附近），if 那半用過去式 lived。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "She would get the job if she ___ English well. (speak)",
+      "answers": [
+        "spoke",
+        "could speak"
+      ],
+      "explanation": "前半有 would，是假設，if 那半用過去式；speak 的過去式是 spoke。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If he ___ harder, he would pass the test.",
+      "options": [
+        "studies",
+        "will study",
+        "studied",
+        "studying"
+      ],
+      "correctIndex": 2,
+      "explanation": "另一半有 would，if 那半用過去式 studied。studies、will study 不能配 would；studying 不是動詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If the tickets were cheaper, more people ___ to the show.",
+      "options": [
+        "will come",
+        "come",
+        "came",
+        "would come"
+      ],
+      "correctIndex": 3,
+      "explanation": "if 那半是過去式 were，另一半用 would come。will come、come 要配現在式的 if；came 少了 would。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If I ___ the manager, I would change the rule.",
+      "options": [
+        "were",
+        "am",
+        "being",
+        "will be"
+      ],
+      "correctIndex": 0,
+      "explanation": "我不是經理，和事實相反，if 那半的 be 動詞用 were。am、will be 不能配 would；being 不是動詞。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We ___ you if we knew the answer.",
+      "options": [
+        "will tell",
+        "would tell",
+        "tell",
+        "told"
+      ],
+      "correctIndex": 1,
+      "explanation": "if 那半是過去式 knew，另一半用 would tell。will tell、tell 要配現在式；told 少了 would。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If the store ___ open tomorrow, I will buy some milk.",
+      "options": [
+        "were",
+        "is",
+        "would be",
+        "be"
+      ],
+      "correctIndex": 1,
+      "explanation": "另一半是 will，表示真的可能發生，if 那半用現在式 is。were、would be 是假設用的；be 是原形，不能直接放。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I wish my office ___ closer to my home.",
+      "options": [
+        "is",
+        "will be",
+        "be",
+        "were"
+      ],
+      "correctIndex": 3,
+      "explanation": "I wish 講和事實相反的願望，be 動詞用 were。is 是現在式；will be 是未來；be 是原形。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "If I knew her number, I ___ her now. (will call)",
+      "answers": [
+        "would call"
+      ],
+      "explanation": "if 那半是過去式 knew，是假設（其實不知道），另一半把 will 改成 would，寫 would call。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "If we ___ a bigger budget, we could hire two more people. (have)",
+      "answers": [
+        "had"
+      ],
+      "explanation": "另一半有 could，和 would 一樣是假設，if 那半用過去式 had。"
+    }
+  ]
+}

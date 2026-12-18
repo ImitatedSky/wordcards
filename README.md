@@ -80,6 +80,17 @@ ECDICT 原檔 66 MB 不進 repo，要更新字典時下載 `ecdict.csv` 再跑
 `node tools/build-dict.mjs path/to/ecdict.csv`。內容一變資料夾名稱就跟著變，App 快取的舊檔不會被誤用。
 
 字根拆解的資料在 `src/features/lookup/affixes.json`、`roots.json`。
+改過例字或重建字典後跑 `node tools/bake-root-examples.mjs`，把例字的中文寫回去。
+
+`src/features/lookup/derived.json`（teacher → teach + er 這類衍生字）由
+[`tools/build-derivations.mjs`](tools/build-derivations.mjs) 從
+[MorphyNet](https://github.com/kbatsuren/MorphyNet) 的英文衍生表產生。MorphyNet 取自 Wiktionary，
+以 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 授權，`derived.json` 也以同一授權釋出。
+
+## 內建文法課程
+
+一課一個檔，放在 `data/grammar-course/lessons/NN.json`。改完跑 `node tools/build-grammar-course.mjs`，
+驗證後合併成 `src/features/grammar/course/course.json`；加 `--check NN` 只驗證不輸出。
 
 ## Android 版：不打包的大型資源
 

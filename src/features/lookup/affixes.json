@@ -7,23 +7,55 @@
    ],
    "meaning_zh": "無、不",
    "meaning_en": "not, without",
-   "origin": "Greek",
+   "origin": "Greek a-, an- 'not, without'",
+   "explain_zh": "a（沒有）＋ typical（典型的）→ atypical 非典型的。母音或 h 前變 an：an ＋ archy（統治）→ 沒人統治，anarchy 無政府狀態。",
    "examples": [
     "atypical",
     "amoral",
-    "anarchy"
+    "asymmetry",
+    "atheist",
+    "apathy",
+    "anonymous",
+    "anarchy",
+    "atom"
+   ],
+   "examples_zh": [
+    "非典型的",
+    "不屬於道德範疇的, 無從區分是非的",
+    "不勻稱, 不對稱",
+    "無神論者",
+    "無感情, 無興趣, 冷漠",
+    "姓氏不詳的, 無名的, 無特色的",
+    "無政府狀態, 政治混亂",
+    "原子, 核能, 微粒, 微量"
    ]
   },
   {
    "form": "a",
    "variants": [],
-   "meaning_zh": "在…上、處於",
+   "meaning_zh": "在…上、處於…狀態",
    "meaning_en": "on, in a state of",
-   "origin": "Old English",
+   "origin": "Old English on 'on, in'",
+   "explain_zh": "a（處於）＋ sleep（睡）→ asleep 睡著的；a ＋ board（船板）→ 在船上，aboard。和表示「不」的希臘字首 a- 不同，這個 a 接在英文本土的短字前面。",
    "examples": [
     "asleep",
+    "alive",
+    "ahead",
+    "aside",
+    "away",
     "aboard",
-    "ashore"
+    "ashore",
+    "abroad"
+   ],
+   "examples_zh": [
+    "睡著的, 長眠的, 麻木的",
+    "活著的, 活潑的, 敏感的, 熱鬧的",
+    "領先的, 預先的, 向前的",
+    "小聲說的話, 旁白",
+    "離去",
+    "在船上, 在火車上, 在飛機上",
+    "向岸, 在岸上",
+    "往國外, 到室外, 到處"
    ]
   },
   {
@@ -34,12 +66,27 @@
    ],
    "meaning_zh": "離開",
    "meaning_en": "away from",
-   "origin": "Latin",
+   "origin": "Latin ab 'away from'",
+   "explain_zh": "ab（離開）＋ normal（正常）→ 離開正常，abnormal 不正常的。c、t 前寫成 abs（abstract、abstain），少數字只剩 a（avert 轉開）。",
    "examples": [
     "abnormal",
     "absent",
     "abstract",
+    "absorb",
+    "abuse",
+    "abduct",
+    "abstain",
     "avert"
+   ],
+   "examples_zh": [
+    "反常的, 不規則的, 變態的, 畸形的",
+    "缺席的, 不在的, 缺乏的, 漫不經心的",
+    "抽象的, 深奧的",
+    "吸收, 使全神貫注, 同化, 買進, 理解, 承受, 忍受, 承擔",
+    "濫用, 虐待, 惡習, 辱罵",
+    "誘拐, 綁架, 使外展",
+    "自制, 戒絕, 棄權, 迴避",
+    "轉開, 避免, 防止"
    ]
   },
   {
@@ -58,18 +105,27 @@
    ],
    "meaning_zh": "朝向、加強",
    "meaning_en": "to, toward",
-   "origin": "Latin",
+   "origin": "Latin ad 'to, toward'",
+   "explain_zh": "ad（朝向）＋ tract（拉）→ 拉過來，attract 吸引。d 會被後面的子音同化：accept、affect、aggressive、allocate、announce、appear、arrive、assist、attract；sc、sp 前只剩 a（ascend、aspect）。",
    "examples": [
-    "adhere",
+    "adapt",
+    "admit",
+    "adjust",
     "accept",
-    "affix",
-    "aggress",
-    "allude",
-    "annex",
+    "affect",
     "appear",
     "arrive",
-    "assist",
     "attract"
+   ],
+   "examples_zh": [
+    "使適應, 改編",
+    "承認, 接受, 允許進入, 容許",
+    "調整, 使適應於, 校準",
+    "接受, 承認, 同意, 相信, 贊成, 承擔, 承兌, 採納, 接納, 容忍",
+    "影響, 感動, 假裝, 模仿, 愛好, 傾向於",
+    "出現, 顯得, 來到",
+    "到達, 抵達",
+    "吸引, 誘惑"
    ]
   },
   {
@@ -77,38 +133,55 @@
    "variants": [
     "amb"
    ],
-   "meaning_zh": "兩邊、雙",
+   "meaning_zh": "兩邊、周圍",
    "meaning_en": "both, around",
-   "origin": "Latin",
+   "origin": "Latin ambi- 'both, around'",
+   "explain_zh": "ambi（兩邊）＋ dextr（右手）→ 兩隻都像右手，ambidextrous 左右手都靈巧的；ambiguous 是「往兩邊走」所以模稜兩可。希臘文的對應字首是 amphi（amphibian 兩棲動物）。",
    "examples": [
     "ambiguous",
+    "ambition",
+    "ambiguity",
+    "ambivalent",
+    "ambient",
     "ambidextrous",
-    "ambition"
-   ]
-  },
-  {
-   "form": "amphi",
-   "variants": [],
-   "meaning_zh": "兩側、周圍",
-   "meaning_en": "both, around",
-   "origin": "Greek",
-   "examples": [
-    "amphibian",
-    "amphitheater"
+    "ambience"
+   ],
+   "examples_zh": [
+    "不明確的, 模稜兩可的",
+    "野心, 志向",
+    "不明確, 含糊",
+    "矛盾的, 模稜兩可的",
+    "周圍的",
+    "兩手俱利的, 搞兩面派的",
+    "周圍環境, 氣氛"
    ]
   },
   {
    "form": "ana",
-   "variants": [
-    "an"
-   ],
-   "meaning_zh": "向上、再、反",
-   "meaning_en": "up, again, back",
-   "origin": "Greek",
+   "variants": [],
+   "meaning_zh": "向上、回、再、徹底",
+   "meaning_en": "up, back, again, thoroughly",
+   "origin": "Greek ana 'up, back, again'",
+   "explain_zh": "ana（徹底）＋ lyze（鬆開）→ 徹底拆開來看，analyze 分析；ana ＋ tomy（切）→ 切開來看，anatomy 解剖學。別和表示「不」的 an- 搞混：anarchy 是 an ＋ archy。",
    "examples": [
+    "analysis",
     "analyze",
+    "analogy",
     "anatomy",
-    "anachronism"
+    "analogous",
+    "anachronism",
+    "anagram",
+    "anabolic"
+   ],
+   "examples_zh": [
+    "分析",
+    "分析, 細察, 分解",
+    "相似, 類似",
+    "剖析, 解剖學, 骨骼, 結構",
+    "類似的, 相似的",
+    "時代錯誤, 不合潮流的人(物)",
+    "迴文構詞法",
+    "合成代謝的"
    ]
   },
   {
@@ -116,11 +189,25 @@
    "variants": [],
    "meaning_zh": "之前",
    "meaning_en": "before",
-   "origin": "Latin",
+   "origin": "Latin ante 'before'",
+   "explain_zh": "ante（之前）＋ ced（走）→ 走在前面的，antecedent 前例、先行詞。別和 anti（反對）搞混；anticipate、antique 的 anti 其實是 ante 的變形。",
    "examples": [
+    "anterior",
     "antecedent",
+    "antenatal",
     "anteroom",
-    "antedate"
+    "antechamber",
+    "antedate",
+    "antebellum"
+   ],
+   "examples_zh": [
+    "前面的, 先前的",
+    "前情, 先行詞",
+    "出生前的",
+    "候見室, 前廳, 休息室",
+    "前廳, 候見室",
+    "先於, 前於",
+    "戰前的, 南北戰爭前的"
    ]
   },
   {
@@ -128,41 +215,57 @@
    "variants": [
     "ant"
    ],
-   "meaning_zh": "反對",
-   "meaning_en": "against",
-   "origin": "Greek",
+   "meaning_zh": "反對、對抗",
+   "meaning_en": "against, opposite",
+   "origin": "Greek anti 'against, opposite'",
+   "explain_zh": "anti（對抗）＋ body（體）→ antibody 抗體。母音前變 ant：ant ＋ onym（名字）→ antonym 反義詞；ant ＋ arctic（北極）→ 北極的對面，Antarctic 南極。",
    "examples": [
+    "antibiotic",
     "antibody",
     "antisocial",
-    "antarctic"
+    "antidote",
+    "antiseptic",
+    "antonym",
+    "antarctic",
+    "antagonist"
+   ],
+   "examples_zh": [
+    "抗生素",
+    "抗體",
+    "不愛社交的, 反社會的, 有害於公眾利益的",
+    "解毒劑, 解毒藥",
+    "抗菌劑, 防腐劑",
+    "反義詞",
+    "南極的, 南極地帶的",
+    "敵手, 對手"
    ]
   },
   {
    "form": "apo",
-   "variants": [
-    "ap"
-   ],
+   "variants": [],
    "meaning_zh": "離開",
-   "meaning_en": "away from",
-   "origin": "Greek",
+   "meaning_en": "away from, off",
+   "origin": "Greek apo 'away from, off'",
+   "explain_zh": "apo（離開）＋ logy（說話）→ 為了脫身而說的話，apology 原本是辯解，後來變成道歉；apo ＋ stle（派送）→ 被派出去的人，apostle 使徒。",
    "examples": [
     "apology",
+    "apologize",
     "apostle",
-    "apogee"
-   ]
-  },
-  {
-   "form": "arch",
-   "variants": [
-    "archi"
+    "apocalypse",
+    "apostrophe",
+    "apogee",
+    "apothecary",
+    "apostasy"
    ],
-   "meaning_zh": "首要、統治",
-   "meaning_en": "chief, ruling",
-   "origin": "Greek",
-   "examples": [
-    "archbishop",
-    "archenemy",
-    "architect"
+   "examples_zh": [
+    "道歉, 辯護",
+    "道歉, 辯解",
+    "基督十二使徒之一, 早期基督教傳士",
+    "啟示, 天啟",
+    "撇號, 呼語法",
+    "遠地點, 最高點, 極點",
+    "藥劑師, 藥房",
+    "叛教, 變節, 脫黨"
    ]
   },
   {
@@ -172,37 +275,55 @@
    ],
    "meaning_zh": "自己",
    "meaning_en": "self",
-   "origin": "Greek",
+   "origin": "Greek autos 'self'",
+   "explain_zh": "auto（自己）＋ bio（生命）＋ graphy（寫）→ 自己寫自己的一生，autobiography 自傳；auto ＋ nomy（法則）→ 自己訂規矩，autonomy 自治。author 不是這個字首（來自拉丁文 auctor）。",
    "examples": [
     "automatic",
+    "automobile",
     "autobiography",
-    "autonomy"
+    "autonomy",
+    "autograph",
+    "autopilot",
+    "autopsy",
+    "authentic"
+   ],
+   "examples_zh": [
+    "自動手槍, 自動機械",
+    "汽車",
+    "自傳",
+    "自治, 自治權",
+    "親筆, 親筆簽名, 手稿",
+    "自動駕駛儀",
+    "驗屍",
+    "可靠的, 可信的, 真正的"
    ]
   },
   {
    "form": "be",
    "variants": [],
-   "meaning_zh": "使成為、加強",
-   "meaning_en": "make, thoroughly",
-   "origin": "Old English",
+   "meaning_zh": "使成為、加強、遍及",
+   "meaning_en": "make, thoroughly, around",
+   "origin": "Old English be- 'about, around, thoroughly'",
+   "explain_zh": "be（使成為）＋ friend（朋友）→ befriend 和…做朋友；be ＋ little（小）→ 把人說小，belittle 貶低。也可以只是加強語氣：be ＋ loved → beloved 深愛的。",
    "examples": [
+    "become",
+    "behave",
     "befriend",
     "belittle",
+    "beloved",
+    "behold",
+    "besiege",
     "bewitch"
-   ]
-  },
-  {
-   "form": "bene",
-   "variants": [
-    "bon"
    ],
-   "meaning_zh": "好",
-   "meaning_en": "good, well",
-   "origin": "Latin",
-   "examples": [
-    "benefit",
-    "benevolent",
-    "bonus"
+   "examples_zh": [
+    "變成, 變得",
+    "舉止端正, 行為規矩",
+    "待人如友, 扶助",
+    "輕視, 貶低",
+    "心愛的",
+    "看到, 注視",
+    "圍攻, 包圍",
+    "施魔法於, 蠱惑, 使著迷"
    ]
   },
   {
@@ -212,24 +333,28 @@
     "bis"
    ],
    "meaning_zh": "二",
-   "meaning_en": "two",
-   "origin": "Latin",
+   "meaning_en": "two, twice",
+   "origin": "Latin bi-, bis 'two, twice'",
+   "explain_zh": "bi（二）＋ cycle（輪）→ 兩個輪子，bicycle 腳踏車；bis（兩次）＋ cuit（烤）→ 烤兩次的 biscuit 餅乾；bin ＋ ocul（眼睛）→ 雙筒望遠鏡 binoculars。別和 bio（生命）搞混。",
    "examples": [
     "bicycle",
+    "bilingual",
+    "bilateral",
+    "biannual",
     "binary",
-    "biscuit"
-   ]
-  },
-  {
-   "form": "bio",
-   "variants": [],
-   "meaning_zh": "生命",
-   "meaning_en": "life",
-   "origin": "Greek",
-   "examples": [
-    "biology",
-    "biography",
-    "biome"
+    "binoculars",
+    "biscuit",
+    "bisect"
+   ],
+   "examples_zh": [
+    "腳踏車",
+    "雙語的",
+    "有兩邊的, 雙邊的, 雙方的",
+    "一年兩次的",
+    "由兩部分組成的, 二進位的, 二元的",
+    "雙目鏡, 雙筒鏡",
+    "餅乾",
+    "分成兩部份, 對分"
    ]
   },
   {
@@ -240,11 +365,27 @@
    ],
    "meaning_zh": "向下、完全",
    "meaning_en": "down, completely",
-   "origin": "Greek",
+   "origin": "Greek kata 'down'",
+   "explain_zh": "cata（向下）＋ strophe（翻轉）→ 整個翻下來，catastrophe 大災難。母音前變 cat（category），h 前變 cath：cath ＋ edra（座位）→ 主教坐下的地方，cathedral 大教堂。",
    "examples": [
     "catalog",
     "catastrophe",
-    "cathode"
+    "category",
+    "catalyst",
+    "cataract",
+    "catapult",
+    "cathedral",
+    "catholic"
+   ],
+   "examples_zh": [
+    "目錄, 大學概況手冊",
+    "大災難, 大禍",
+    "種類, 類項",
+    "觸媒, 接觸劑, 催化劑, 刺激因素, 促進因素",
+    "大瀑布, 奔流, 暴雨, 白內障",
+    "彈射器, 彈弓, 弩炮",
+    "大教堂",
+    "天主教徒"
    ]
   },
   {
@@ -253,12 +394,24 @@
     "cent"
    ],
    "meaning_zh": "百、百分之一",
-   "meaning_en": "hundred",
-   "origin": "Latin",
+   "meaning_en": "hundred, hundredth",
+   "origin": "Latin centum 'hundred'",
+   "explain_zh": "centi（百）＋ pede（腳）→ 百足，centipede 蜈蚣；cent ＋ ury → 一百年，century 世紀。放在公制單位前是百分之一：centimeter 公分。center 不是這個來源。",
    "examples": [
-    "centimeter",
     "century",
-    "centipede"
+    "centimeter",
+    "centipede",
+    "centennial",
+    "centigrade",
+    "cent"
+   ],
+   "examples_zh": [
+    "世紀, 百年",
+    "釐米",
+    "百腳",
+    "百年紀念",
+    "百分度的, 攝氏的",
+    "分"
    ]
   },
   {
@@ -268,58 +421,116 @@
    ],
    "meaning_zh": "環繞",
    "meaning_en": "around",
-   "origin": "Latin",
+   "origin": "Latin circum 'around'",
+   "explain_zh": "circum（環繞）＋ stance（站）→ 站在四周的東西，circumstance 環境、情況；circum ＋ ference（帶）→ 繞一圈，circumference 圓周。circuit 是 circum ＋ it（走）縮短來的。",
    "examples": [
+    "circumstance",
     "circumference",
     "circumvent",
-    "circuit"
+    "circumscribe",
+    "circumspect",
+    "circumnavigate",
+    "circuit",
+    "circumcise"
+   ],
+   "examples_zh": [
+    "環境, 狀況, 事件",
+    "圓周, 周緣, 胸圍",
+    "繞行, 陷害, 包圍, 智取",
+    "在...周圍畫線, 限制",
+    "細心的, 慎重的",
+    "環繞航行",
+    "電路, 環(行)道, 巡迴",
+    "割除...的包皮, 對...進行環切術, 割除...的陰蒂, 淨(心)"
    ]
   },
   {
-   "form": "cis",
-   "variants": [],
-   "meaning_zh": "在此側",
-   "meaning_en": "on this side",
-   "origin": "Latin",
-   "examples": [
-    "cisgender",
-    "cisalpine"
-   ]
-  },
-  {
-   "form": "co",
+   "form": "con",
    "variants": [
     "com",
-    "con",
     "col",
     "cor",
-    "cog"
+    "co"
    ],
-   "meaning_zh": "共同、一起",
-   "meaning_en": "together, with",
-   "origin": "Latin",
+   "meaning_zh": "共同、一起、加強",
+   "meaning_en": "together, with, thoroughly",
+   "origin": "Latin cum 'with, together'",
+   "explain_zh": "con（一起）＋ nect（綁）→ 綁在一起，connect 連接。b、m、p 前變 com（combine），l 前變 col（collect），r 前變 cor（correct），母音或 h 前只剩 co（cooperate、coexist）。有時只是加強語氣：complete 完全填滿。",
    "examples": [
-    "cooperate",
-    "combine",
     "connect",
+    "contain",
+    "combine",
+    "compose",
     "collect",
     "correct",
-    "cognate"
+    "cooperate",
+    "coexist"
+   ],
+   "examples_zh": [
+    "連線, 聯合, 聯絡",
+    "包含, 容納, 控制",
+    "(使)聯合, (使)結合",
+    "組成, 寫作, 作曲, 使平靜",
+    "收集, 聚集, 集中, 蒐集",
+    "正確的, 合適的",
+    "合作, 協力, 配合",
+    "共存"
    ]
   },
   {
    "form": "contra",
    "variants": [
-    "contro",
-    "counter"
+    "contro"
    ],
    "meaning_zh": "反對、相對",
    "meaning_en": "against, opposite",
-   "origin": "Latin",
+   "origin": "Latin contra 'against'",
+   "explain_zh": "contra（相反）＋ dict（說）→ 說相反的話，contradict 反駁、矛盾；contro ＋ vers（轉）→ 轉向對立，controversy 爭議。contract 是 con ＋ tract，不是這個字首。",
    "examples": [
+    "contrary",
+    "contrast",
     "contradict",
+    "contradiction",
+    "contraception",
+    "contraband",
     "controversy",
-    "counteract"
+    "controversial"
+   ],
+   "examples_zh": [
+    "相反的, 矛盾的, 對立的",
+    "差別, 對比, 對照物",
+    "反駁, 與...牴觸, 與...矛盾",
+    "反駁, 矛盾",
+    "避孕, 避孕法",
+    "違禁品, 走私",
+    "論爭, 辯論, 論戰, 爭論",
+    "爭論的, 論爭的, 被議論的"
+   ]
+  },
+  {
+   "form": "counter",
+   "variants": [],
+   "meaning_zh": "反對、反向、對應",
+   "meaning_en": "against, opposite",
+   "origin": "Old French contre 'against'",
+   "explain_zh": "counter（反向）＋ act（行動）→ 用反方向的行動抵銷，counteract；counter ＋ part → 對應的另一方，counterpart。它是 contra 經法文傳進英文的樣子；櫃台的 counter 來自 count（計算），是另一個字。",
+   "examples": [
+    "counterpart",
+    "counterattack",
+    "counteract",
+    "counterproductive",
+    "counterfeit",
+    "counterbalance",
+    "counterclockwise"
+   ],
+   "examples_zh": [
+    "副本, 複本, 配對物, 相應物",
+    "反攻, 反擊",
+    "抵消, 阻礙, 中和",
+    "反生產的；使達不到預期目標的",
+    "贗品, 偽造品",
+    "使平均, 使平衡, 使彌補",
+    "反時針方向的"
    ]
   },
   {
@@ -327,76 +538,106 @@
    "variants": [],
    "meaning_zh": "向下、去除、相反",
    "meaning_en": "down, away, reverse",
-   "origin": "Latin",
+   "origin": "Latin de 'down from, away'",
+   "explain_zh": "de（去除）＋ code（密碼）→ decode 解碼；de（向下）＋ scend（爬）→ 往下爬，descend 下降；de ＋ part（分開）→ 離開 depart。",
    "examples": [
+    "decrease",
     "descend",
+    "destroy",
+    "depart",
+    "decode",
     "defrost",
-    "decode"
+    "degrade",
+    "deduct"
+   ],
+   "examples_zh": [
+    "減少, 減少量",
+    "下降, 世代相傳, 屈尊, 襲擊",
+    "破壞, 毀壞, 消滅",
+    "離開, 出發, 背離, 違反, 去世",
+    "解碼, 譯解",
+    "除霜",
+    "(使)降級, (使)退化",
+    "扣除, 減去"
    ]
   },
   {
    "form": "deca",
    "variants": [
     "dec",
-    "deka"
+    "deci"
    ],
-   "meaning_zh": "十",
-   "meaning_en": "ten",
-   "origin": "Greek",
+   "meaning_zh": "十、十分之一",
+   "meaning_en": "ten, tenth",
+   "origin": "Greek deka 'ten'",
+   "explain_zh": "deca（十）＋ athlon（競賽）→ decathlon 十項全能；decade 是十年。拉丁文同源的 decem 給了 December（羅馬舊曆的第十個月）和 decimal 小數的、decimate；deci（來自拉丁文 decimus 第十）是十分之一，如 decibel 分貝。decide、decay 的 de 是另一個字首。",
    "examples": [
     "decade",
-    "decathlon",
-    "decagon"
-   ]
-  },
-  {
-   "form": "deci",
-   "variants": [],
-   "meaning_zh": "十分之一",
-   "meaning_en": "tenth",
-   "origin": "Latin",
-   "examples": [
     "decimal",
-    "decimeter"
-   ]
-  },
-  {
-   "form": "demi",
-   "variants": [],
-   "meaning_zh": "半",
-   "meaning_en": "half",
-   "origin": "French",
-   "examples": [
-    "demigod",
-    "demitasse"
+    "decathlon",
+    "decibel",
+    "decimate",
+    "deciliter"
+   ],
+   "examples_zh": [
+    "十年, 十",
+    "十進位的, 小數的",
+    "十項運動",
+    "分貝",
+    "每十人殺一人, 大批殺害",
+    "分升, 十分之一升"
    ]
   },
   {
    "form": "di",
-   "variants": [
-    "dis"
-   ],
+   "variants": [],
    "meaning_zh": "二、雙",
    "meaning_en": "two, double",
-   "origin": "Greek",
+   "origin": "Greek dis 'twice'",
+   "explain_zh": "di（二）＋ oxide（氧化物）→ 兩個氧，dioxide 二氧化物；di ＋ lemma（前提）→ 兩個選項都為難，dilemma 兩難。別和 dis 的變體 di（divide）或 dia（穿過）搞混。",
    "examples": [
     "dioxide",
     "dilemma",
+    "diploma",
+    "dichotomy",
+    "diode",
     "diphthong"
+   ],
+   "examples_zh": [
+    "二氧化物",
+    "困境, (進退兩難的)窘境",
+    "文憑, 畢業證書",
+    "兩分, 分裂, 二分法",
+    "二極體",
+    "二合母音, 複合母音, 母音連字"
    ]
   },
   {
    "form": "dia",
-   "variants": [
-    "di"
-   ],
-   "meaning_zh": "穿過、之間",
-   "meaning_en": "through, across",
-   "origin": "Greek",
+   "variants": [],
+   "meaning_zh": "穿過、橫越、之間",
+   "meaning_en": "through, across, between",
+   "origin": "Greek dia 'through, across'",
+   "explain_zh": "dia（穿過）＋ meter（測量）→ 穿過圓心量過去，diameter 直徑；dia ＋ logue（說話）→ 話在兩人之間來回，dialogue 對話。",
    "examples": [
-    "diagonal",
+    "diagram",
     "dialogue",
-    "diameter"
+    "diameter",
+    "diagnose",
+    "diagnosis",
+    "diagonal",
+    "dialect",
+    "diabetes"
+   ],
+   "examples_zh": [
+    "圖表；圖解",
+    "對話",
+    "直徑",
+    "診斷",
+    "診斷",
+    "對角線的, 斜的, 斜紋的",
+    "方言, 同源語",
+    "糖尿病, 多尿症"
    ]
   },
   {
@@ -407,12 +648,27 @@
    ],
    "meaning_zh": "不、分開、相反",
    "meaning_en": "not, apart, opposite",
-   "origin": "Latin",
+   "origin": "Latin dis- 'apart, away'",
+   "explain_zh": "dis（不）＋ agree（同意）→ disagree 不同意；dis（分開）＋ tract（拉）→ 把注意力拉開，distract 使分心。f 前變 dif（differ、difficult），部分子音前只剩 di（divide、digest）。",
    "examples": [
     "disagree",
+    "disappear",
+    "discover",
+    "dislike",
+    "distract",
     "divide",
-    "differ",
-    "diffuse"
+    "different",
+    "difficult"
+   ],
+   "examples_zh": [
+    "不一致, 不適宜",
+    "消失, 不見",
+    "發現, 找到, 暴露",
+    "嫌惡",
+    "轉移, 分心, 使發狂",
+    "分開, 分配, 分裂",
+    "不同的",
+    "困難的"
    ]
   },
   {
@@ -420,11 +676,23 @@
    "variants": [],
    "meaning_zh": "不良、困難",
    "meaning_en": "bad, difficult",
-   "origin": "Greek",
+   "origin": "Greek dys- 'bad, difficult'",
+   "explain_zh": "dys（不良）＋ function（功能）→ dysfunction 功能失調；dys ＋ lexia（讀字）→ 閱讀困難 dyslexia。拼成 y 的是希臘字首 dys，別和拉丁的 dis（不、分開）搞混。",
    "examples": [
     "dysfunction",
+    "dysfunctional",
     "dyslexia",
-    "dystopia"
+    "dystopia",
+    "dysentery",
+    "dystrophy"
+   ],
+   "examples_zh": [
+    "機能不良, 機能障礙",
+    "功能失調的",
+    "誦讀困難",
+    "非理想化的地方",
+    "痢疾",
+    "營養障礙, 營養不良"
    ]
   },
   {
@@ -432,13 +700,27 @@
    "variants": [
     "ex"
    ],
-   "meaning_zh": "向外",
+   "meaning_zh": "向外、出去",
    "meaning_en": "out of",
-   "origin": "Greek",
+   "origin": "Greek ek 'out of'",
+   "explain_zh": "ec（出去）＋ centr（中心）→ 偏離中心的，eccentric 古怪的；ec ＋ stasy（站）→ 魂站到身體外面，ecstasy 狂喜。母音前寫成 ex：ex ＋ odus（路）→ 走出去，exodus 大批離開。和拉丁的 ex 同源、意思相同。",
    "examples": [
     "eccentric",
     "ecstasy",
-    "eclipse"
+    "eclipse",
+    "eclectic",
+    "eczema",
+    "exodus",
+    "exorcise"
+   ],
+   "examples_zh": [
+    "怪人, 偏心圓",
+    "狂喜, 心醉神迷, 忘形",
+    "日食, 月食, (地位名譽等的)消失",
+    "折衷主義者",
+    "溼疹",
+    "大批的離去",
+    "驅邪, 除怪"
    ]
   },
   {
@@ -447,27 +729,78 @@
     "em"
    ],
    "meaning_zh": "使…、放入",
-   "meaning_en": "cause to, put into",
-   "origin": "French",
+   "meaning_en": "cause to be, put into",
+   "origin": "Old French en- 'in, into'",
+   "explain_zh": "en（使）＋ able（能夠）→ enable 使能夠；en ＋ large → enlarge 放大。b、p 前變 em：em ＋ power → 給予權力，empower。",
    "examples": [
     "enable",
-    "enclose",
+    "enlarge",
+    "enrich",
+    "encourage",
+    "endanger",
+    "ensure",
     "empower",
     "embrace"
+   ],
+   "examples_zh": [
+    "使能夠",
+    "擴大, 增大",
+    "使富足, 使肥沃",
+    "鼓勵, 支援, 激勵",
+    "危及",
+    "確定, 保證, 擔保, 保護",
+    "授予權力, 允許, 使能夠",
+    "擁抱"
+   ]
+  },
+  {
+   "form": "en",
+   "variants": [
+    "em"
+   ],
+   "meaning_zh": "在…裡面",
+   "meaning_en": "in, within",
+   "origin": "Greek en 'in'",
+   "explain_zh": "en（裡面）＋ erg（作用）→ 內含的作用力，energy 能量；p、b 前變 em：em ＋ pathy（感受）→ 感受進到對方心裡，empathy 同理心。這個 en 只出現在希臘來源的字，和法文來的 en（使…）不同。",
+   "examples": [
+    "energy",
+    "enthusiasm",
+    "endemic",
+    "encyclopedia",
+    "empathy",
+    "emphasis"
+   ],
+   "examples_zh": [
+    "精力, 精神, 活力, 能量",
+    "巨大的熱情, 熱心",
+    "地方病",
+    "百科全書",
+    "移情作用, 共鳴",
+    "強調, 加強, 重點, 強語氣"
    ]
   },
   {
    "form": "endo",
-   "variants": [
-    "end"
-   ],
+   "variants": [],
    "meaning_zh": "內部",
-   "meaning_en": "within",
-   "origin": "Greek",
+   "meaning_en": "within, inside",
+   "origin": "Greek endon 'within'",
+   "explain_zh": "endo（內部）＋ scope（觀看）→ 伸進體內看的 endoscope 內視鏡；endo ＋ crine（分泌）→ 往體內分泌，endocrine 內分泌的。endorse、endow 不是這個字首（是 en-）。",
    "examples": [
-    "endocrine",
     "endoscope",
-    "endemic"
+    "endoscopy",
+    "endocrine",
+    "endogenous",
+    "endorphin",
+    "endometriosis"
+   ],
+   "examples_zh": [
+    "內窺鏡",
+    "內窺鏡檢查",
+    "內分泌的",
+    "內源的",
+    "內啡肽",
+    "子宮內膜異位"
    ]
   },
   {
@@ -475,27 +808,29 @@
    "variants": [
     "ep"
    ],
-   "meaning_zh": "在上、在外加",
-   "meaning_en": "upon, over",
-   "origin": "Greek",
+   "meaning_zh": "在…之上、附加",
+   "meaning_en": "upon, over, in addition",
+   "origin": "Greek epi 'upon, over'",
+   "explain_zh": "epi（在…上）＋ dem（人民）→ 降臨在人群身上的，epidemic 流行病；epi ＋ center → 震源正上方，epicenter 震央。母音或 h 前變 ep：ep ＋ hemer（一天）→ 只有一天的，ephemeral 短暫的。",
    "examples": [
     "epidemic",
+    "episode",
+    "epicenter",
     "epilogue",
-    "epicenter"
-   ]
-  },
-  {
-   "form": "equi",
-   "variants": [
-    "equ"
+    "epitome",
+    "epidermis",
+    "epoch",
+    "ephemeral"
    ],
-   "meaning_zh": "相等",
-   "meaning_en": "equal",
-   "origin": "Latin",
-   "examples": [
-    "equivalent",
-    "equilibrium",
-    "equator"
+   "examples_zh": [
+    "傳染病, 流行病",
+    "插曲, 插話, 有趣的事件, 一段情節",
+    "震中, 中心",
+    "結語, 尾聲, 收場白",
+    "概要, 縮影, 象徵",
+    "表皮, (昆蟲的)真皮",
+    "新紀元, 時代, 時期",
+    "朝生暮死的, 短命的, 短暫的"
    ]
   },
   {
@@ -505,29 +840,58 @@
    ],
    "meaning_zh": "好、優",
    "meaning_en": "good, well",
-   "origin": "Greek",
+   "origin": "Greek eu 'well, good'",
+   "explain_zh": "eu（好）＋ phem（說）→ 把話說得好聽，euphemism 委婉語；eu ＋ thanasia（死）→ 好死，euthanasia 安樂死。ev ＋ angel（信使）→ 傳好消息的人，evangelist。Europe、euro 不是這個字首。",
    "examples": [
     "euphoria",
+    "euphemism",
     "eulogy",
-    "evangelist"
+    "euthanasia",
+    "eugenics",
+    "euphoric",
+    "evangelist",
+    "evangelical"
+   ],
+   "examples_zh": [
+    "興奮, 陶醉, 陶醉感",
+    "委婉說法, 委婉語",
+    "讚詞, 稱頌",
+    "安樂死",
+    "優生學",
+    "欣快症的, 欣快的",
+    "福音傳道者, 聖經新約福音書的作者",
+    "福音派教會的"
    ]
   },
   {
    "form": "ex",
    "variants": [
     "e",
-    "ef",
-    "ec"
+    "ef"
    ],
    "meaning_zh": "向外、前任",
-   "meaning_en": "out, former",
-   "origin": "Latin",
+   "meaning_en": "out of, former",
+   "origin": "Latin ex 'out of'",
+   "explain_zh": "ex（向外）＋ port（搬運）→ 運出去，export 出口。f 前變 ef（effort、effect），許多子音前只剩 e（emit、eject、erupt）。加連字號放在身分前是「前任」：ex-wife 前妻。",
    "examples": [
     "exit",
+    "export",
+    "exclude",
+    "expand",
     "emit",
+    "emerge",
     "effect",
-    "eccentric",
-    "ex-wife"
+    "effort"
+   ],
+   "examples_zh": [
+    "出口, 退場, 離去, 去世",
+    "輸出品, 輸出",
+    "除外, 排除, 排斥",
+    "使膨脹, 詳述, 擴張",
+    "發出, 放射, 發表(意見等), 散發, 發行",
+    "浮現, 形成, 出現, (事實)顯露",
+    "結果, 影響, 效果, 印象",
+    "努力, 成就"
    ]
   },
   {
@@ -535,11 +899,23 @@
    "variants": [],
    "meaning_zh": "外部",
    "meaning_en": "outside",
-   "origin": "Greek",
+   "origin": "Greek exō 'outside'",
+   "explain_zh": "exo（外部）＋ skeleton（骨骼）→ 長在外面的骨骼，exoskeleton 外骨骼；exotic 原意是「從外面來的」，所以是異國風的。反義字首是 endo。",
    "examples": [
     "exotic",
     "exoskeleton",
-    "exodus"
+    "exoplanet",
+    "exogenous",
+    "exocrine",
+    "exoticism"
+   ],
+   "examples_zh": [
+    "異國的, 外來的",
+    "外骨胳, 外甲",
+    "外星球",
+    "外生的",
+    "外分泌的",
+    "異國風味, 異族事物, 洋派"
    ]
   },
   {
@@ -547,111 +923,153 @@
    "variants": [
     "extro"
    ],
-   "meaning_zh": "超出、額外",
+   "meaning_zh": "超出、在外",
    "meaning_en": "beyond, outside",
-   "origin": "Latin",
+   "origin": "Latin extra 'outside, beyond'",
+   "explain_zh": "extra（超出）＋ ordinary（平常）→ 超出平常，extraordinary 非凡的；extra ＋ terrestrial（地球的）→ 外星的。extrovert 的 extro 是仿 intro 改的拼法。extract 是 ex ＋ tract，不是這個字首。",
    "examples": [
     "extraordinary",
     "extracurricular",
+    "extraterrestrial",
+    "extravagant",
+    "extraneous",
+    "extramarital",
     "extrovert"
+   ],
+   "examples_zh": [
+    "非常的, 特別的, 非凡的",
+    "課外的, 業餘的",
+    "地球外的, 地球大氣圈外的",
+    "奢侈的, 揮霍無度的, 浪費的",
+    "外來的, 非必要的, 無關的",
+    "婚外的",
+    "外向性格的人"
    ]
   },
   {
    "form": "fore",
    "variants": [],
    "meaning_zh": "之前、前面",
-   "meaning_en": "before, front",
-   "origin": "Old English",
+   "meaning_en": "before, in front",
+   "origin": "Old English fore 'before, in front'",
+   "explain_zh": "fore（事先）＋ cast（投擲）→ 事先拋出判斷，forecast 預報；fore ＋ head → 頭的前面，forehead 額頭。別和沒有 e 的 for-（forbid、forget）搞混。",
    "examples": [
     "forecast",
     "foresee",
-    "forehead"
+    "forehead",
+    "foreground",
+    "forefather",
+    "foremost",
+    "foresight",
+    "forearm"
+   ],
+   "examples_zh": [
+    "預想, 預測, 預報",
+    "預見, 預知",
+    "額, 前額, 前部",
+    "前景, 最顯著的位置",
+    "祖先",
+    "最初的, 最重要的",
+    "遠見, 深謀遠慮",
+    "前臂"
    ]
   },
   {
-   "form": "geo",
+   "form": "for",
    "variants": [],
-   "meaning_zh": "地球、土地",
-   "meaning_en": "earth",
-   "origin": "Greek",
+   "meaning_zh": "離開、禁止、徹底",
+   "meaning_en": "away, prohibiting, completely",
+   "origin": "Old English for- 'away, off, completely'",
+   "explain_zh": "for（放掉）＋ give（給）→ 把怨恨給出去，forgive 原諒；for（禁止）＋ bid（命令）→ 下令不准，forbid。沒有 e，和 fore（前面）不同。",
    "examples": [
-    "geography",
-    "geology",
-    "geometry"
+    "forbid",
+    "forget",
+    "forgive",
+    "forgo",
+    "forsake",
+    "forlorn",
+    "forbear",
+    "forswear"
+   ],
+   "examples_zh": [
+    "禁止, 不準, 妨礙",
+    "忘記, 忽略, 忘",
+    "原諒, 寬恕, 免除",
+    "摒絕, 放棄",
+    "放棄, 斷念, 拋棄",
+    "孤獨的, 悲慘的, 淒涼的",
+    "忍耐, 剋制, 容忍",
+    "發誓拋棄, 發誓否定"
    ]
   },
   {
    "form": "giga",
    "variants": [],
-   "meaning_zh": "十億、巨大",
-   "meaning_en": "billion, giant",
-   "origin": "Greek",
+   "meaning_zh": "巨大、十億",
+   "meaning_en": "giant, billion",
+   "origin": "Greek gigas 'giant'",
+   "explain_zh": "giga 來自希臘文的「巨人」，gigantic 就是巨大的。當單位字首是十億：giga ＋ byte → gigabyte 十億位元組。",
    "examples": [
+    "gigantic",
     "gigabyte",
-    "gigantic"
-   ]
-  },
-  {
-   "form": "hemi",
-   "variants": [],
-   "meaning_zh": "半",
-   "meaning_en": "half",
-   "origin": "Greek",
-   "examples": [
-    "hemisphere",
-    "hemicycle"
+    "gigawatt",
+    "gigahertz",
+    "gigabit"
+   ],
+   "examples_zh": [
+    "巨人般的, 巨大的",
+    "吉位元組",
+    "十萬萬瓦",
+    "千兆赫",
+    "千兆位元, 吉位元（10的9次方位元, 相當於十億位元的資訊單位）"
    ]
   },
   {
    "form": "hetero",
    "variants": [],
    "meaning_zh": "不同、異",
-   "meaning_en": "different",
-   "origin": "Greek",
+   "meaning_en": "different, other",
+   "origin": "Greek heteros 'other, different'",
+   "explain_zh": "hetero（不同）＋ gen（種類）→ 由不同種類組成的，heterogeneous 異質的。反義字首是 homo（相同）。",
    "examples": [
+    "heterosexual",
     "heterogeneous",
-    "heterosexual"
-   ]
-  },
-  {
-   "form": "hexa",
-   "variants": [
-    "hex"
+    "heterogeneity",
+    "heterodox",
+    "heterozygous"
    ],
-   "meaning_zh": "六",
-   "meaning_en": "six",
-   "origin": "Greek",
-   "examples": [
-    "hexagon",
-    "hexameter"
+   "examples_zh": [
+    "異性的, 異性愛的",
+    "異種的, 異質的, 由不同成分形成的",
+    "異種, 異質, 不同成分",
+    "非正統的, 異端的",
+    "[生]雜合的"
    ]
   },
   {
    "form": "homo",
-   "variants": [
-    "homeo"
-   ],
+   "variants": [],
    "meaning_zh": "相同",
    "meaning_en": "same",
-   "origin": "Greek",
+   "origin": "Greek homos 'same'",
+   "explain_zh": "homo（相同）＋ nym（名字）→ 名字一樣，homonym 同形同音異義字；homo ＋ gen（種類）→ 同一種的，homogeneous 同質的。拉丁文的 homo 是「人」（Homo sapiens、homicide），是另一個字。",
    "examples": [
+    "homosexual",
     "homogeneous",
+    "homophobia",
+    "homologous",
     "homonym",
-    "homeostasis"
-   ]
-  },
-  {
-   "form": "hydro",
-   "variants": [
-    "hydr"
+    "homograph",
+    "homogenize"
    ],
-   "meaning_zh": "水",
-   "meaning_en": "water",
-   "origin": "Greek",
-   "examples": [
-    "hydrogen",
-    "hydrant",
-    "dehydrate"
+   "examples_zh": [
+    "同性戀的",
+    "同種的, 同質的, 齊性的",
+    "對同性戀的憎惡（或恐懼）",
+    "相應的, 同源的, 一致的",
+    "同音異義字, 同名異物",
+    "同形異義字",
+    "變均勻"
    ]
   },
   {
@@ -659,11 +1077,23 @@
    "variants": [],
    "meaning_zh": "超過、過度",
    "meaning_en": "over, excessive",
-   "origin": "Greek",
+   "origin": "Greek hyper 'over, beyond'",
+   "explain_zh": "hyper（過度）＋ active（活躍）→ hyperactive 過動的；hyper ＋ tension（壓力）→ 高血壓 hypertension。反義字首是 hypo（不足）。",
    "examples": [
     "hyperactive",
     "hypertension",
-    "hyperbole"
+    "hyperbole",
+    "hyperlink",
+    "hypersensitive",
+    "hyperinflation"
+   ],
+   "examples_zh": [
+    "活動過度的",
+    "高血壓, 過度緊張",
+    "誇張法",
+    "超級連結",
+    "過敏的, 高靈敏度的",
+    "惡性通貨膨脹"
    ]
   },
   {
@@ -671,38 +1101,29 @@
    "variants": [
     "hyp"
    ],
-   "meaning_zh": "下、不足",
-   "meaning_en": "under, below",
-   "origin": "Greek",
+   "meaning_zh": "下面、不足",
+   "meaning_en": "under, below normal",
+   "origin": "Greek hypo 'under'",
+   "explain_zh": "hypo（下面）＋ thesis（放置）→ 放在底下當基礎的想法，hypothesis 假說；hypo ＋ therm（熱）→ 體溫過低 hypothermia。反義字首是 hyper。",
    "examples": [
     "hypothesis",
+    "hypothetical",
+    "hypocrisy",
+    "hypocrite",
+    "hypothermia",
     "hypodermic",
-    "hypothermia"
-   ]
-  },
-  {
-   "form": "il",
-   "variants": [],
-   "meaning_zh": "不（l 前）",
-   "meaning_en": "not",
-   "origin": "Latin",
-   "examples": [
-    "illegal",
-    "illogical",
-    "illiterate"
-   ]
-  },
-  {
-   "form": "im",
-   "variants": [],
-   "meaning_zh": "不（b/m/p 前）；向內",
-   "meaning_en": "not; into",
-   "origin": "Latin",
-   "examples": [
-    "impossible",
-    "immature",
-    "import",
-    "imbibe"
+    "hypotension",
+    "hyphen"
+   ],
+   "examples_zh": [
+    "假設",
+    "假設的, 有待證實的, 假定的, 有前提的",
+    "偽善",
+    "偽君子, 偽善者",
+    "低體溫",
+    "皮下的, 真皮的",
+    "血壓過低",
+    "連字元"
    ]
   },
   {
@@ -713,67 +1134,140 @@
     "ir",
     "i"
    ],
-   "meaning_zh": "不；向內",
-   "meaning_en": "not; into, in",
-   "origin": "Latin",
+   "meaning_zh": "不、無",
+   "meaning_en": "not",
+   "origin": "Latin in- 'not'",
+   "explain_zh": "in（不）＋ visible（看得見）→ invisible 看不見的。b、m、p 前變 im（impossible），l 前變 il（illegal），r 前變 ir（irregular），gn 前只剩 i（ignore、ignoble）。拼法和表示「進入」的 in- 一樣，要看後面的字判斷。",
    "examples": [
     "invisible",
+    "incorrect",
+    "independent",
     "impossible",
+    "immoral",
     "illegal",
     "irregular",
-    "ignoble",
-    "include"
+    "ignore"
+   ],
+   "examples_zh": [
+    "看不見的, 無形的",
+    "不正確的",
+    "獨立自主者, 無黨派者",
+    "不可能的, 難以置信的, 令人無法忍受的",
+    "不道德的, 邪惡的, 放蕩的",
+    "違法的, 不合規定的",
+    "不規則物, 不合規格之物",
+    "不理睬, 忽視, 駁回, 忽略"
    ]
   },
   {
-   "form": "infra",
-   "variants": [],
-   "meaning_zh": "下方、低於",
-   "meaning_en": "below",
-   "origin": "Latin",
+   "form": "in",
+   "variants": [
+    "im",
+    "il",
+    "ir"
+   ],
+   "meaning_zh": "進入、在內",
+   "meaning_en": "in, into",
+   "origin": "Latin in 'in, into'",
+   "explain_zh": "in（進入）＋ clude（關）→ 關在裡面，include 包含。b、m、p 前變 im（import 進口），l 前變 il（illuminate 照亮），r 前變 ir（irrigate 灌溉）。拼法和表示「不」的 in- 一樣，要看後面的字根判斷。",
    "examples": [
-    "infrared",
-    "infrastructure"
+    "include",
+    "insert",
+    "invade",
+    "inject",
+    "import",
+    "immigrate",
+    "illuminate",
+    "irrigate"
+   ],
+   "examples_zh": [
+    "包括, 把...算入, 包住",
+    "插入物",
+    "侵入, 擁入, 侵略, 侵襲",
+    "注射, 注入, 使入軌",
+    "進口貨, 進口, 輸入, 含義, 重要性",
+    "使移居入境",
+    "照明, 用燈裝飾, 闡明, 說明, 使燦爛",
+    "灌溉, 沖洗傷口, 使清新"
    ]
   },
   {
    "form": "inter",
    "variants": [
-    "intel"
+    "intel",
+    "enter"
    ],
    "meaning_zh": "之間、相互",
    "meaning_en": "between, among",
-   "origin": "Latin",
+   "origin": "Latin inter 'between, among'",
+   "explain_zh": "inter（之間）＋ rupt（斷）→ 從中間打斷，interrupt。l 前變 intel：intel ＋ lig（挑選）→ 能在其中分辨挑選的，intelligent 聰明的。經法文來的拼成 enter（entertain、enterprise）。",
    "examples": [
     "international",
     "interact",
-    "intelligent"
+    "interview",
+    "internet",
+    "interrupt",
+    "interfere",
+    "intelligent",
+    "entertain"
+   ],
+   "examples_zh": [
+    "國際的",
+    "互相影響, 互動作用",
+    "面談, 訪問, 接見, 面試",
+    "網際網路",
+    "中斷, 妨礙, 插嘴",
+    "妨礙, 衝突, 干涉, 牴觸",
+    "聰明的, 智慧的, 瞭解的",
+    "娛樂, 招待, 懷抱"
    ]
   },
   {
    "form": "intra",
-   "variants": [
-    "intro"
-   ],
+   "variants": [],
    "meaning_zh": "在內",
    "meaning_en": "within, inside",
-   "origin": "Latin",
+   "origin": "Latin intra 'within'",
+   "explain_zh": "intra（在內）＋ ven（靜脈）→ 進到靜脈裡的，intravenous 靜脈注射的。inter 是「兩者之間」，intra 是「單一個之內」：internet 網際網路／intranet 內部網路。intractable、intransigent 是 in-（不），不是這個字首。",
    "examples": [
     "intravenous",
+    "intranet",
+    "intracellular",
     "intramural",
-    "introduce"
+    "intramuscular",
+    "intrapersonal"
+   ],
+   "examples_zh": [
+    "靜脈內的",
+    "[計]內聯網；企業內部網",
+    "胞內的, 細胞內的",
+    "校內的, 內部的",
+    "肌內的",
+    "個人頭腦中的,內心的"
    ]
   },
   {
-   "form": "ir",
+   "form": "intro",
    "variants": [],
-   "meaning_zh": "不（r 前）",
-   "meaning_en": "not",
-   "origin": "Latin",
+   "meaning_zh": "向內",
+   "meaning_en": "inward, to the inside",
+   "origin": "Latin intro 'inward, to the inside'",
+   "explain_zh": "intro（向內）＋ duce（引導）→ 把人領進來，introduce 介紹；intro ＋ vert（轉）→ 轉向內心的人，introvert 內向者。",
    "examples": [
-    "irregular",
-    "irresponsible",
-    "irrational"
+    "introduce",
+    "introduction",
+    "introductory",
+    "introvert",
+    "introspection",
+    "introspective"
+   ],
+   "examples_zh": [
+    "介紹, 引入, 採用, 輸入",
+    "介紹, 傳入, 採用, 初步",
+    "介紹的, 引導的, 開端的",
+    "個性內向者",
+    "內省, 反省",
+    "內省的"
    ]
   },
   {
@@ -781,11 +1275,21 @@
    "variants": [],
    "meaning_zh": "相等",
    "meaning_en": "equal",
-   "origin": "Greek",
+   "origin": "Greek isos 'equal'",
+   "explain_zh": "iso（相等）＋ tope（位置）→ 在週期表上佔同一個位置的，isotope 同位素；iso ＋ metric（度量）→ 等長的 isometric。isolate（孤立）來自拉丁文 insula（島），不是這個字首。",
    "examples": [
     "isotope",
     "isometric",
-    "isosceles"
+    "isomer",
+    "isotopic",
+    "isotropic"
+   ],
+   "examples_zh": [
+    "同位素",
+    "立方的, 等體積的, 等容積的, 等比例的, 等徑的, 等距離的, 等角的",
+    "異構體",
+    "同位素的",
+    "各向同性的"
    ]
   },
   {
@@ -793,21 +1297,43 @@
    "variants": [],
    "meaning_zh": "千",
    "meaning_en": "thousand",
-   "origin": "Greek",
+   "origin": "Greek khilioi 'thousand'",
+   "explain_zh": "kilo（千）＋ meter（公尺）→ 一千公尺，kilometer 公里；kilo ＋ gram（公克）→ 一千公克，kilogram 公斤。",
    "examples": [
+    "kilometer",
     "kilogram",
-    "kilometer"
+    "kilowatt",
+    "kiloton"
+   ],
+   "examples_zh": [
+    "千米, 公里",
+    "千克, 公斤",
+    "千瓦",
+    "千噸"
    ]
   },
   {
    "form": "macro",
    "variants": [],
    "meaning_zh": "大、宏觀",
-   "meaning_en": "large",
-   "origin": "Greek",
+   "meaning_en": "large, long",
+   "origin": "Greek makros 'long, large'",
+   "explain_zh": "macro（大）＋ economics → 看整體的 macroeconomics 總體經濟學；macro ＋ scopic（看）→ 肉眼看得到的 macroscopic。反義字首是 micro。",
    "examples": [
     "macroeconomics",
-    "macrocosm"
+    "macroeconomic",
+    "macroscopic",
+    "macrocosm",
+    "macrobiotic",
+    "macrophage"
+   ],
+   "examples_zh": [
+    "整體經濟學, 宏觀經濟學",
+    "整體經濟",
+    "肉眼可見的, 宏觀的, 目視的",
+    "大宇宙, 大世界, 全域, 整體",
+    "能促進長壽的, 長命的",
+    "巨噬細胞"
    ]
   },
   {
@@ -816,26 +1342,24 @@
     "magn"
    ],
    "meaning_zh": "大",
-   "meaning_en": "great",
-   "origin": "Latin",
+   "meaning_en": "great, large",
+   "origin": "Latin magnus 'great, large'",
+   "explain_zh": "magni（大）＋ fy（使成為）→ magnify 放大；magn ＋ anim（心靈）→ 心胸寬大的 magnanimous。magnet（磁鐵）不是這個來源。",
    "examples": [
-    "magnify",
+    "magnificent",
     "magnitude",
-    "magnificent"
-   ]
-  },
-  {
-   "form": "mal",
-   "variants": [
-    "male"
+    "magnify",
+    "magnificence",
+    "magnanimous",
+    "magnate"
    ],
-   "meaning_zh": "壞、不良",
-   "meaning_en": "bad, badly",
-   "origin": "Latin",
-   "examples": [
-    "malfunction",
-    "malnutrition",
-    "malevolent"
+   "examples_zh": [
+    "華麗的, 高尚的, 宏偉的",
+    "巨大, 重大, 重要, 大小, 數量, 星等(指星的亮度)",
+    "放大, 擴大, 讚美, 誇大",
+    "富麗堂皇, 華麗, 宏大",
+    "寬宏大量的, 有雅量的",
+    "大官, 巨頭"
    ]
   },
   {
@@ -843,11 +1367,27 @@
    "variants": [],
    "meaning_zh": "巨大、百萬",
    "meaning_en": "great, million",
-   "origin": "Greek",
+   "origin": "Greek megas 'great, large'",
+   "explain_zh": "mega（巨大）＋ phone（聲音）→ 把聲音放大的 megaphone 擴音器。當單位字首是一百萬：mega ＋ byte → megabyte。",
    "examples": [
     "megaphone",
     "megabyte",
-    "megalith"
+    "megawatt",
+    "megacity",
+    "megastar",
+    "megalith",
+    "megalomania",
+    "megapixel"
+   ],
+   "examples_zh": [
+    "擴音器",
+    "[計]兆位元組",
+    "兆瓦特",
+    "(人口超過100萬的)大城市",
+    "巨星, 演藝巨星",
+    "巨石",
+    "誇大狂",
+    "兆畫素"
    ]
   },
   {
@@ -855,13 +1395,25 @@
    "variants": [
     "met"
    ],
-   "meaning_zh": "之後、超越、變化",
-   "meaning_en": "after, beyond, change",
-   "origin": "Greek",
+   "meaning_zh": "轉移、變化、之後、超越",
+   "meaning_en": "change, after, beyond",
+   "origin": "Greek meta 'after, beyond, with'",
+   "explain_zh": "meta（轉移）＋ phor（帶）→ 把意思帶到另一個東西上，metaphor 隱喻；meta ＋ morph（形狀）→ 變形 metamorphosis。母音或 h 前變 met：met ＋ hod（路）→ 順著路走，method 方法。metal、meter 不是這個字首。",
    "examples": [
     "metaphor",
     "metabolism",
-    "metaphysics"
+    "metamorphosis",
+    "metaphysical",
+    "method",
+    "meteor"
+   ],
+   "examples_zh": [
+    "隱喻",
+    "新陳代謝, 變態",
+    "蛻變, 變質, 變形",
+    "形而上學的, 純粹哲學的, 抽象的",
+    "方法, 辦法, 條理, 秩序",
+    "流星, 大氣現象"
    ]
   },
   {
@@ -869,11 +1421,27 @@
    "variants": [],
    "meaning_zh": "微小",
    "meaning_en": "small",
-   "origin": "Greek",
+   "origin": "Greek mikros 'small'",
+   "explain_zh": "micro（微小）＋ scope（觀看）→ 看微小東西的 microscope 顯微鏡；micro ＋ phone（聲音）→ 把小聲音收進去的 microphone 麥克風。",
    "examples": [
+    "microphone",
     "microscope",
     "microwave",
-    "microbe"
+    "microchip",
+    "microbe",
+    "microorganism",
+    "microscopic",
+    "microcosm"
+   ],
+   "examples_zh": [
+    "擴音器, 麥克風",
+    "顯微鏡",
+    "微波",
+    "微型積體電路片, 微片, 晶片",
+    "微生物, 細菌",
+    "微生物, 微小動植物",
+    "顯微鏡的, 用顯微鏡可見的, 微觀的, (非正式)極微小的, 細微的",
+    "小宇宙, 小世界, 人類"
    ]
   },
   {
@@ -881,34 +1449,103 @@
    "variants": [],
    "meaning_zh": "中間",
    "meaning_en": "middle",
-   "origin": "Old English",
+   "origin": "Old English midd 'middle'",
+   "explain_zh": "mid（中間）＋ night（夜）→ 夜的正中間，midnight 午夜；mid ＋ term（學期）→ midterm 期中。",
    "examples": [
     "midnight",
+    "midday",
+    "midsummer",
     "midway",
-    "midterm"
+    "midterm",
+    "midpoint",
+    "midst",
+    "midfield"
+   ],
+   "examples_zh": [
+    "午夜, 子夜, 半夜",
+    "正午, 中午",
+    "仲夏, 夏至期",
+    "中途, 中間, 娛樂場",
+    "中期的",
+    "中點, 一半",
+    "中間",
+    "球場中央部分"
    ]
   },
   {
    "form": "milli",
    "variants": [],
-   "meaning_zh": "千分之一",
-   "meaning_en": "thousandth",
-   "origin": "Latin",
+   "meaning_zh": "千、千分之一",
+   "meaning_en": "thousand, thousandth",
+   "origin": "Latin mille 'thousand'",
+   "explain_zh": "milli 來自拉丁文的「千」。當單位字首是千分之一：milli ＋ meter → 千分之一公尺，millimeter 公釐；millipede 則是「千隻腳」的馬陸。",
    "examples": [
     "millimeter",
-    "milligram"
+    "milligram",
+    "milliliter",
+    "millisecond",
+    "millipede"
+   ],
+   "examples_zh": [
+    "毫米",
+    "毫克",
+    "毫升",
+    "毫秒",
+    "千足蟲"
+   ]
+  },
+  {
+   "form": "mini",
+   "variants": [],
+   "meaning_zh": "小型、迷你",
+   "meaning_en": "very small",
+   "origin": "Italian miniatura 'manuscript illumination'",
+   "explain_zh": "mini ＋ bus → 小型巴士 minibus；mini ＋ skirt → 迷你裙 miniskirt。它是從 miniature 剪下來的；miniature 原指手抄本上的小彩圖（拉丁文 minium 是紅色顏料），因為長得像 minimum（最小）才帶上「小」的意思。minister、mining 不是這個字首。",
+   "examples": [
+    "miniature",
+    "minivan",
+    "miniseries",
+    "minibus",
+    "miniskirt",
+    "minibar",
+    "minicomputer"
+   ],
+   "examples_zh": [
+    "縮圖, 小畫像",
+    "小型貨車",
+    "電視連續短劇",
+    "中客車, 小型公共汽車",
+    "超短裙",
+    "小型條訊號發生器",
+    "小型計算機"
    ]
   },
   {
    "form": "mis",
    "variants": [],
-   "meaning_zh": "錯誤、壞",
+   "meaning_zh": "錯誤、不當",
    "meaning_en": "wrongly, badly",
-   "origin": "Old English",
+   "origin": "Old English mis- 'wrongly, badly'",
+   "explain_zh": "mis（錯誤）＋ lead（帶領）→ 帶錯方向，mislead 誤導；mis ＋ understand → 誤解。miss、mission、misery 不是這個字首。",
    "examples": [
     "mistake",
     "misunderstand",
-    "mislead"
+    "mislead",
+    "misuse",
+    "misfortune",
+    "misbehave",
+    "misplace",
+    "misjudge"
+   ],
+   "examples_zh": [
+    "錯誤, 誤會",
+    "誤解, 誤會",
+    "誤導",
+    "誤用, 濫用",
+    "不幸, 災禍, 壞運氣",
+    "(使)行為無禮貌, (使)行為不端",
+    "放錯地方",
+    "判斷錯"
    ]
   },
   {
@@ -917,35 +1554,78 @@
     "mon"
    ],
    "meaning_zh": "單一",
-   "meaning_en": "one",
-   "origin": "Greek",
+   "meaning_en": "one, single",
+   "origin": "Greek monos 'alone, single'",
+   "explain_zh": "mono（單一）＋ poly（賣）→ 只有一家在賣，monopoly 壟斷；mono ＋ tone（音調）→ 單調。母音前變 mon：mon ＋ arch（統治）→ 一人統治的 monarch 君主。money、month、monitor 不是這個字首。",
    "examples": [
-    "monotone",
     "monopoly",
-    "monarch"
+    "monologue",
+    "monotonous",
+    "monochrome",
+    "monorail",
+    "monolingual",
+    "monarch",
+    "monk"
+   ],
+   "examples_zh": [
+    "壟斷, 專賣權, 獨佔事業",
+    "獨白, 獨腳戲, 獨白場面, (非正式)(貶)滔滔不絕的話",
+    "單調的, 無變化的",
+    "單色畫, 單色, 黑白",
+    "單軌鐵路",
+    "單語的, 僅用一種語言的",
+    "帝王, 統治者, 元首",
+    "修道士, 僧侶, 和尚"
    ]
   },
   {
    "form": "multi",
    "variants": [],
    "meaning_zh": "多",
-   "meaning_en": "many",
-   "origin": "Latin",
+   "meaning_en": "many, much",
+   "origin": "Latin multus 'much, many'",
+   "explain_zh": "multi（多）＋ national（國家的）→ 跨多國的 multinational；multi ＋ ply（摺）→ 摺很多層，multiply 乘、倍增。",
    "examples": [
+    "multiple",
     "multiply",
     "multimedia",
-    "multinational"
+    "multinational",
+    "multicultural",
+    "multitude",
+    "multilateral",
+    "multipurpose"
+   ],
+   "examples_zh": [
+    "倍數, 並聯",
+    "繁殖, 乘, 增加",
+    "多媒體",
+    "多國的, 跨國公司的",
+    "融合或具有多種文化的；多種文化的",
+    "多數, 群眾",
+    "多邊的, 多國的",
+    "多用途的, 通用的, 多功能的"
    ]
   },
   {
    "form": "nano",
    "variants": [],
    "meaning_zh": "極微、十億分之一",
-   "meaning_en": "very small, billionth",
-   "origin": "Greek",
+   "meaning_en": "extremely small, billionth",
+   "origin": "Greek nanos 'dwarf'",
+   "explain_zh": "nano 來自希臘文的「矮人」。當單位字首是十億分之一：nano ＋ meter → nanometer 奈米；nano ＋ technology → 奈米科技。",
    "examples": [
+    "nanotechnology",
     "nanometer",
-    "nanotechnology"
+    "nanosecond",
+    "nanoparticle",
+    "nanotube"
+   ],
+   "examples_zh": [
+    "奈米技術, 毫微技術; 纖技術",
+    "奈米, 毫微米",
+    "毫微秒",
+    " 奈米粒",
+    "毫微管（富勒烯中的圓柱形分子）"
    ]
   },
   {
@@ -953,11 +1633,25 @@
    "variants": [],
    "meaning_zh": "新",
    "meaning_en": "new",
-   "origin": "Greek",
+   "origin": "Greek neos 'new'",
+   "explain_zh": "neo（新）＋ lith（石頭）→ neolithic 新石器時代的；neo ＋ nat（出生）→ 新生兒的 neonatal。氖 neon 的名字就是「新的（氣體）」。",
    "examples": [
+    "neon",
+    "neoclassical",
+    "neolithic",
     "neonatal",
-    "neologism",
-    "neon"
+    "neoliberal",
+    "neophyte",
+    "neologism"
+   ],
+   "examples_zh": [
+    "氖",
+    "新古典主義的",
+    "新石器時代的",
+    "出生不滿一個月的嬰兒",
+    "新自由主義者",
+    "新入教者, 新信徒",
+    "新語, 使用新語, 創造新語"
    ]
   },
   {
@@ -965,11 +1659,25 @@
    "variants": [],
    "meaning_zh": "非、不",
    "meaning_en": "not",
-   "origin": "Latin",
+   "origin": "Latin non 'not'",
+   "explain_zh": "non（不）＋ sense（道理）→ 沒道理的話，nonsense 胡說；non ＋ stop → 不停的 nonstop。non 只是單純否定，語氣比 un、in 中性。",
    "examples": [
     "nonsense",
     "nonstop",
-    "nonprofit"
+    "nonprofit",
+    "nonfiction",
+    "nonviolent",
+    "nonexistent",
+    "nonsmoker"
+   ],
+   "examples_zh": [
+    "無意義的事, 荒謬言行, 荒唐",
+    "直達的, 不著陸的, 不休息的",
+    "非贏利的, 無利可圖的",
+    "(非小說的)寫實文學",
+    "非暴力的",
+    "不存在的",
+    "不抽菸的人"
    ]
   },
   {
@@ -980,16 +1688,29 @@
     "op",
     "o"
    ],
-   "meaning_zh": "朝向、反對、阻礙",
-   "meaning_en": "toward, against",
-   "origin": "Latin",
+   "meaning_zh": "對著、阻擋、反對",
+   "meaning_en": "toward, against, in the way",
+   "origin": "Latin ob 'toward, against, in the way of'",
+   "explain_zh": "ob（擋在前面）＋ struct（建造）→ 蓋在路上擋著，obstruct 阻礙。c 前變 oc（occur、occupy），f 前變 of（offend、offer），p 前變 op（oppose、oppress），m 前只剩 o（omit）。",
    "examples": [
     "object",
     "obstacle",
+    "obstruct",
+    "obvious",
     "occur",
     "offend",
     "oppose",
     "omit"
+   ],
+   "examples_zh": [
+    "物體, 目標, 目的, 物件, 賓語, 客體",
+    "障礙, 妨害物, 阻礙",
+    "阻隔, 妨礙, 阻塞, 遮沒",
+    "明顯的, 明白的, 顯然的, 平淡無奇的",
+    "發生, 被想到, 存在",
+    "犯罪, 冒犯, 違反, 進攻",
+    "反對, 以...對抗, 抗爭",
+    "省略, 刪除, 疏忽, 遺漏"
    ]
   },
   {
@@ -1000,11 +1721,23 @@
    ],
    "meaning_zh": "八",
    "meaning_en": "eight",
-   "origin": "Latin/Greek",
+   "origin": "Greek oktō 'eight'",
+   "explain_zh": "octo（八）＋ pus（腳）→ 八隻腳，octopus 章魚；octa ＋ gon（角）→ 八邊形 octagon。October 是羅馬舊曆的第八個月。",
    "examples": [
     "octopus",
-    "October",
-    "octagon"
+    "octagon",
+    "octave",
+    "octane",
+    "octogenarian",
+    "octagonal"
+   ],
+   "examples_zh": [
+    "章魚",
+    "八邊形, 八角形",
+    "八音度, 低八度音, 高八度音",
+    "辛烷",
+    "80歲到90歲(的人)的",
+    "八邊形的, 八角形的"
    ]
   },
   {
@@ -1012,11 +1745,23 @@
    "variants": [],
    "meaning_zh": "全部",
    "meaning_en": "all",
-   "origin": "Latin",
+   "origin": "Latin omnis 'all, every'",
+   "explain_zh": "omni（全部）＋ vor（吃）→ 什麼都吃的 omnivore 雜食動物；omni ＋ potent（有力）→ 全能的 omnipotent。",
    "examples": [
     "omnipresent",
+    "omnibus",
+    "omniscient",
+    "omnipotent",
     "omnivore",
-    "omnipotent"
+    "omnivorous"
+   ],
+   "examples_zh": [
+    "無所不在的, 普通存在的",
+    "公共汽車, 公共馬車, 精選集, 彙編",
+    "全知的, 無所不知的",
+    "全能的, 無所不能的, 徹頭徹尾的, 臭名昭著的",
+    "不偏食的人, 雜食動物",
+    "無所不吃的, 雜食的, 什麼都喜歡的"
    ]
   },
   {
@@ -1024,36 +1769,55 @@
    "variants": [],
    "meaning_zh": "超過、向外",
    "meaning_en": "beyond, out",
-   "origin": "Old English",
+   "origin": "Old English ūt 'out'",
+   "explain_zh": "out（超過）＋ live（活）→ 活得比…久，outlive；out（向外）＋ come（來）→ 出來的結果，outcome。",
    "examples": [
-    "outrun",
+    "outside",
+    "outcome",
+    "output",
+    "outline",
     "outdoor",
+    "outstanding",
+    "outnumber",
     "outlive"
+   ],
+   "examples_zh": [
+    "外面, 外表, 外界",
+    "結果, 出口",
+    "輸出, 產品, 產量",
+    "大綱, 輪廓, 概要",
+    "戶外的, 屋外的, 露天的",
+    "傑出的, 突出的, 未償付的, 未決定的",
+    "數目超過, 比...多",
+    "比...經久, 比...活得長, 度過(風暴)而健在"
    ]
   },
   {
    "form": "over",
    "variants": [],
-   "meaning_zh": "過度、在上",
-   "meaning_en": "too much, above",
-   "origin": "Old English",
+   "meaning_zh": "過度、在上、越過",
+   "meaning_en": "too much, above, across",
+   "origin": "Old English ofer 'over, above'",
+   "explain_zh": "over（過度）＋ weight（重量）→ overweight 過重的；over（越過）＋ come → 越過難關，overcome 克服。",
    "examples": [
-    "overeat",
+    "overcome",
     "overlook",
-    "overcome"
-   ]
-  },
-  {
-   "form": "paleo",
-   "variants": [
-    "palaeo"
+    "overall",
+    "overseas",
+    "overtime",
+    "overweight",
+    "overflow",
+    "overwhelm"
    ],
-   "meaning_zh": "古",
-   "meaning_en": "ancient",
-   "origin": "Greek",
-   "examples": [
-    "paleontology",
-    "paleolithic"
+   "examples_zh": [
+    "戰勝, 克服, 勝過",
+    "俯瞰, 遠眺, 沒注意到",
+    "全部的, 全體的, 從頭至尾的, 一切在內的",
+    "海外的, 國外的",
+    "超時, 加班, 延長時間",
+    "超過重量, 過重, 優勢",
+    "溢值, 超值, 氾濫",
+    "淹沒, 受打擊, 制服, 壓倒, 使不知所措"
    ]
   },
   {
@@ -1063,11 +1827,25 @@
    ],
    "meaning_zh": "全部",
    "meaning_en": "all",
-   "origin": "Greek",
+   "origin": "Greek pan 'all'",
+   "explain_zh": "pan（全部）＋ dem（人民）→ 所有人都遭殃，pandemic 大流行；pan ＋ orama（景象）→ 全景 panorama。panic、pancake、panel 不是這個字首。",
    "examples": [
     "panorama",
     "pandemic",
+    "pantheon",
+    "panacea",
+    "pandemonium",
+    "pancreas",
     "pantomime"
+   ],
+   "examples_zh": [
+    "全景, 全貌, 概論, 範圍",
+    "大流行的, 普遍的, 全世界的",
+    "眾神廟, 萬神殿, 羅馬萬神殿",
+    "萬能藥, 靈丹妙藥",
+    "魔窟, 地獄, 閻王殿, 無法無天, 一片混亂, 大混亂, 大吵大鬧, 烏煙瘴氣",
+    "胰臟",
+    "手勢, 啞劇, 舞劇"
    ]
   },
   {
@@ -1075,39 +1853,75 @@
    "variants": [
     "par"
    ],
-   "meaning_zh": "旁邊、類似、防護",
-   "meaning_en": "beside, against",
-   "origin": "Greek",
+   "meaning_zh": "旁邊、超出",
+   "meaning_en": "beside, beyond",
+   "origin": "Greek para 'beside, beyond'",
+   "explain_zh": "para（旁邊）＋ site（食物）→ 在旁邊蹭飯吃的，parasite 寄生蟲；para ＋ dox（看法）→ 超出常理的看法，paradox 悖論。母音前變 par：par ＋ ody（歌）→ 在旁邊跟著唱的仿作，parody。",
    "examples": [
     "parallel",
     "paragraph",
-    "parachute"
+    "paradox",
+    "parasite",
+    "paraphrase",
+    "parameter",
+    "paralysis",
+    "parody"
+   ],
+   "examples_zh": [
+    "平行, 對比, 相匹敵之物",
+    "段落, 短評",
+    "似非而是的論點, 自相矛盾的話, 悖論, 怪人怪事",
+    "寄生生物, 寄生蟲, 食客",
+    "釋義, 解述, 改寫",
+    "參變數, 參變數, 引數, 參量",
+    "麻痺, 停頓, 癱瘓",
+    "打油詩文, 詼諧的模仿詩文, 拙劣的模仿"
    ]
   },
   {
-   "form": "pen",
-   "variants": [
-    "pene"
-   ],
-   "meaning_zh": "幾乎",
-   "meaning_en": "almost",
-   "origin": "Latin",
+   "form": "para",
+   "variants": [],
+   "meaning_zh": "防護、擋",
+   "meaning_en": "protection against",
+   "origin": "Italian parare 'to ward off, shield'",
+   "explain_zh": "para（擋）＋ sol（太陽）→ 擋太陽的 parasol 陽傘；para ＋ chute（墜落）→ 擋住墜落的 parachute 降落傘。和希臘文的 para（旁邊）拼法一樣但來源不同。",
    "examples": [
-    "peninsula",
-    "penultimate"
+    "parachute",
+    "parasol",
+    "parapet",
+    "paratrooper",
+    "parachutist"
+   ],
+   "examples_zh": [
+    "降落傘",
+    "陽傘, 傘翼機",
+    "欄杆, 扶手, 女兒牆, 胸牆",
+    "傘兵",
+    "傘兵, 跳傘運動員"
    ]
   },
   {
    "form": "penta",
-   "variants": [
-    "pent"
-   ],
+   "variants": [],
    "meaning_zh": "五",
    "meaning_en": "five",
-   "origin": "Greek",
+   "origin": "Greek pente 'five'",
+   "explain_zh": "penta（五）＋ gon（角）→ 五角形 pentagon，美國五角大廈就叫 the Pentagon；penta ＋ athlon（競賽）→ 五項全能 pentathlon。",
    "examples": [
     "pentagon",
-    "pentathlon"
+    "pentathlon",
+    "pentagram",
+    "pentameter",
+    "pentatonic",
+    "pentagonal"
+   ],
+   "examples_zh": [
+    "五角形, 五邊形",
+    "五項全能運動",
+    "五角星形",
+    "五步格詩",
+    "五聲(音階)的",
+    "五角的, 五邊形的"
    ]
   },
   {
@@ -1115,11 +1929,27 @@
    "variants": [],
    "meaning_zh": "穿過、徹底",
    "meaning_en": "through, thoroughly",
-   "origin": "Latin",
+   "origin": "Latin per 'through'",
+   "explain_zh": "per（徹底）＋ fect（做）→ 徹底做完的，perfect 完美的；per（穿過）＋ mit（送）→ 讓它通過，permit 允許。person、period 不是這個字首。",
    "examples": [
     "perfect",
-    "perspire",
-    "persist"
+    "permit",
+    "persist",
+    "permanent",
+    "perceive",
+    "perspective",
+    "persuade",
+    "perennial"
+   ],
+   "examples_zh": [
+    "完成時",
+    "許可證, 許可, 執照, 通行證",
+    "堅持, 固執, 持續, 堅稱",
+    "永久的, 不變的, 固定的, 持久的",
+    "感覺, 認知, 理解, 意識到",
+    "遠景, 透視感, (觀察問題的)視角, 透視法, 看法, 透檢視",
+    "勸, 使相信, 懇求, 敦促, 說服",
+    "常年的, 長期的, 反覆的"
    ]
   },
   {
@@ -1127,11 +1957,25 @@
    "variants": [],
    "meaning_zh": "周圍",
    "meaning_en": "around",
-   "origin": "Greek",
+   "origin": "Greek peri 'around, about'",
+   "explain_zh": "peri（周圍）＋ meter（測量）→ 繞一圈量，perimeter 周長；peri ＋ od（路）→ 繞一圈的路，period 週期。peril、perish 不是這個字首。",
    "examples": [
     "perimeter",
+    "period",
+    "periodic",
+    "peripheral",
+    "periphery",
     "periscope",
-    "period"
+    "periodical"
+   ],
+   "examples_zh": [
+    "周長, 周界, 邊緣",
+    "時期, 節段, 節, 句點, 學時, 週期",
+    "週期的, 定期的, 間歇(性)的, 迴圈的, 用完整句的, 高碘的",
+    "周邊的, 周圍的, 圓周的, 無關緊要的, 膚淺的",
+    "外圍, 邊緣地區, 圓周",
+    "潛望鏡(鏡頭)",
+    "期刊"
    ]
   },
   {
@@ -1139,23 +1983,53 @@
    "variants": [],
    "meaning_zh": "多",
    "meaning_en": "many",
-   "origin": "Greek",
+   "origin": "Greek polys 'much, many'",
+   "explain_zh": "poly（多）＋ gon（角）→ polygon 多邊形；poly ＋ glot（舌頭、語言）→ 會多種語言的人 polyglot。police、policy、polite 不是這個字首。",
    "examples": [
     "polygon",
+    "polymer",
+    "polytechnic",
+    "polyester",
+    "polygamy",
     "polyglot",
-    "polymer"
+    "polynomial"
+   ],
+   "examples_zh": [
+    "多角形, 多邊形",
+    "聚合物, 聚合體",
+    "各種工藝的, 工藝教育的",
+    "聚酯",
+    "多配偶(制), 多偶性",
+    "(使用)多種語言的, 多種文字對照的",
+    "多項式的, 多詞學名的"
    ]
   },
   {
    "form": "post",
    "variants": [],
    "meaning_zh": "之後",
-   "meaning_en": "after",
-   "origin": "Latin",
+   "meaning_en": "after, behind",
+   "origin": "Latin post 'after, behind'",
+   "explain_zh": "post（之後）＋ pone（放）→ 放到後面，postpone 延期；postscript（寫在後面）就是信末的 P.S.。郵局的 post、poster 是另一個來源（放置）。",
    "examples": [
     "postpone",
     "postwar",
-    "postscript"
+    "postgraduate",
+    "postscript",
+    "posterior",
+    "postmodern",
+    "postnatal",
+    "posterity"
+   ],
+   "examples_zh": [
+    "延遲, 使延期, 緩辦, 擱延",
+    "戰後的",
+    "大學畢業後的, 大學研究院的",
+    "附言",
+    "在後的, 其次的, 後面的",
+    "後現代的",
+    "產後的",
+    "子孫, 後裔"
    ]
   },
   {
@@ -1163,34 +2037,57 @@
    "variants": [],
    "meaning_zh": "之前",
    "meaning_en": "before",
-   "origin": "Latin",
+   "origin": "Latin prae 'before'",
+   "explain_zh": "pre（之前）＋ dict（說）→ 事先說，predict 預測；pre ＋ view（看）→ 預覽 preview；prefix 本身就是「固定在前面的」字首。",
    "examples": [
     "predict",
     "prepare",
-    "preview"
-   ]
-  },
-  {
-   "form": "preter",
-   "variants": [],
-   "meaning_zh": "超過",
-   "meaning_en": "beyond",
-   "origin": "Latin",
-   "examples": [
-    "preternatural",
-    "pretermit"
+    "prevent",
+    "preview",
+    "prefix",
+    "prehistoric",
+    "premature",
+    "precaution"
+   ],
+   "examples_zh": [
+    "預知, 預言, 預報",
+    "準備, 籌備, 使在思想上有準備, 製造, 調變",
+    "預防, 防止, 阻止, 妨礙",
+    "事先檢視, 預覽",
+    "字首, 稱謂",
+    "歷史以前的, 史前的",
+    "早產的, 過早的, 不成熟的",
+    "預防, 留心, 警戒"
    ]
   },
   {
    "form": "pro",
-   "variants": [],
-   "meaning_zh": "向前、支持",
-   "meaning_en": "forward, for",
-   "origin": "Latin",
+   "variants": [
+    "pur"
+   ],
+   "meaning_zh": "向前、支持、代替",
+   "meaning_en": "forward, in favor of, in place of",
+   "origin": "Latin pro 'forward, for, in place of'",
+   "explain_zh": "pro（向前）＋ gress（走）→ progress 進步；pro（代替）＋ noun（名詞）→ pronoun 代名詞。經法文來的變成 pur（pursue、purpose）。放在名稱前也表示「支持」。",
    "examples": [
     "progress",
     "promote",
-    "pro-choice"
+    "proceed",
+    "produce",
+    "project",
+    "provide",
+    "pronoun",
+    "pursue"
+   ],
+   "examples_zh": [
+    "進步, 發展, 前進",
+    "促進, 晉升, 創辦, 推銷",
+    "繼續進行, 進行, 開始, 發出, 起訴",
+    "生產品, 物產, 後代",
+    "計劃, 設計, 事業",
+    "提供, 供應, 規定, 預備",
+    "代詞",
+    "追趕, 追蹤, 追隨, 追求, 實行, 繼續, 從事"
    ]
   },
   {
@@ -1198,26 +2095,45 @@
    "variants": [
     "prot"
    ],
-   "meaning_zh": "最初",
+   "meaning_zh": "最初、第一",
    "meaning_en": "first",
-   "origin": "Greek",
+   "origin": "Greek prōtos 'first'",
+   "explain_zh": "proto（最初）＋ type（型）→ 第一個樣品，prototype 原型；prot ＋ agonist（競賽者）→ 第一主角 protagonist。protect、protest 是 pro-，不是這個字首。",
    "examples": [
     "prototype",
     "protocol",
-    "protagonist"
+    "proton",
+    "protein",
+    "protagonist",
+    "protoplasm"
+   ],
+   "examples_zh": [
+    "原型",
+    "草案, 禮儀, 協議",
+    "質子",
+    "蛋白質",
+    "主人公, 主角, 領導者",
+    "原生質"
    ]
   },
   {
    "form": "pseudo",
-   "variants": [
-    "pseud"
-   ],
+   "variants": [],
    "meaning_zh": "假",
    "meaning_en": "false",
-   "origin": "Greek",
+   "origin": "Greek pseudēs 'false'",
+   "explain_zh": "pseudo（假）＋ nym（名字）→ 假名，pseudonym 筆名；pseudo ＋ science → 偽科學。p 不發音，唸起來像 su-do。",
    "examples": [
     "pseudonym",
-    "pseudoscience"
+    "pseudoscience",
+    "pseudonymous",
+    "pseudoephedrine"
+   ],
+   "examples_zh": [
+    "假名, 筆名",
+    "假科學, 偽科學",
+    "使用筆名的, 使用假名的",
+    "假麻黃硷"
    ]
   },
   {
@@ -1228,22 +2144,27 @@
    ],
    "meaning_zh": "四",
    "meaning_en": "four",
-   "origin": "Latin",
+   "origin": "Latin quattuor 'four'",
+   "explain_zh": "quadri（四）＋ lateral（邊）→ 四邊形 quadrilateral；quadru ＋ ped（腳）→ 四足動物 quadruped；quadruple 是四倍。",
    "examples": [
-    "quadrilateral",
     "quadruple",
-    "quarter"
-   ]
-  },
-  {
-   "form": "quasi",
-   "variants": [],
-   "meaning_zh": "類似、準",
-   "meaning_en": "as if, partly",
-   "origin": "Latin",
-   "examples": [
-    "quasi-official",
-    "quasar"
+    "quadrant",
+    "quadrangle",
+    "quadrilateral",
+    "quadratic",
+    "quadruped",
+    "quadruplet",
+    "quadrennial"
+   ],
+   "examples_zh": [
+    "四倍的, 四重的, 四部分組成的",
+    "四分之一圓, 象限, 象限儀",
+    "四角形, 四邊形, 四方院",
+    "四邊形的",
+    "二次的",
+    "四足動物",
+    "四個構成的一組, 成套的四件, 四胞胎之一",
+    "連續四年的, 每四年一次的"
    ]
   },
   {
@@ -1253,24 +2174,51 @@
    ],
    "meaning_zh": "再、回",
    "meaning_en": "again, back",
-   "origin": "Latin",
+   "origin": "Latin re- 'back, again'",
+   "explain_zh": "re（再）＋ build → rebuild 重建；re（回）＋ turn → return 返回。母音前有時變 red：red ＋ eem（買）→ 買回來，redeem 贖回。",
    "examples": [
     "return",
+    "review",
+    "repeat",
     "rebuild",
-    "recede",
-    "redeem"
+    "recycle",
+    "remove",
+    "redeem",
+    "redundant"
+   ],
+   "examples_zh": [
+    "回來, 返回, 來回票, 歸還, 報答, 利潤率, 報告書",
+    "檢討, 複習, 回顧, 檢閱, 評論",
+    "重複, 反覆",
+    "改建, 重建, 改造",
+    "使再迴圈, 重新利用, 再製",
+    "移動, 調動, 除去, 遷移, 開除, 移交",
+    "贖回, 挽回, 恢復, 償還, 補償",
+    "多餘的, 過多的, 冗長的"
    ]
   },
   {
    "form": "retro",
    "variants": [],
-   "meaning_zh": "向後",
+   "meaning_zh": "向後、回溯",
    "meaning_en": "backward",
-   "origin": "Latin",
+   "origin": "Latin retro 'backward'",
+   "explain_zh": "retro（向後）＋ spect（看）→ 回頭看，retrospect 回顧；retro ＋ active → 往回生效的，retroactive 溯及既往的。",
    "examples": [
     "retrospect",
+    "retrospective",
     "retroactive",
-    "retrograde"
+    "retrograde",
+    "retrofit",
+    "retrovirus"
+   ],
+   "examples_zh": [
+    "回顧, 追憶, 回溯",
+    "回顧的, 懷舊的, 在後面的",
+    "反動的, 追溯的, 有追溯效力的",
+    "後退的, 倒退的, 退步的",
+    "式樣翻新",
+    "[微]逆轉錄酶病毒( 一種致腫瘤病毒)"
    ]
   },
   {
@@ -1278,14 +2226,29 @@
    "variants": [
     "sed"
    ],
-   "meaning_zh": "分開",
-   "meaning_en": "apart",
-   "origin": "Latin",
+   "meaning_zh": "分開、離開",
+   "meaning_en": "apart, away",
+   "origin": "Latin se- 'apart, without'",
+   "explain_zh": "se（分開）＋ lect（挑選）→ 挑出來放一邊，select 選擇；se ＋ cure（憂慮）→ 遠離憂慮的，secure 安全的。母音前變 sed：sed ＋ it（走）→ 走到另一邊，sedition 煽動叛亂。",
    "examples": [
     "separate",
     "select",
-    "secede",
+    "secure",
+    "secret",
+    "seduce",
+    "segregate",
+    "seclude",
     "sedition"
+   ],
+   "examples_zh": [
+    "獨立件, 抽印本",
+    "挑選出來的, 極好的",
+    "無慮的, 安心的, 安全的, 可靠的, 保險的",
+    "秘密, 機密, 秘訣, 秘方",
+    "唆使, 慫恿, 引誘, 誘姦",
+    "分離的, 被隔離的",
+    "使隔離, 使孤立, 隔開",
+    "煽動騷亂, 暴動, 妨害治安, 騷動"
    ]
   },
   {
@@ -1293,10 +2256,23 @@
    "variants": [],
    "meaning_zh": "自己",
    "meaning_en": "self",
-   "origin": "Old English",
+   "origin": "Old English self 'self'",
+   "explain_zh": "self（自己）＋ defense（防衛）→ self-defense 自衛；self ＋ discipline（紀律）→ 自律。當字首時幾乎都加連字號。",
    "examples": [
-    "self-esteem",
+    "self-defense",
+    "self-discipline",
+    "self-sufficient",
+    "self-absorbed",
+    "self-assertion",
     "selfish"
+   ],
+   "examples_zh": [
+    "自衛, 自衛術, 自衛權",
+    "自我訓練, 自我修養, 自律",
+    "自給自足的, 極為自負的",
+    "自我專注的",
+    "自作主張",
+    "自私的, 利己主義的, 自我中心的"
    ]
   },
   {
@@ -1304,36 +2280,25 @@
    "variants": [],
    "meaning_zh": "半",
    "meaning_en": "half",
-   "origin": "Latin",
+   "origin": "Latin semi- 'half'",
+   "explain_zh": "semi（半）＋ circle（圓）→ semicircle 半圓；semi ＋ final（決賽）→ 準決賽 semifinal。希臘文的對應字首是 hemi（hemisphere 半球）。seminar、seminary 不是這個字首（來自「種子」）。",
    "examples": [
+    "semiconductor",
+    "semifinal",
     "semicircle",
-    "semifinal"
-   ]
-  },
-  {
-   "form": "sept",
-   "variants": [
-    "septi"
+    "semicircular",
+    "semiprecious",
+    "semitone",
+    "semiformal"
    ],
-   "meaning_zh": "七",
-   "meaning_en": "seven",
-   "origin": "Latin",
-   "examples": [
-    "September",
-    "septuagenarian"
-   ]
-  },
-  {
-   "form": "sex",
-   "variants": [
-    "sexa"
-   ],
-   "meaning_zh": "六",
-   "meaning_en": "six",
-   "origin": "Latin",
-   "examples": [
-    "sextet",
-    "sexagenarian"
+   "examples_zh": [
+    "半導體",
+    "半決賽",
+    "半圓形",
+    "半圓的",
+    "次珍貴的, 半寶石的",
+    "半音, 半音程",
+    "半正式的"
    ]
   },
   {
@@ -1348,34 +2313,59 @@
     "sus",
     "su"
    ],
-   "meaning_zh": "下、次",
-   "meaning_en": "under, below",
-   "origin": "Latin",
+   "meaning_zh": "下面、次、接近",
+   "meaning_en": "under, below, secondary",
+   "origin": "Latin sub 'under'",
+   "explain_zh": "sub（下面）＋ marine（海）→ 海面下的 submarine 潛水艇。b 會被後面的子音同化：succeed、suffer、suggest、summon、support、surrogate；c、p、t 前有時變 sus（suspend、sustain），sp 前只剩 su（suspect）。",
    "examples": [
     "submarine",
+    "subway",
+    "subject",
     "succeed",
     "suffer",
     "suggest",
-    "summon",
     "support",
-    "surrogate",
     "suspend"
+   ],
+   "examples_zh": [
+    "潛水艇, 海底生物",
+    "地鐵, 地道",
+    "科目, 主題, 臣民, 主語, 題目, (事物的)經受者, 學科, 受治療者, 原因, 理由",
+    "成功, 繼承, 繼續",
+    "遭受, 經歷, 忍受",
+    "提議, 建議, 促成, 暗示, 啟發, 使人想起",
+    "支援, 支撐, 援助, 供養, 支撐物",
+    "懸, 吊, 使懸浮, 暫停, 中止, 推遲"
    ]
   },
   {
    "form": "super",
    "variants": [
-    "sur",
-    "supra"
+    "sur"
    ],
-   "meaning_zh": "上、超",
-   "meaning_en": "above, over",
-   "origin": "Latin",
+   "meaning_zh": "在上、超過",
+   "meaning_en": "above, over, beyond",
+   "origin": "Latin super 'above, over'",
+   "explain_zh": "super（在上）＋ vise（看）→ 從上面看著，supervise 監督。經法文來的縮成 sur：sur ＋ face（臉、表面）→ surface 表面；sur ＋ vive（活）→ 活得超過，survive 倖存。拉丁文另有 supra（supranational 超國家的）。",
    "examples": [
     "superior",
     "supervise",
+    "supermarket",
+    "superficial",
+    "supernatural",
     "surface",
+    "survive",
     "surpass"
+   ],
+   "examples_zh": [
+    "長者, 佔優勢的人, 上級",
+    "監督, 管理, 指導",
+    "超級市場",
+    "表面, 外表",
+    "超自然的, 神奇的",
+    "面, 表面, 水面, 外表, 平面",
+    "比...活得長, 生存, 生還, 倖免於",
+    "超越, 凌駕, 勝過"
    ]
   },
   {
@@ -1383,17 +2373,31 @@
    "variants": [
     "sym",
     "syl",
-    "sys",
     "sy"
    ],
    "meaning_zh": "共同、同時",
    "meaning_en": "together, with",
-   "origin": "Greek",
+   "origin": "Greek syn 'with, together'",
+   "explain_zh": "syn（一起）＋ onym（名字）→ 意思相同的名字，synonym 同義詞。b、m、p 前變 sym（sympathy、symbol），l 前變 syl（syllable），s 前只剩 sy（system ＝ sy ＋ stem 站立，組在一起的整體）。",
    "examples": [
     "synonym",
+    "synthesis",
+    "synchronize",
     "sympathy",
+    "symbol",
+    "symphony",
     "syllable",
     "system"
+   ],
+   "examples_zh": [
+    "同義詞",
+    "綜合, 組織, 綜合體",
+    "使同步, 使合拍",
+    "同情, 贊同, 憐憫, 慰問, 弔唁",
+    "符號, 象徵, 代號, 信條",
+    "交響樂, 交響曲",
+    "音節",
+    "系統, 體系, 制度, 方式, 秩序, 分類原則"
    ]
   },
   {
@@ -1401,39 +2405,56 @@
    "variants": [],
    "meaning_zh": "遠",
    "meaning_en": "far",
-   "origin": "Greek",
+   "origin": "Greek tēle 'far off'",
+   "explain_zh": "tele（遠）＋ phone（聲音）→ 把聲音傳到遠方的 telephone 電話；tele ＋ scope（觀看）→ 看遠方的 telescope 望遠鏡。",
    "examples": [
     "telephone",
     "television",
-    "telescope"
-   ]
-  },
-  {
-   "form": "tetra",
-   "variants": [
-    "tetr"
+    "telescope",
+    "telegram",
+    "telegraph",
+    "telepathy",
+    "telecommunications"
    ],
-   "meaning_zh": "四",
-   "meaning_en": "four",
-   "origin": "Greek",
-   "examples": [
-    "tetrahedron",
-    "tetralogy"
+   "examples_zh": [
+    "電話, 電話機",
+    "電視",
+    "望遠鏡",
+    "電報, 一封電報",
+    "電報, 電報機",
+    "傳心(術), 通靈(術), 傳心(或通靈)能力",
+    "電信, 通訊, 電信學"
    ]
   },
   {
    "form": "trans",
    "variants": [
-    "tra",
-    "tran"
+    "tran",
+    "tra"
    ],
    "meaning_zh": "穿越、轉換",
-   "meaning_en": "across, through",
-   "origin": "Latin",
+   "meaning_en": "across, through, beyond",
+   "origin": "Latin trans 'across, beyond'",
+   "explain_zh": "trans（穿越）＋ port（搬運）→ 運過去，transport 運輸；trans ＋ form（形狀）→ 變形 transform。s 前只剩 tran（transcend ＝ tran ＋ scend 爬），有些字縮成 tra（tradition ＝ 交到下一代手上）。",
    "examples": [
     "transport",
     "transfer",
-    "traverse"
+    "translate",
+    "transform",
+    "transparent",
+    "transmit",
+    "transcend",
+    "tradition"
+   ],
+   "examples_zh": [
+    "運輸, 運輸工具, 激動, 狂喜, 流放犯",
+    "遷移, 移動, 傳遞, 轉讓, 轉移, 過戶, 匯兌, 換車",
+    "翻譯, 解釋, 轉化, 轉變為, 調動",
+    "使轉換, 改變, 改造, 使...變形",
+    "透明的, 顯然的, 清晰的",
+    "傳輸, 傳染, 傳達, 遺傳, 發射, 傳播",
+    "超越, 勝過",
+    "傳說, 傳統, 交付"
    ]
   },
   {
@@ -1441,59 +2462,135 @@
    "variants": [],
    "meaning_zh": "三",
    "meaning_en": "three",
-   "origin": "Latin/Greek",
+   "origin": "Latin tres 'three'",
+   "explain_zh": "tri（三）＋ angle（角）→ triangle 三角形；tri ＋ via（路）→ 三岔路口人人都在聊的小事，trivial 瑣碎的。希臘文的字首也是 tri（trilogy 三部曲）。",
    "examples": [
     "triangle",
+    "triple",
     "tricycle",
-    "trilogy"
-   ]
-  },
-  {
-   "form": "twi",
-   "variants": [],
-   "meaning_zh": "二",
-   "meaning_en": "two",
-   "origin": "Old English",
-   "examples": [
-    "twilight",
-    "twin",
-    "twice"
+    "trilogy",
+    "trio",
+    "tripod",
+    "triplet",
+    "trivial"
+   ],
+   "examples_zh": [
+    "三角形, 三個一組, 三角關係",
+    "三倍數, 三個一組",
+    "三輪車",
+    "三部劇, 三部曲",
+    "三重唱",
+    "三腳桌, 三腳架",
+    "三個一組, 三件一套, 三胞胎中的一個",
+    "瑣碎的, 不重要的, 輕微的, 平常的"
    ]
   },
   {
    "form": "ultra",
    "variants": [],
-   "meaning_zh": "超越、極",
-   "meaning_en": "beyond, extreme",
-   "origin": "Latin",
+   "meaning_zh": "超越、極端",
+   "meaning_en": "beyond, extremely",
+   "origin": "Latin ultra 'beyond'",
+   "explain_zh": "ultra（超越）＋ violet（紫）→ 比紫光更外面的，ultraviolet 紫外線；ultra ＋ sound → 超音波。另一頭的紅外線 infrared 用的是 infra（在下）。",
    "examples": [
     "ultraviolet",
     "ultrasound",
-    "ultimate"
+    "ultrasonic",
+    "ultralight",
+    "ultramodern",
+    "ultraconservative"
+   ],
+   "examples_zh": [
+    "紫外線的",
+    "超聲",
+    "超音波",
+    "超輕型的",
+    "超現代的, 最新的, 極時髦的",
+    "極端保守的"
    ]
   },
   {
    "form": "un",
    "variants": [],
-   "meaning_zh": "不、相反動作",
-   "meaning_en": "not, reverse",
-   "origin": "Old English",
+   "meaning_zh": "不、沒有",
+   "meaning_en": "not",
+   "origin": "Old English un- 'not'",
+   "explain_zh": "un（不）＋ happy → unhappy 不快樂的；un ＋ known → 未知的。接在形容詞、副詞、名詞前是否定；接在動詞前則是另一個 un-（把動作做回去）。",
    "examples": [
     "unhappy",
+    "unable",
+    "unknown",
+    "unfair",
+    "unusual",
+    "uncertain",
+    "unlikely",
+    "unemployed"
+   ],
+   "examples_zh": [
+    "不快樂的, 不幸的, 不適當的",
+    "不能的, 不會的",
+    "不知道的, 未知的, 陌生的",
+    "不公平的, 不正直的, 不正當的",
+    "不尋常的, 罕見的, 與眾不同的",
+    "不確定的, 無常的, 不確信的, 不可預測的",
+    "不太可能的",
+    "失業的, 未被利用的"
+   ]
+  },
+  {
+   "form": "un",
+   "variants": [],
+   "meaning_zh": "相反動作、解除",
+   "meaning_en": "reverse an action",
+   "origin": "Old English on-, and- 'against, back'",
+   "explain_zh": "un（把動作做回去）＋ lock（鎖）→ unlock 開鎖；un ＋ do（做）→ undo 復原。接在動詞前不是「不做」，而是「反過來做」，和表示「不」的 un- 來源不同。",
+   "examples": [
     "undo",
-    "unlock"
+    "unlock",
+    "unpack",
+    "untie",
+    "unfold",
+    "uncover",
+    "unload",
+    "unplug"
+   ],
+   "examples_zh": [
+    "解開, 取消, 破壞, 毀滅, 擾亂",
+    "開...的鎖, 開啟, 表露, 放出",
+    "從包裹中取出, 卸下, 開啟",
+    "解開",
+    "展開, 開啟, 披露, 開展, 挑明",
+    "揭露, 揭開, 暴露, 脫帽致敬",
+    "卸貨",
+    "拔開...的塞子, 拔去...的插頭, 除掉...的障礙物"
    ]
   },
   {
    "form": "under",
    "variants": [],
-   "meaning_zh": "下、不足",
+   "meaning_zh": "下面、不足",
    "meaning_en": "below, too little",
-   "origin": "Old English",
+   "origin": "Old English under 'under, beneath'",
+   "explain_zh": "under（下面）＋ ground → underground 地下的；under（不足）＋ estimate（估計）→ 估得太低，underestimate 低估。",
    "examples": [
+    "understand",
     "underground",
+    "underline",
+    "undergo",
+    "undergraduate",
     "underestimate",
-    "undergo"
+    "undermine",
+    "underwear"
+   ],
+   "examples_zh": [
+    "理解, 瞭解, 領會, 聽說, 懂",
+    "地下, 地鐵, 地道, 秘密活動",
+    "在...下面劃線, 作...的襯裡, 強調",
+    "遭受, 經歷, 忍受",
+    "大學本科生, 大學肄業生",
+    "低估",
+    "在...下面挖, 漸漸破壞, 暗地裡破壞",
+    "內衣"
    ]
   },
   {
@@ -1503,345 +2600,255 @@
    ],
    "meaning_zh": "單一",
    "meaning_en": "one",
-   "origin": "Latin",
+   "origin": "Latin unus 'one'",
+   "explain_zh": "uni（單一）＋ form（形狀）→ 同一個樣子，uniform 制服；un ＋ anim（心）→ 一條心，unanimous 全體一致的。別和表示「不」的 un- 搞混。",
    "examples": [
     "uniform",
+    "unique",
+    "unite",
+    "union",
+    "universe",
     "unicorn",
+    "unify",
     "unanimous"
-   ]
-  },
-  {
-   "form": "vice",
-   "variants": [
-    "vis"
    ],
-   "meaning_zh": "副",
-   "meaning_en": "deputy",
-   "origin": "Latin",
-   "examples": [
-    "vice-president",
-    "viceroy",
-    "viscount"
+   "examples_zh": [
+    "制服",
+    "獨一無二的, 獨特的, 稀罕的",
+    "聯合, 接合, 混合",
+    "聯盟, 聯合, 結合, 工會",
+    "宇宙, 星系, (思想等)範圍",
+    "似馬的獨角獸",
+    "統一, 使成一體",
+    "意見一致的, 無異議的"
    ]
   },
   {
-   "form": "with",
+   "form": "up",
    "variants": [],
-   "meaning_zh": "對抗、向後",
-   "meaning_en": "against, back",
-   "origin": "Old English",
+   "meaning_zh": "向上、往上游",
+   "meaning_en": "up, upward",
+   "origin": "Old English ūp 'up'",
+   "explain_zh": "up（向上）＋ grade（等級）→ upgrade 升級；up ＋ hold（撐）→ 撐住，uphold 維護；up ＋ date（日期）→ 把日期往上推到最新，update 更新。",
    "examples": [
-    "withdraw",
-    "withstand",
-    "withhold"
+    "update",
+    "upgrade",
+    "uphold",
+    "upset",
+    "upright",
+    "upstairs",
+    "uprising",
+    "upcoming"
+   ],
+   "examples_zh": [
+    "更新, 使現代化",
+    "上坡, 升級, 上升",
+    "支撐, 贊成, 鼓勵, 舉起, 堅持",
+    "弄翻的, 混亂的, 心煩的",
+    "正直的, 誠實的, 公正的, 垂直的, 豎式的",
+    "樓上的",
+    "起義, 升起",
+    "即將來臨的, 即將出現的"
    ]
   },
   {
-   "form": "ac",
+   "form": "down",
    "variants": [],
-   "meaning_zh": "朝向（c/q 前，ad 變體）",
-   "meaning_en": "to (ad- before c,q)",
-   "origin": "Latin",
+   "meaning_zh": "向下、降低",
+   "meaning_en": "down, lower",
+   "origin": "Old English dūne 'down'",
+   "explain_zh": "down（向下）＋ load（裝載）→ 從上面載下來，download 下載；down ＋ fall → 垮台 downfall；down ＋ size → 縮編 downsize。",
    "examples": [
-    "accept",
-    "accord",
-    "acquire"
+    "download",
+    "downtown",
+    "downstairs",
+    "downward",
+    "downturn",
+    "downside",
+    "downfall",
+    "downsize"
+   ],
+   "examples_zh": [
+    "下載",
+    "市中心區",
+    "樓下",
+    "向下的",
+    "(尤指經濟方面的)衰退, 下降趨勢",
+    "底側；下降趨勢",
+    "衰敗, 大雨",
+    "以較小尺寸設計；縮小尺寸；裁減人數"
    ]
   },
   {
-   "form": "af",
+   "form": "after",
    "variants": [],
-   "meaning_zh": "朝向（f 前，ad 變體）",
-   "meaning_en": "to (ad- before f)",
-   "origin": "Latin",
+   "meaning_zh": "之後",
+   "meaning_en": "after",
+   "origin": "Old English æfter 'after, behind'",
+   "explain_zh": "after（之後）＋ noon（正午）→ afternoon 下午；after ＋ math（收割）→ 收割之後剩下的，aftermath 後果、餘波。",
    "examples": [
-    "affect",
-    "affirm",
-    "affix"
+    "afternoon",
+    "afterward",
+    "aftermath",
+    "afterlife",
+    "aftershock",
+    "aftertaste",
+    "afterthought"
+   ],
+   "examples_zh": [
+    "午後, 下午",
+    "然後, 後來",
+    "結果, 後果",
+    "來世, 下半生",
+    "餘震",
+    "回味, 餘韻",
+    "事後的想法"
    ]
   },
   {
-   "form": "ag",
+   "form": "by",
    "variants": [],
-   "meaning_zh": "朝向（g 前，ad 變體）",
-   "meaning_en": "to (ad- before g)",
-   "origin": "Latin",
+   "meaning_zh": "旁邊、次要",
+   "meaning_en": "beside, secondary",
+   "origin": "Old English bī 'by, near'",
+   "explain_zh": "by（旁邊）＋ pass（通過）→ 從旁邊繞過，bypass；by ＋ stander（站著的人）→ 站在旁邊的 bystander 旁觀者；by（次要）＋ product → 副產品 byproduct。",
    "examples": [
-    "aggressive",
-    "aggravate"
+    "bypass",
+    "bystander",
+    "byproduct",
+    "bygone",
+    "byway",
+    "byline"
+   ],
+   "examples_zh": [
+    "旁路",
+    "旁觀者, 目擊者",
+    "副產品",
+    "過去的事, 往事",
+    "旁道, 偏僻小路",
+    "副業, 署名報道"
+   ]
+  },
+  {
+   "form": "off",
+   "variants": [],
+   "meaning_zh": "離開、分出",
+   "meaning_en": "away, off",
+   "origin": "Old English of 'away, off'",
+   "explain_zh": "off（分出）＋ spring（跳出、冒出）→ 從父母分出來的，offspring 後代；off ＋ shore（岸）→ 離岸的 offshore。office、offer、offend 不是這個字首。",
+   "examples": [
+    "offset",
+    "offspring",
+    "offshore",
+    "offline",
+    "offshoot",
+    "offbeat",
+    "offhand",
+    "offload"
+   ],
+   "examples_zh": [
+    "抵消, 把...並列, 旁系, 支管, 用膠印法印",
+    "子孫, 後代, 產物",
+    "海面的, 吹向海面的, 近海的",
+    "掛線, 離線",
+    "分支, 旁系, 衍生事物",
+    "不平常的, 離奇的, 不落俗套的",
+    "即時的, 即席的, 無準備的, 隨便的, 簡慢的, 不友好的",
+    "卸下, 卸貨"
    ]
   },
   {
    "form": "al",
    "variants": [],
-   "meaning_zh": "朝向（l 前，ad 變體）",
-   "meaning_en": "to (ad- before l)",
-   "origin": "Latin",
+   "meaning_zh": "全部、完全",
+   "meaning_en": "all, wholly",
+   "origin": "Old English eall 'all'",
+   "explain_zh": "al（全部）＋ ways（路）→ 每一條路、每一次，always 總是；al ＋ most → almost 幾乎；al ＋ one → 全然一個人，alone。只有這幾個本土常用字是這樣拆，其他 al 開頭的字多半不是。",
    "examples": [
-    "allude",
-    "allocate",
-    "alleviate"
+    "also",
+    "always",
+    "although",
+    "already",
+    "almost",
+    "altogether",
+    "alone",
+    "almighty"
+   ],
+   "examples_zh": [
+    "也, 並且, 同樣地",
+    "總是, 始終",
+    "雖然, 儘管",
+    "已經, 早已",
+    "幾乎, 差不多",
+    "完全地, 總而言之",
+    "孤獨的, 單獨的, 獨自的",
+    "萬能的, 全能的"
    ]
   },
   {
-   "form": "ap",
+   "form": "with",
    "variants": [],
-   "meaning_zh": "朝向（p 前，ad 變體）",
-   "meaning_en": "to (ad- before p)",
-   "origin": "Latin",
+   "meaning_zh": "對抗、往回",
+   "meaning_en": "against, back",
+   "origin": "Old English wiþ 'against, away'",
+   "explain_zh": "with（往回）＋ draw（拉）→ 拉回來，withdraw 撤回、提款；with（對抗）＋ stand（站）→ 頂住，withstand 承受。古英文的 with 是「對抗」，所以這裡不是「和…一起」。",
    "examples": [
-    "appear",
-    "approve",
-    "appoint"
-   ]
-  },
-  {
-   "form": "ar",
-   "variants": [],
-   "meaning_zh": "朝向（r 前，ad 變體）",
-   "meaning_en": "to (ad- before r)",
-   "origin": "Latin",
-   "examples": [
-    "arrive",
-    "arrange",
-    "arrest"
-   ]
-  },
-  {
-   "form": "as",
-   "variants": [],
-   "meaning_zh": "朝向（s 前，ad 變體）",
-   "meaning_en": "to (ad- before s)",
-   "origin": "Latin",
-   "examples": [
-    "assist",
-    "assemble",
-    "assign"
-   ]
-  },
-  {
-   "form": "at",
-   "variants": [],
-   "meaning_zh": "朝向（t 前，ad 變體）",
-   "meaning_en": "to (ad- before t)",
-   "origin": "Latin",
-   "examples": [
-    "attract",
-    "attend",
-    "attain"
-   ]
-  },
-  {
-   "form": "com",
-   "variants": [],
-   "meaning_zh": "共同（b/m/p 前，con 變體）",
-   "meaning_en": "with (before b,m,p)",
-   "origin": "Latin",
-   "examples": [
-    "combine",
-    "commit",
-    "compose"
-   ]
-  },
-  {
-   "form": "con",
-   "variants": [],
-   "meaning_zh": "共同、加強",
-   "meaning_en": "with, together, thoroughly",
-   "origin": "Latin",
-   "examples": [
-    "connect",
-    "construct",
-    "consent"
-   ]
-  },
-  {
-   "form": "col",
-   "variants": [],
-   "meaning_zh": "共同（l 前）",
-   "meaning_en": "with (before l)",
-   "origin": "Latin",
-   "examples": [
-    "collect",
-    "collide",
-    "collapse"
-   ]
-  },
-  {
-   "form": "cor",
-   "variants": [],
-   "meaning_zh": "共同（r 前）",
-   "meaning_en": "with (before r)",
-   "origin": "Latin",
-   "examples": [
-    "correct",
-    "correspond",
-    "corrode"
-   ]
-  },
-  {
-   "form": "e",
-   "variants": [],
-   "meaning_zh": "向外（ex 變體）",
-   "meaning_en": "out (ex- before consonants)",
-   "origin": "Latin",
-   "examples": [
-    "emit",
-    "evade",
-    "erupt",
-    "emerge"
-   ]
-  },
-  {
-   "form": "ef",
-   "variants": [],
-   "meaning_zh": "向外（f 前）",
-   "meaning_en": "out (ex- before f)",
-   "origin": "Latin",
-   "examples": [
-    "effect",
-    "effort",
-    "efface"
-   ]
-  },
-  {
-   "form": "dif",
-   "variants": [],
-   "meaning_zh": "分開（f 前，dis 變體）",
-   "meaning_en": "apart (dis- before f)",
-   "origin": "Latin",
-   "examples": [
-    "differ",
-    "diffuse",
-    "difficult"
-   ]
-  },
-  {
-   "form": "suc",
-   "variants": [],
-   "meaning_zh": "下（c 前，sub 變體）",
-   "meaning_en": "under (before c)",
-   "origin": "Latin",
-   "examples": [
-    "succeed",
-    "succumb",
-    "succinct"
-   ]
-  },
-  {
-   "form": "suf",
-   "variants": [],
-   "meaning_zh": "下（f 前）",
-   "meaning_en": "under (before f)",
-   "origin": "Latin",
-   "examples": [
-    "suffer",
-    "suffix",
-    "sufficient"
-   ]
-  },
-  {
-   "form": "sup",
-   "variants": [],
-   "meaning_zh": "下（p 前）",
-   "meaning_en": "under (before p)",
-   "origin": "Latin",
-   "examples": [
-    "support",
-    "suppress",
-    "supply"
-   ]
-  },
-  {
-   "form": "sus",
-   "variants": [],
-   "meaning_zh": "下、向上（c/p/t 前）",
-   "meaning_en": "under, up (before c,p,t)",
-   "origin": "Latin",
-   "examples": [
-    "suspend",
-    "sustain",
-    "suspect"
-   ]
-  },
-  {
-   "form": "sug",
-   "variants": [],
-   "meaning_zh": "下（g 前）",
-   "meaning_en": "under (before g)",
-   "origin": "Latin",
-   "examples": [
-    "suggest"
-   ]
-  },
-  {
-   "form": "oc",
-   "variants": [],
-   "meaning_zh": "朝向、反對（c 前，ob 變體）",
-   "meaning_en": "toward (before c)",
-   "origin": "Latin",
-   "examples": [
-    "occur",
-    "occasion",
-    "occupy"
-   ]
-  },
-  {
-   "form": "of",
-   "variants": [],
-   "meaning_zh": "反對（f 前）",
-   "meaning_en": "against (before f)",
-   "origin": "Latin",
-   "examples": [
-    "offend",
-    "offer"
-   ]
-  },
-  {
-   "form": "op",
-   "variants": [],
-   "meaning_zh": "反對（p 前）",
-   "meaning_en": "against (before p)",
-   "origin": "Latin",
-   "examples": [
-    "oppose",
-    "oppress",
-    "opponent"
-   ]
-  },
-  {
-   "form": "counter",
-   "variants": [],
-   "meaning_zh": "反對、相對",
-   "meaning_en": "against, opposite",
-   "origin": "French",
-   "examples": [
-    "counteract",
-    "counterpart",
-    "counterfeit"
+    "withdraw",
+    "withdrawal",
+    "withhold",
+    "withstand"
+   ],
+   "examples_zh": [
+    "撤回, 取回, 撤消, 使撤退, 拉開, 移開",
+    "提款, 撤退, 退回, 撤消, 退隱, 戒毒過程",
+    "使停止, 扣留, 保留, 拒給",
+    "抵住, 頂住, 經得起"
    ]
   },
   {
    "form": "cyber",
    "variants": [],
-   "meaning_zh": "網路、電腦",
-   "meaning_en": "computer, network",
-   "origin": "Greek",
+   "meaning_zh": "電腦網路的",
+   "meaning_en": "relating to computers and networks",
+   "origin": "Greek kybernētēs 'steersman'",
+   "explain_zh": "cyber 是從 cybernetics（控制論，希臘文「舵手」）剪下來的，放在字前表示和電腦網路有關：cyber ＋ space → cyberspace 網路空間。",
    "examples": [
     "cyberspace",
-    "cybersecurity"
+    "cybernetics",
+    "cybernetic",
+    "cyberpunk"
+   ],
+   "examples_zh": [
+    "空間, 網控空間",
+    "控制論",
+    "控制論的",
+    "計算機科幻小說； 網路駭客"
    ]
   },
   {
    "form": "eco",
    "variants": [],
-   "meaning_zh": "生態、環境",
-   "meaning_en": "ecology, environment",
-   "origin": "Greek",
+   "meaning_zh": "生態、環境；家",
+   "meaning_en": "environment, household",
+   "origin": "Greek oikos 'house'",
+   "explain_zh": "eco 來自希臘文的「家」：eco ＋ logy（學問）→ 研究生物和牠住的地方，ecology 生態學；eco ＋ nomy（管理）→ 管家，economy 經濟。新造的字裡 eco- 多指「環保的」。",
    "examples": [
     "ecosystem",
     "ecology",
-    "economy"
+    "ecological",
+    "economy",
+    "economic",
+    "economics",
+    "ecologist"
+   ],
+   "examples_zh": [
+    "生態系統",
+    "生態學, 社會生態學",
+    "生態學的, 主張生態保護的",
+    "經濟, 理財, 節約",
+    "經濟上的, 實用的, 節省的",
+    "經濟學",
+    "生態學者"
    ]
   },
   {
@@ -1851,36 +2858,27 @@
    ],
    "meaning_zh": "電",
    "meaning_en": "electric",
-   "origin": "Greek",
+   "origin": "Greek ēlektron 'amber'",
+   "explain_zh": "electro（電）＋ magnetic（磁的）→ electromagnetic 電磁的。希臘人摩擦琥珀（ēlektron）發現靜電，所以「電」用琥珀命名。",
    "examples": [
     "electronic",
-    "electrolysis"
-   ]
-  },
-  {
-   "form": "photo",
-   "variants": [
-    "phot"
+    "electricity",
+    "electric",
+    "electron",
+    "electromagnetic",
+    "electrode",
+    "electrolysis",
+    "electrocute"
    ],
-   "meaning_zh": "光",
-   "meaning_en": "light",
-   "origin": "Greek",
-   "examples": [
-    "photograph",
-    "photosynthesis"
-   ]
-  },
-  {
-   "form": "psycho",
-   "variants": [
-    "psych"
-   ],
-   "meaning_zh": "心理",
-   "meaning_en": "mind",
-   "origin": "Greek",
-   "examples": [
-    "psychology",
-    "psychiatry"
+   "examples_zh": [
+    "電子的",
+    "電, 電流, 電學, 熱情, 電力供應",
+    "電的, 導電的, 電動的",
+    "電子",
+    "電磁的, 由電磁石產生的",
+    "電極",
+    "電分解, 電解, 以電針除痣",
+    "以電椅處死, 以電擊殺死, 通電致死"
    ]
   },
   {
@@ -1888,23 +2886,23 @@
    "variants": [],
    "meaning_zh": "社會",
    "meaning_en": "society",
-   "origin": "Latin",
+   "origin": "Latin socius 'companion'",
+   "explain_zh": "socio（社會）＋ logy（學問）→ sociology 社會學；socio ＋ economic → 社會經濟的。",
    "examples": [
     "sociology",
-    "socioeconomic"
-   ]
-  },
-  {
-   "form": "thermo",
-   "variants": [
-    "therm"
+    "sociologist",
+    "socioeconomic",
+    "sociological",
+    "sociopolitical",
+    "sociopath"
    ],
-   "meaning_zh": "熱",
-   "meaning_en": "heat",
-   "origin": "Greek",
-   "examples": [
-    "thermometer",
-    "thermostat"
+   "examples_zh": [
+    "社會學",
+    "社會學家",
+    "社會經濟學的",
+    "社會的, 社會學的",
+    "社會政治的",
+    "反社會的人"
    ]
   },
   {
@@ -1912,27 +2910,29 @@
    "variants": [
     "aster"
    ],
-   "meaning_zh": "星星",
+   "meaning_zh": "星星、太空",
    "meaning_en": "star",
-   "origin": "Greek",
+   "origin": "Greek astron 'star'",
+   "explain_zh": "astro（星）＋ naut（水手）→ 在星際航行的人，astronaut 太空人；astro ＋ nomy（法則）→ astronomy 天文學。asterisk 是「小星星」＊。",
    "examples": [
     "astronomy",
     "astronaut",
-    "disaster"
-   ]
-  },
-  {
-   "form": "chrono",
-   "variants": [
-    "chron"
+    "astrology",
+    "astronomer",
+    "astrophysics",
+    "asteroid",
+    "asterisk",
+    "astronomical"
    ],
-   "meaning_zh": "時間",
-   "meaning_en": "time",
-   "origin": "Greek",
-   "examples": [
-    "chronology",
-    "chronic",
-    "synchronize"
+   "examples_zh": [
+    "天文學",
+    "太空旅行者, 宇航員",
+    "占星術, 占星學",
+    "天文學家",
+    "天體物理學",
+    "小行星, 海盤車",
+    "星號",
+    "天文學的, 龐大的"
    ]
   }
  ],
@@ -1940,17 +2940,32 @@
   {
    "form": "able",
    "variants": [
-    "ible",
-    "ble"
+    "ible"
    ],
-   "meaning_zh": "形容詞：能夠…的",
+   "meaning_zh": "形容詞：能夠…的、可以被…的",
    "pos": "adj.",
-   "meaning_en": "able to be",
-   "origin": "Latin",
+   "meaning_en": "able to be, capable of",
+   "origin": "Latin -abilis 'able to be'",
+   "explain_zh": "read（讀）＋ able（可以被…）→ 可以被讀的，就是 readable 易讀的。拉丁來的字多拼成 ible，像 visible 看得見的。",
    "examples": [
-    "readable",
+    "available",
+    "possible",
+    "comfortable",
     "visible",
-    "soluble"
+    "flexible",
+    "reliable",
+    "acceptable",
+    "readable"
+   ],
+   "examples_zh": [
+    "可利用的, 可獲得的, 有效的",
+    "可能的, 潛在的, 合適的",
+    "舒服的, 輕鬆的",
+    "看得見的, 明顯的, 顯然的",
+    "易曲的, 靈活的, 柔順的, 能變形的, 可通融的",
+    "可靠的, 可信賴的",
+    "可接受的, 合意的, 可忍受的",
+    "值得一讀的, 易讀的, 讀起來津津有味的"
    ]
   },
   {
@@ -1958,69 +2973,178 @@
    "variants": [
     "iac"
    ],
-   "meaning_zh": "形容詞：與…相關的",
-   "pos": "adj.",
-   "meaning_en": "pertaining to",
-   "origin": "Greek",
+   "meaning_zh": "形容詞/名詞：與…有關的；有…（病）的人",
+   "pos": "adj./n.",
+   "meaning_en": "pertaining to; a person affected by",
+   "origin": "Greek -akos 'pertaining to'",
+   "explain_zh": "cardi（心臟）＋ ac（與…有關的）→ cardiac 心臟的；insomnia（失眠）＋ ac → insomniac 失眠的人。",
    "examples": [
     "cardiac",
     "maniac",
-    "insomniac"
+    "insomniac",
+    "zodiac",
+    "aphrodisiac",
+    "hypochondriac",
+    "amnesiac",
+    "celiac"
+   ],
+   "examples_zh": [
+    "心臟病患者, 強心劑, 健胃藥",
+    "發狂的, 癲狂的, 瘋狂的",
+    "失眠症患者",
+    "黃道帶, 黃道十二宮圖",
+    "摧欲劑, 春藥",
+    "疑病症患者, 憂鬱症患者",
+    "遺忘者",
+    "腹的, 腹腔的"
    ]
   },
   {
-   "form": "acy",
-   "variants": [
-    "cy"
-   ],
-   "meaning_zh": "名詞：性質、狀態",
-   "pos": "n.",
-   "meaning_en": "state or quality",
-   "origin": "Latin",
+   "form": "acious",
+   "variants": [],
+   "meaning_zh": "形容詞：有…傾向的、很會…的",
+   "pos": "adj.",
+   "meaning_en": "inclined to, full of",
+   "origin": "Latin -ax 'inclined to (stem -aci-)'",
+   "explain_zh": "ten（握住）＋ acious → 抓著不放的 tenacious 頑強的；loqu（說）＋ acious → loquacious 多話的。名詞改成 acity，如 capacity。",
    "examples": [
-    "accuracy",
-    "privacy",
-    "democracy"
+    "audacious",
+    "tenacious",
+    "vivacious",
+    "voracious",
+    "capacious",
+    "fallacious",
+    "loquacious",
+    "sagacious"
+   ],
+   "examples_zh": [
+    "大膽的, 魯莽的, 膽大妄為的",
+    "緊握的, 固執的, 不屈不撓的, 黏著力強的",
+    "活潑的, 快活的, 多年生的",
+    "貪吃的, 狼吞虎嚥的, 貪婪的",
+    "容積大的, 廣闊的, 寬敞的",
+    "使人誤解的, 謬誤的, 不合理的, 騙人的",
+    "多嘴的, 好辯的, 吵鬧的, 潺潺的",
+    "睿智的, 聰明的, 賢明的, 伶俐的"
+   ]
+  },
+  {
+   "form": "ade",
+   "variants": [],
+   "meaning_zh": "名詞：行為、行為的產物；…飲料",
+   "pos": "n.",
+   "meaning_en": "action or its product; fruit drink",
+   "origin": "French -ade 'action or its product'",
+   "explain_zh": "lemon（檸檬）＋ ade → lemonade 檸檬水；block（擋住）＋ ade → blockade 封鎖。",
+   "examples": [
+    "parade",
+    "lemonade",
+    "blockade",
+    "barricade",
+    "crusade",
+    "arcade",
+    "cascade",
+    "brigade"
+   ],
+   "examples_zh": [
+    "遊行, 炫耀, 閱兵",
+    "檸檬水",
+    "阻塞",
+    "路障, 障礙",
+    "改革運動, 十字軍東侵",
+    "拱廊, 拱形建築物, 有拱廊的街道",
+    "小瀑布, 瀑布狀物",
+    "旅, 隊"
    ]
   },
   {
    "form": "age",
    "variants": [],
-   "meaning_zh": "名詞：行為、集合、場所",
+   "meaning_zh": "名詞：行為、結果、集合、費用",
    "pos": "n.",
-   "meaning_en": "action, collection",
-   "origin": "French",
+   "meaning_en": "action, result, collection, charge",
+   "origin": "Old French -age 'action, result, collection'",
+   "explain_zh": "pack（打包）＋ age → 包好的東西 package 包裹；short（短缺的）＋ age → shortage 短缺。",
    "examples": [
     "package",
     "marriage",
+    "storage",
+    "passage",
+    "percentage",
+    "shortage",
     "baggage",
-    "orphanage"
+    "usage"
+   ],
+   "examples_zh": [
+    "包裹, 套裝軟體, 包, 包裝用物, 程式包",
+    "婚姻, 結婚, 婚禮, 合併",
+    "儲存器, 儲藏, 保管, 庫存, 倉庫",
+    "通道, 通過, 移居, 航行, 一段, 走廊",
+    "百分比, 比率, 部分, 可能性",
+    "不足, 缺乏",
+    "行李",
+    "用法, 使用, 習慣, 慣用法, 習慣法"
    ]
   },
   {
    "form": "al",
-   "variants": [],
-   "meaning_zh": "形容詞：…的",
+   "variants": [
+    "ial",
+    "ual"
+   ],
+   "meaning_zh": "形容詞：…的、與…有關的",
    "pos": "adj.",
    "meaning_en": "relating to",
-   "origin": "Latin",
+   "origin": "Latin -alis 'relating to'",
+   "explain_zh": "nature（自然）＋ al → natural 自然的；office（公職）＋ ial → official 官方的；act（做）＋ ual → actual 實際的。",
    "examples": [
+    "national",
     "natural",
+    "personal",
+    "official",
+    "financial",
+    "actual",
     "musical",
-    "formal"
+    "gradual"
+   ],
+   "examples_zh": [
+    "國家的, 國立的, 全國性的, 民族的",
+    "白痴",
+    "私人的, 涉及隱私的, 有人性的, 人稱的, 親自的, 身體的",
+    "官員, 公務員, 職員",
+    "財政的, 金融的",
+    "真實的, 實際的, 現行的",
+    "音樂片, 音樂舞臺劇",
+    "逐漸的, 漸增的"
    ]
   },
   {
    "form": "al",
    "variants": [],
-   "meaning_zh": "名詞：行為",
+   "meaning_zh": "名詞：…的行為、過程",
    "pos": "n.",
-   "meaning_en": "act of",
-   "origin": "Latin",
+   "meaning_en": "act or process of",
+   "origin": "Latin -alia 'things connected with (neuter plural of -alis)'",
+   "explain_zh": "arrive（到達）＋ al → arrival 到達；refuse（拒絕）＋ al → refusal 拒絕。動詞加 al 變名詞，別和形容詞的 al 搞混。",
    "examples": [
+    "proposal",
+    "approval",
     "arrival",
+    "survival",
+    "removal",
     "refusal",
-    "approval"
+    "denial",
+    "withdrawal"
+   ],
+   "examples_zh": [
+    "提議, 計劃, 求婚",
+    "贊成, 批准",
+    "到達, 抵達, 到達者",
+    "生存, 殘存, 倖存者",
+    "移動, 移居, 遷移, 排除, 切除",
+    "拒絕, 推卻, 優先決定權",
+    "否認",
+    "提款, 撤退, 退回, 撤消, 退隱, 戒毒過程"
    ]
   },
   {
@@ -2029,14 +3153,30 @@
     "ian",
     "ean"
    ],
-   "meaning_zh": "名詞/形容詞：…的人、屬於…",
+   "meaning_zh": "名詞/形容詞：…的人、專精…的人；屬於…的",
    "pos": "n./adj.",
-   "meaning_en": "one who, belonging to",
-   "origin": "Latin",
+   "meaning_en": "person belonging to or skilled in; belonging to",
+   "origin": "Latin -anus 'belonging to'",
+   "explain_zh": "music（音樂）＋ ian → musician 音樂家；history ＋ ian → historian 歷史學家。國名、地名也用它：America → American、Europe → European。",
    "examples": [
-    "American",
+    "human",
+    "politician",
     "musician",
-    "European"
+    "historian",
+    "civilian",
+    "republican",
+    "urban",
+    "librarian"
+   ],
+   "examples_zh": [
+    "人, 人類",
+    "政客, 政治家, 從事黨派政治的人",
+    "音樂家, 樂師, 作曲家",
+    "歷史學家, 記事者",
+    "平民, 民法專家",
+    "共和主義者, 共和黨員",
+    "都市的, 住在都市的, 習慣於都市的",
+    "圖書館員, 圖書管理員"
    ]
   },
   {
@@ -2046,15 +3186,30 @@
     "ence",
     "ency"
    ],
-   "meaning_zh": "名詞：狀態、行為",
+   "meaning_zh": "名詞：行為、狀態、性質",
    "pos": "n.",
-   "meaning_en": "state, action",
-   "origin": "Latin",
+   "meaning_en": "action, state, quality",
+   "origin": "Latin -antia 'state or quality of'",
+   "explain_zh": "perform（表演）＋ ance → performance 表演；differ（不同）＋ ence → difference 差異。拼 ance 還是 ence，跟著形容詞的 ant／ent 一起記。",
    "examples": [
     "performance",
-    "infancy",
+    "importance",
     "difference",
-    "emergency"
+    "existence",
+    "assistance",
+    "confidence",
+    "emergency",
+    "frequency"
+   ],
+   "examples_zh": [
+    "施行, 工作情況, 成績, 行為, 表現, 演出",
+    "重要, 重要性, 重要地位, 自大",
+    "不同, 差異",
+    "存在, 生存",
+    "協助, 援助",
+    "信心",
+    "緊急狀況, 緊急事件, 緊急需要",
+    "頻率, 頻數"
    ]
   },
   {
@@ -2062,28 +3217,59 @@
    "variants": [
     "ent"
    ],
-   "meaning_zh": "名詞/形容詞：做…的人、…的",
+   "meaning_zh": "名詞/形容詞：做…的人或物；…的",
    "pos": "n./adj.",
-   "meaning_en": "one who; being",
-   "origin": "Latin",
+   "meaning_en": "one who does; being or doing",
+   "origin": "Latin -antem 'doing (present participle ending)'",
+   "explain_zh": "assist（幫助）＋ ant → assistant 助手；differ（不同）＋ ent → different 不同的。",
    "examples": [
-    "servant",
-    "assistant",
     "student",
-    "different"
+    "different",
+    "important",
+    "president",
+    "resident",
+    "assistant",
+    "servant",
+    "excellent"
+   ],
+   "examples_zh": [
+    "學生, 研究者, 學者",
+    "不同的",
+    "重要的, 有地位的, 大量的, 顯要的, 自負的",
+    "總統, 總裁, 董事長, (學院)院長, (大學)校長, 主管人, 主持人",
+    "居民, 常駐程式, 居住者, 留鳥",
+    "助手, 助理, 助教",
+    "僕人, 有用物, 公務員, 僱員",
+    "優良的, 傑出的, 出色的"
    ]
   },
   {
    "form": "ar",
    "variants": [],
-   "meaning_zh": "形容詞：…的；名詞：人",
-   "pos": "adj./n.",
-   "meaning_en": "relating to; one who",
-   "origin": "Latin",
+   "meaning_zh": "形容詞：…的、像…的",
+   "pos": "adj.",
+   "meaning_en": "relating to, like",
+   "origin": "Latin -aris 'relating to'",
+   "explain_zh": "circle（圓，拉丁文 circulus）＋ ar → circular 圓形的。字裡已經有 l 時，al 會改成 ar，所以是 solar、polar，不是 solal。",
    "examples": [
-    "circular",
     "popular",
-    "beggar"
+    "similar",
+    "regular",
+    "particular",
+    "familiar",
+    "nuclear",
+    "solar",
+    "circular"
+   ],
+   "examples_zh": [
+    "通俗的, 流行的, 受歡迎的, 大眾的, 人民的, 普及的",
+    "相似的, 類似的",
+    "規則的, 常例的, 有秩序的, 整齊的, 等邊的, 定期的, 經常的, 合格的, 常備軍的",
+    "一項(或條、點), 個別專案, 詳細說明",
+    "熟悉的, 常見的, 親密的",
+    "核子的, 原子能的, 核的, 中心的",
+    "太陽的, 日光的, 源自太陽的",
+    "圓形的, 迴圈的, 間接的"
    ]
   },
   {
@@ -2091,96 +3277,269 @@
    "variants": [
     "art"
    ],
-   "meaning_zh": "名詞：（貶）具某特性的人",
+   "meaning_zh": "名詞：（常帶貶義）老是…的人",
    "pos": "n.",
-   "meaning_en": "one who (often negative)",
-   "origin": "French",
+   "meaning_en": "one who does something too much",
+   "origin": "Old French -ard 'one who does something too much'",
+   "explain_zh": "drunk（喝醉的）＋ ard → drunkard 酒鬼；wise（聰明的）＋ ard → wizard 巫師。多半是罵人的字。",
    "examples": [
+    "wizard",
     "coward",
+    "bastard",
     "drunkard",
-    "braggart"
+    "sluggard",
+    "braggart",
+    "dullard",
+    "laggard"
+   ],
+   "examples_zh": [
+    "男巫, 術士, 奇才",
+    "懦弱的人, 膽小的人",
+    "私生子, 劣貨",
+    "酒鬼",
+    "偷懶者, 遊手好閒的人, 懶鬼",
+    "吹牛者, 自誇者",
+    "蠢人, 笨蛋",
+    "遲鈍者, 落後者"
+   ]
+  },
+  {
+   "form": "arium",
+   "variants": [
+    "orium"
+   ],
+   "meaning_zh": "名詞：…的場所",
+   "pos": "n.",
+   "meaning_en": "place for",
+   "origin": "Latin -arium 'place for'",
+   "explain_zh": "aqua（水）＋ arium（場所）→ aquarium 水族館；audit（聽）＋ orium → auditorium 禮堂。",
+   "examples": [
+    "aquarium",
+    "auditorium",
+    "planetarium",
+    "crematorium",
+    "sanatorium",
+    "solarium",
+    "terrarium",
+    "sanitarium"
+   ],
+   "examples_zh": [
+    "水族館, 養魚池, 水草缸",
+    "聽眾席, 禮堂",
+    "行星儀, 天文館, 天象圖",
+    "焚屍爐, 火葬場",
+    "療養院, 療養所, 靜養地",
+    "日光浴室, 日晷",
+    "陸棲小動物飼養箱, 小植物裁培盒",
+    "療養院, 休養地, 休養所, 療養所"
    ]
   },
   {
    "form": "ary",
    "variants": [],
-   "meaning_zh": "名詞/形容詞：場所、相關",
-   "pos": "n./adj.",
-   "meaning_en": "place for; relating to",
-   "origin": "Latin",
+   "meaning_zh": "形容詞：…的、與…有關的",
+   "pos": "adj.",
+   "meaning_en": "relating to",
+   "origin": "Latin -arius 'connected with'",
+   "explain_zh": "imagine（想像）＋ ary → imaginary 想像中的；second（第二）＋ ary → secondary 次要的。",
+   "examples": [
+    "necessary",
+    "military",
+    "primary",
+    "ordinary",
+    "temporary",
+    "secondary",
+    "revolutionary",
+    "imaginary"
+   ],
+   "examples_zh": [
+    "必要的；必然的；必需的",
+    "軍隊",
+    "最主要者, 原色",
+    "平常的, 普通的, 平凡的",
+    "暫時的, 臨時的",
+    "中級的, 中等的, 次要的, 第二的, 從屬的, 輔助的",
+    "革命者, 革命黨人",
+    "想像的, 虛構的, 假想的"
+   ]
+  },
+  {
+   "form": "ary",
+   "variants": [],
+   "meaning_zh": "名詞：…的地方、…的東西、…的人",
+   "pos": "n.",
+   "meaning_en": "place for; thing or person connected with",
+   "origin": "Latin -arium, -arius 'place, thing or person connected with'",
+   "explain_zh": "拉丁文 liber（書）＋ ary（放…的地方）→ library 圖書館；mission（傳教）＋ ary → missionary 傳教士。",
    "examples": [
     "library",
+    "secretary",
     "dictionary",
-    "military"
+    "vocabulary",
+    "boundary",
+    "diary",
+    "anniversary",
+    "missionary"
+   ],
+   "examples_zh": [
+    "圖書館, 藏書, 庫",
+    "秘書, 書記, 大臣",
+    "字典, 詞典",
+    "詞彙(量), 詞彙表",
+    "邊界, 分界線",
+    "日記",
+    "週年紀念",
+    "傳教士, 負有任務者, 工作人員"
    ]
   },
   {
    "form": "ate",
    "variants": [],
-   "meaning_zh": "動詞：使…；形容詞：具有",
-   "pos": "v./adj.",
-   "meaning_en": "make; having",
-   "origin": "Latin",
+   "meaning_zh": "動詞：使…、做…",
+   "pos": "v.",
+   "meaning_en": "to make, to cause to be",
+   "origin": "Latin -atus 'past participle ending of verbs in -are'",
+   "explain_zh": "active（活躍的）＋ ate → activate 啟動；motive（動機）＋ ate → motivate 激勵。當動詞時字尾唸 /eɪt/。",
    "examples": [
-    "activate",
     "create",
-    "fortunate"
-   ]
-  },
-  {
-   "form": "ation",
-   "variants": [
-    "ition",
-    "tion"
+    "operate",
+    "indicate",
+    "educate",
+    "communicate",
+    "celebrate",
+    "separate",
+    "motivate"
    ],
-   "meaning_zh": "名詞：行為、結果",
-   "pos": "n.",
-   "meaning_en": "act, process",
-   "origin": "Latin",
-   "examples": [
-    "creation",
-    "information",
-    "competition"
+   "examples_zh": [
+    "創造, 建造, 引起, 任命",
+    "操作, 運轉, 動手術, 活動",
+    "顯示, 象徵, 指示, 指出",
+    "教育, 培養, 訓練",
+    "顯露, 傳達, 感染",
+    "慶祝, 祝賀, 舉行",
+    "獨立件, 抽印本",
+    "給與動機, 刺激, 提高...的學習慾望, 促動"
    ]
   },
   {
-   "form": "cide",
+   "form": "ate",
    "variants": [],
-   "meaning_zh": "名詞：殺",
-   "pos": "n.",
-   "meaning_en": "killing",
-   "origin": "Latin",
+   "meaning_zh": "形容詞：有…的、充滿…的",
+   "pos": "adj.",
+   "meaning_en": "having, full of",
+   "origin": "Latin -atus 'provided with'",
+   "explain_zh": "fortune（好運）＋ ate → fortunate 幸運的；passion ＋ ate → passionate 熱情的。當形容詞時字尾輕唸 /ət/，和動詞的 ate 不同。",
    "examples": [
-    "suicide",
-    "pesticide",
-    "homicide"
+    "private",
+    "accurate",
+    "appropriate",
+    "moderate",
+    "desperate",
+    "delicate",
+    "fortunate",
+    "passionate"
+   ],
+   "examples_zh": [
+    "私人的, 秘密的, 私立的, 隱蔽的",
+    "正確的, 精確的",
+    "適當的",
+    "適度的, 穩健的, 中等的, 節制的",
+    "不顧一切的, 危急的, 令人絕望的, 極渴望的",
+    "細緻優雅的, 微妙的, 美味的",
+    "幸運的, 幸福的",
+    "熱情的, 熱烈的, 易怒的, 熱戀的"
    ]
   },
   {
-   "form": "cracy",
-   "variants": [
-    "crat"
-   ],
-   "meaning_zh": "名詞：統治",
+   "form": "ate",
+   "variants": [],
+   "meaning_zh": "名詞：職位、身分、團體；擔任…的人",
    "pos": "n.",
-   "meaning_en": "rule",
-   "origin": "Greek",
+   "meaning_en": "office, rank, group; person holding it",
+   "origin": "Latin -atus 'office or rank'",
+   "explain_zh": "doctor（博士）＋ ate → doctorate 博士學位；elector（選民）＋ ate → electorate 全體選民。當名詞時字尾也輕唸 /ət/。",
    "examples": [
-    "democracy",
-    "bureaucracy",
-    "autocrat"
+    "senate",
+    "graduate",
+    "delegate",
+    "advocate",
+    "magistrate",
+    "electorate",
+    "doctorate",
+    "consulate"
+   ],
+   "examples_zh": [
+    "參議院, 立法機構, 評議會",
+    "畢業生, 量杯",
+    "代表",
+    "提倡者, 擁護者",
+    "長官, 法官, 推事",
+    "選民, 有選舉權者, 選區",
+    "博士頭銜",
+    "領事, 領事任期, 領事館"
+   ]
+  },
+  {
+   "form": "cule",
+   "variants": [
+    "cle",
+    "ule"
+   ],
+   "meaning_zh": "名詞：小…",
+   "pos": "n.",
+   "meaning_en": "small",
+   "origin": "Latin -culus 'small (diminutive ending)'",
+   "explain_zh": "拉丁文 moles（團塊）＋ cule（小）→ molecule 分子；part（部分）＋ i ＋ cle → 小小的部分 particle 粒子。",
+   "examples": [
+    "article",
+    "muscle",
+    "particle",
+    "molecule",
+    "module",
+    "capsule",
+    "granule",
+    "globule"
+   ],
+   "examples_zh": [
+    "文章, 冠詞, 物品, 物件, 條款, 契約",
+    "肌肉, 臂力",
+    "顆粒, 粒子, 質點, 極小量",
+    "分子, 些微",
+    "元件, 模數",
+    "膠囊, 蒴果, 瓶帽, 航天艙",
+    "小粒, 細粒, 顆粒",
+    "小球, 血球, 藥丸, 液滴"
    ]
   },
   {
    "form": "cy",
-   "variants": [],
-   "meaning_zh": "名詞：狀態、職位",
+   "variants": [
+    "acy"
+   ],
+   "meaning_zh": "名詞：性質、狀態、職位",
    "pos": "n.",
-   "meaning_en": "state, office",
-   "origin": "Latin",
+   "meaning_en": "state, quality, office",
+   "origin": "Latin -tia 'state or quality'",
+   "explain_zh": "private（私人的）去掉 te ＋ cy → privacy 隱私；president（總統）去掉 t ＋ cy → presidency 總統職位。",
    "examples": [
-    "fluency",
-    "presidency"
+    "privacy",
+    "accuracy",
+    "presidency",
+    "bankruptcy",
+    "conspiracy",
+    "literacy",
+    "delicacy",
+    "piracy"
+   ],
+   "examples_zh": [
+    "隱私, 隱居, 秘密",
+    "精確, 正確",
+    "總統職權, 總裁職位",
+    "破產者",
+    "同謀, 陰謀, 陰謀集團",
+    "讀寫能力, 識字, 精通文學",
+    "細軟, 精緻, 精美的食品, 嬌氣, 微妙, 棘手, 嬌弱, 靈敏, 靈巧",
+    "海盜行為, 海上劫掠, 剽竊, 著作權侵害, 非法翻印"
    ]
   },
   {
@@ -2189,36 +3548,110 @@
    "meaning_zh": "名詞：領域、狀態",
    "pos": "n.",
    "meaning_en": "domain, state",
-   "origin": "Old English",
+   "origin": "Old English -dōm 'state, jurisdiction'",
+   "explain_zh": "king（國王）＋ dom（領域）→ kingdom 王國；free（自由的）＋ dom → freedom 自由。",
    "examples": [
-    "kingdom",
     "freedom",
-    "wisdom"
+    "kingdom",
+    "wisdom",
+    "boredom",
+    "stardom",
+    "martyrdom",
+    "officialdom",
+    "fiefdom"
+   ],
+   "examples_zh": [
+    "自由, 坦率, 特權",
+    "王國, 領域",
+    "智慧, 明智行為, 學識, 名言, 賢人",
+    "厭煩, 厭倦, 令人厭煩的事物",
+    "明星身分, 明星們",
+    "殉教, 殉難, 殉節",
+    "官場, 官僚圈子, 公務員, 官僚主義",
+    "封地, 采邑（等於fief）"
+   ]
+  },
+  {
+   "form": "ectomy",
+   "variants": [],
+   "meaning_zh": "名詞：…切除術",
+   "pos": "n.",
+   "meaning_en": "surgical removal of",
+   "origin": "Greek ektomē 'a cutting out'",
+   "explain_zh": "append（闌尾 appendix）＋ ectomy（切除）→ appendectomy 闌尾切除術。ec 是「出去」，tom 是「切」。",
+   "examples": [
+    "hysterectomy",
+    "mastectomy",
+    "vasectomy",
+    "appendectomy",
+    "tonsillectomy",
+    "lumpectomy"
+   ],
+   "examples_zh": [
+    "子宮切除",
+    "乳房切除術",
+    "輸精管切除術",
+    "闌尾切除術",
+    "扁桃體切除術",
+    "乳房腫瘤切除術"
    ]
   },
   {
    "form": "ed",
    "variants": [],
-   "meaning_zh": "形容詞/過去式",
-   "pos": "adj./v.",
-   "meaning_en": "having; past",
-   "origin": "Old English",
+   "meaning_zh": "形容詞：有…的、被…的、感到…的",
+   "pos": "adj.",
+   "meaning_en": "having; affected by",
+   "origin": "Old English -ed 'past participle ending; having'",
+   "explain_zh": "talent（天分）＋ ed（有…的）→ talented 有天分的；excite ＋ ed → excited 感到興奮的。人「感到…」用 ed，事物「令人…」用 ing。",
    "examples": [
-    "talented",
-    "walked"
+    "interested",
+    "tired",
+    "excited",
+    "experienced",
+    "surprised",
+    "skilled",
+    "crowded",
+    "talented"
+   ],
+   "examples_zh": [
+    "感興趣的",
+    "疲累的, 疲乏的, 厭倦的",
+    "興奮的, 已勵磁的, 已激發的, 激昂的, 激動的",
+    "富有經驗的, 老練的, 熟練的",
+    "感到驚訝的",
+    "熟練的",
+    "擁擠的, 塞滿的",
+    "天資高的, 有才能的"
    ]
   },
   {
    "form": "ee",
    "variants": [],
-   "meaning_zh": "名詞：受動者",
+   "meaning_zh": "名詞：被…的人、受…的人",
    "pos": "n.",
-   "meaning_en": "one who receives",
-   "origin": "French",
+   "meaning_en": "one who receives the action",
+   "origin": "Old French -é 'past participle ending'",
+   "explain_zh": "employ（雇用）＋ ee（被…的人）→ employee 員工，對應做動作的 employer 雇主；train ＋ ee → trainee 受訓的人。",
    "examples": [
     "employee",
+    "committee",
+    "refugee",
+    "trustee",
+    "nominee",
     "trainee",
-    "refugee"
+    "referee",
+    "interviewee"
+   ],
+   "examples_zh": [
+    "職員, 員工, 受僱人員",
+    "委員會",
+    "難民, 流亡者",
+    "受託人, 理事",
+    "被提名者, 被任命者",
+    "實習生, 新兵, 受培訓者",
+    "仲裁人, 調解人, 裁判員",
+    "被接見者, 被採訪者, 被面試者"
    ]
   },
   {
@@ -2229,53 +3662,257 @@
    "meaning_zh": "名詞：從事…的人",
    "pos": "n.",
    "meaning_en": "one engaged in",
-   "origin": "French",
+   "origin": "French -ier 'person concerned with'",
+   "explain_zh": "engine（引擎）＋ eer → engineer 工程師；cash（現金）＋ ier → cashier 收銀員。",
    "examples": [
     "engineer",
-    "volunteer",
-    "cashier"
+    "soldier",
+    "pioneer",
+    "cashier",
+    "financier",
+    "auctioneer",
+    "mountaineer",
+    "profiteer"
+   ],
+   "examples_zh": [
+    "工程師, 工兵",
+    "軍人, 士兵, 兵蟻",
+    "先鋒, 拓荒者, 創始人",
+    "出納員",
+    "財政家, 金融家",
+    "拍賣商",
+    "登山家, 山地人",
+    "獲暴利的人, 奸商"
+   ]
+  },
+  {
+   "form": "emia",
+   "variants": [
+    "aemia"
+   ],
+   "meaning_zh": "名詞：血液的病症",
+   "pos": "n.",
+   "meaning_en": "blood condition",
+   "origin": "Greek haima 'blood'",
+   "explain_zh": "an（沒有）＋ emia（血）→ anemia 貧血；leuk（白）＋ emia → leukemia 白血病。英式拼法是 aemia。",
+   "examples": [
+    "leukemia",
+    "anemia",
+    "ischemia",
+    "hypoglycemia",
+    "anaemia",
+    "leukaemia"
+   ],
+   "examples_zh": [
+    "白血病, 白血球過多症",
+    "貧血, 貧血症, 無活力",
+    "區域性出血, 區域性貧血",
+    "低血糖, 血糖過少, 低血糖症",
+    "貧血, 貧血症, 無活力",
+    "白血病"
    ]
   },
   {
    "form": "en",
    "variants": [],
-   "meaning_zh": "動詞：使成為；形容詞：…製的",
-   "pos": "v./adj.",
-   "meaning_en": "make; made of",
-   "origin": "Old English",
+   "meaning_zh": "動詞：使變得…",
+   "pos": "v.",
+   "meaning_en": "to make, to become",
+   "origin": "Old English -nian 'to make, to become'",
+   "explain_zh": "wide（寬的）＋ en → widen 加寬；strength（力量）＋ en → strengthen 加強。",
    "examples": [
-    "widen",
     "strengthen",
-    "wooden",
-    "golden"
+    "threaten",
+    "weaken",
+    "tighten",
+    "widen",
+    "frighten",
+    "shorten",
+    "soften"
+   ],
+   "examples_zh": [
+    "加強, 變堅固",
+    "恐嚇, 威脅, 預示...的凶兆",
+    "削弱, 減弱, 使虛弱",
+    "勒緊, 使變緊",
+    "弄寬, 加寬, 擴大",
+    "使驚嚇",
+    "弄短, 縮短, 減少",
+    "(使)變柔軟, (使)變柔和"
    ]
   },
   {
-   "form": "ence",
-   "variants": [
-    "ency"
-   ],
-   "meaning_zh": "名詞：狀態、性質",
-   "pos": "n.",
-   "meaning_en": "state, quality",
-   "origin": "Latin",
+   "form": "en",
+   "variants": [],
+   "meaning_zh": "形容詞：…做的、…質的",
+   "pos": "adj.",
+   "meaning_en": "made of",
+   "origin": "Old English -en 'made of'",
+   "explain_zh": "wood（木頭）＋ en → wooden 木製的；gold（金）＋ en → golden 金色的、金的。",
    "examples": [
-    "existence",
-    "presence",
-    "frequency"
+    "wooden",
+    "golden",
+    "woolen",
+    "earthen",
+    "silken",
+    "leaden",
+    "ashen",
+    "waxen"
+   ],
+   "examples_zh": [
+    "木製的, 呆笨的, 木然的",
+    "金的, 含金的, 金色的, 貴重的, 繁盛的",
+    "毛製品",
+    "土製的, 陶製的",
+    "絲的, 綢制的, 柔軟的, 圓滑的",
+    "鉛製的, 呆滯的, 鉛灰色的, 沉悶的",
+    "由灰燼構成的, 灰色的, 蒼白的",
+    "蠟的, 象蠟一樣軟的, 無生氣的, 蒼白的"
+   ]
+  },
+  {
+   "form": "en",
+   "variants": [],
+   "meaning_zh": "形容詞/過去分詞：被…的、已…的",
+   "pos": "adj./v.",
+   "meaning_en": "past participle: done, having been",
+   "origin": "Old English -en 'past participle ending of strong verbs'",
+   "explain_zh": "break → broke ＋ en → broken 壞掉的。不規則動詞的過去分詞常用 en，也可以直接當形容詞用（a broken window）。",
+   "examples": [
+    "broken",
+    "written",
+    "taken",
+    "spoken",
+    "forgotten",
+    "fallen",
+    "chosen",
+    "frozen"
+   ],
+   "examples_zh": [
+    "壞掉的, 打破的, 斷掉的",
+    "書面的, 寫成文字的",
+    "take的過去分詞",
+    "口頭講的, 口語的",
+    "forget的過去分詞",
+    "墮落的, 落下來的, 陷落的",
+    "choose的過去分詞",
+    "凍結的, 冰冷的, 嚴寒的, 凍傷的, 冷酷的"
    ]
   },
   {
    "form": "er",
    "variants": [],
-   "meaning_zh": "名詞：做…的人/物；比較級",
-   "pos": "n./adj.",
-   "meaning_en": "one who; more",
-   "origin": "Old English",
+   "meaning_zh": "名詞：做…的人或東西",
+   "pos": "n.",
+   "meaning_en": "person or thing that does",
+   "origin": "Old English -ere 'person who does'",
+   "explain_zh": "teach（教）＋ er → teacher 老師；compute（計算）＋ er → computer 電腦。",
    "examples": [
     "teacher",
     "computer",
-    "bigger"
+    "player",
+    "leader",
+    "manager",
+    "writer",
+    "worker",
+    "driver"
+   ],
+   "examples_zh": [
+    "教師, 老師, 導師",
+    "電腦, 電子計算機",
+    "競賽者, 上場隊員, 遊戲者, 演員",
+    "領導者, 社論, 指揮, 領袖, 領唱者, 前導字元",
+    "經理, 管理員, 管理器",
+    "作家, 撰稿者, 抄寫員",
+    "工人, 勞動者",
+    "駕駛員, 驅動器, 驅動程式"
+   ]
+  },
+  {
+   "form": "er",
+   "variants": [],
+   "meaning_zh": "形容詞：比較…的（比較級）",
+   "pos": "adj.",
+   "meaning_en": "more (comparative)",
+   "origin": "Old English -ra 'comparative ending'",
+   "explain_zh": "tall（高）＋ er → taller 比較高；big → bigger。短的形容詞加 er，長的改用 more。",
+   "examples": [
+    "higher",
+    "lower",
+    "younger",
+    "greater",
+    "elder",
+    "upper",
+    "inner",
+    "outer"
+   ],
+   "examples_zh": [
+    "較高的",
+    "低的, 下級的, 下層的",
+    "年紀較小者",
+    "較大的",
+    "年長者, 老人, 前輩",
+    "上面的, 較高的, 上級的, 上院的, 穿在外面的, 北部的, 地表的, 後期的",
+    "內部的, 內心的",
+    "外部的, 外面的, 在外的, 遠離中心的"
+   ]
+  },
+  {
+   "form": "er",
+   "variants": [],
+   "meaning_zh": "動詞：反覆、連續地…",
+   "pos": "v.",
+   "meaning_en": "to do again and again",
+   "origin": "Old English -erian, -rian 'frequentative verb ending'",
+   "explain_zh": "表示動作一下一下地重複：float（飄）＋ er → flutter 拍動、飄動（chat 反而是從 chatter 縮短來的）；glitter 是一閃一閃地發亮。",
+   "examples": [
+    "wander",
+    "chatter",
+    "flutter",
+    "glitter",
+    "flicker",
+    "shimmer",
+    "mutter",
+    "stutter"
+   ],
+   "examples_zh": [
+    "遊蕩, 漫步, 徘徊, 迷路, 離題, 蜿蜒",
+    "饒舌, 啁啾, 喋喋不休",
+    "擺動, 鼓翼, 煩擾",
+    "燦爛, 閃爍, 輝耀",
+    "閃爍, 閃光, 顫動",
+    "微光, 閃光",
+    "喃喃低語",
+    "口吃, 結結巴巴"
+   ]
+  },
+  {
+   "form": "ern",
+   "variants": [],
+   "meaning_zh": "形容詞：…方的",
+   "pos": "adj.",
+   "meaning_en": "of a direction",
+   "origin": "Old English -erne 'of a direction'",
+   "explain_zh": "east（東）＋ ern → eastern 東方的、東部的；north ＋ ern → northern 北方的。",
+   "examples": [
+    "western",
+    "southern",
+    "northern",
+    "eastern",
+    "northeastern",
+    "southwestern",
+    "northwestern",
+    "southeastern"
+   ],
+   "examples_zh": [
+    "西方人, 西部片, 西部小說",
+    "南方人, 男風",
+    "北方人",
+    "東方人, 東正教徒",
+    "東北方的, 在東北的, 來自東北的",
+    "西南的, 向西南的, 來自西南的, 西南部的",
+    "在西北部的, 西北方的, 來自西北的",
+    "東南方的"
    ]
   },
   {
@@ -2283,106 +3920,314 @@
    "variants": [
     "ry"
    ],
-   "meaning_zh": "名詞：場所、行業、性質",
+   "meaning_zh": "名詞：場所、行業、行為、總稱",
    "pos": "n.",
-   "meaning_en": "place, practice",
-   "origin": "French",
+   "meaning_en": "place, trade, behaviour, collection",
+   "origin": "Old French -erie 'place, art, or condition of'",
+   "explain_zh": "bake（烘焙）＋ ery → bakery 麵包店；machine（機器）＋ ry → machinery 機器（總稱）。",
    "examples": [
-    "bakery",
-    "bravery",
     "machinery",
-    "poetry"
+    "poetry",
+    "slavery",
+    "nursery",
+    "jewelry",
+    "scenery",
+    "bakery",
+    "bravery"
+   ],
+   "examples_zh": [
+    "機器, 機械裝置, 機構",
+    "詩, 韻文, 詩歌藝術",
+    "奴隸的身分, 奴隸狀態, 奴隸制度",
+    "托兒所, 苗圃, 溫床",
+    "珠寶, 珠寶類",
+    "風景, 景色, 舞臺佈景",
+    "麵包店",
+    "勇敢"
+   ]
+  },
+  {
+   "form": "escent",
+   "variants": [
+    "escence"
+   ],
+   "meaning_zh": "形容詞/名詞：開始變成…的、漸漸…的",
+   "pos": "adj./n.",
+   "meaning_en": "beginning to be, becoming",
+   "origin": "Latin -escere 'to begin to be'",
+   "explain_zh": "拉丁文 adolescere（長大）的字尾換成 escent → 正在長大的 adolescent 青少年；fluor ＋ escent → fluorescent 發螢光的。名詞字尾是 escence。",
+   "examples": [
+    "adolescent",
+    "fluorescent",
+    "adolescence",
+    "incandescent",
+    "obsolescence",
+    "convalescent",
+    "effervescent",
+    "iridescent"
+   ],
+   "examples_zh": [
+    "青春期的, 青少年的",
+    "熒光",
+    "青春期",
+    "白熱的, 閃閃發光的, 輝耀的, 燦爛的",
+    "荒廢, 淘汰, 過時, 退化",
+    "恢復健康的, 恢復期的, 漸愈的, 康復的",
+    "冒泡的, 興奮的, 泡騰的",
+    "彩虹色的, 閃光的"
    ]
   },
   {
    "form": "ese",
    "variants": [],
-   "meaning_zh": "名詞/形容詞：…國的、…語",
+   "meaning_zh": "名詞/形容詞：…國的、…人、…語",
    "pos": "n./adj.",
-   "meaning_en": "of a place, language",
-   "origin": "Latin",
+   "meaning_en": "of a place; its people or language",
+   "origin": "Latin -ensis 'belonging to (a place)'",
+   "explain_zh": "Vietnam（越南）＋ ese → Vietnamese 越南的、越南人、越南語；Chinese、Japanese 也是。還可以指某圈子的行話，如 legalese 法律術語腔。",
    "examples": [
-    "Chinese",
-    "Japanese",
-    "legalese"
+    "vietnamese",
+    "taiwanese",
+    "lebanese",
+    "viennese",
+    "legalese",
+    "pekinese",
+    "bolognese"
+   ],
+   "examples_zh": [
+    "越南人；越南語",
+    "臺灣人的；臺灣的",
+    "黎巴嫩的",
+    "維也納的；維也納人的；維也納式的",
+    "法律措辭, 法律術語",
+    "小獅子狗",
+    "(義大利北部城市)波倫亞的,波倫亞人的,波倫亞畫派的 "
    ]
   },
   {
    "form": "esque",
    "variants": [],
-   "meaning_zh": "形容詞：…風格的",
+   "meaning_zh": "形容詞：…風格的、像…的",
    "pos": "adj.",
    "meaning_en": "in the style of",
-   "origin": "French",
+   "origin": "French -esque 'in the style of'",
+   "explain_zh": "picture（圖畫）＋ esque → picturesque 像畫一樣美的；grotto（洞穴）＋ esque → grotesque 怪誕的。",
    "examples": [
-    "picturesque",
     "grotesque",
-    "Kafkaesque"
+    "picturesque",
+    "burlesque",
+    "arabesque",
+    "statuesque",
+    "picaresque"
+   ],
+   "examples_zh": [
+    "奇異風格, 怪異圖案",
+    "生動的, 如畫的, 獨特的, 別緻的, 栩栩如生的",
+    "(諷刺性的)詼諧模仿, 滑稽戲",
+    "阿拉伯式花飾",
+    "雕像一般的, 均稱的, 輪廓優美的",
+    "以無賴和流浪漢的冒險事蹟徒為題材的"
    ]
   },
   {
    "form": "ess",
    "variants": [],
-   "meaning_zh": "名詞：女性",
+   "meaning_zh": "名詞：女性的…",
    "pos": "n.",
    "meaning_en": "female",
-   "origin": "French",
+   "origin": "Old French -esse 'female'",
+   "explain_zh": "actor（演員）＋ ess → actress 女演員；prince ＋ ess → princess 公主。現在很多職業改用不分性別的說法。",
    "examples": [
-    "actress",
     "princess",
-    "waitress"
+    "actress",
+    "mistress",
+    "goddess",
+    "hostess",
+    "waitress",
+    "duchess",
+    "empress"
+   ],
+   "examples_zh": [
+    "公主, 王妃, 女巨頭",
+    "女演員",
+    "主婦, 女主人, 情婦",
+    "女神, 美女, 受崇拜的女性",
+    "女主人, 女房東, 女老闆",
+    "女侍者, 女服務員",
+    "公爵夫人",
+    "皇后, 女皇"
    ]
   },
   {
    "form": "est",
    "variants": [],
-   "meaning_zh": "最高級",
+   "meaning_zh": "形容詞：最…的（最高級）",
    "pos": "adj.",
-   "meaning_en": "most",
-   "origin": "Old English",
+   "meaning_en": "most (superlative)",
+   "origin": "Old English -est 'superlative ending'",
+   "explain_zh": "tall（高）＋ est → tallest 最高的；big → biggest。短的形容詞加 est，長的改用 most。",
    "examples": [
-    "biggest",
-    "fastest"
+    "latest",
+    "greatest",
+    "highest",
+    "lowest",
+    "earliest",
+    "eldest"
+   ],
+   "examples_zh": [
+    "最近的",
+    "最大的",
+    "最高的",
+    "最低的",
+    "早的；初期的",
+    "最年長的, 排行中第一的"
    ]
   },
   {
    "form": "ette",
-   "variants": [
-    "et"
-   ],
-   "meaning_zh": "名詞：小",
+   "variants": [],
+   "meaning_zh": "名詞：小…",
    "pos": "n.",
    "meaning_en": "small",
-   "origin": "French",
+   "origin": "French -ette 'small (feminine diminutive ending)'",
+   "explain_zh": "kitchen（廚房）＋ ette（小）→ kitchenette 小廚房；cigar（雪茄）＋ ette → 小雪茄，也就是 cigarette 香菸。",
    "examples": [
     "cigarette",
+    "cassette",
+    "palette",
+    "brunette",
+    "vignette",
+    "roulette",
     "kitchenette",
-    "booklet"
+    "statuette"
+   ],
+   "examples_zh": [
+    "香菸, 紙菸",
+    "盒式磁帶, 珠寶箱, 暗盒",
+    "調色盤, 顏料",
+    "淺黑膚色的女人",
+    "裝飾圖案；小插圖",
+    "輪盤賭, 點線機, 騎縫線",
+    "小廚房, 房間內用作廚房的一部分",
+    "小雕像"
+   ]
+  },
+  {
+   "form": "fic",
+   "variants": [
+    "ific"
+   ],
+   "meaning_zh": "形容詞：造成…的、產生…的",
+   "pos": "adj.",
+   "meaning_en": "making, causing",
+   "origin": "Latin -ficus 'making, doing'",
+   "explain_zh": "horr（恐怖）＋ ific（造成）→ horrific 可怕的；terrific 本來是「嚇人的」，後來變成「極好的」。",
+   "examples": [
+    "specific",
+    "scientific",
+    "terrific",
+    "pacific",
+    "prolific",
+    "horrific",
+    "honorific",
+    "beatific"
+   ],
+   "examples_zh": [
+    "特效藥, 特性",
+    "科學的, 系統的, 符合科學規律的",
+    "非常好的, 極端的, 可怕的",
+    "太平洋",
+    "有生殖力的, 多產的, 豐富的",
+    "令人毛骨悚然的, 感到恐懼的",
+    "尊敬的, 表示敬意的, 敬稱的",
+    "至福的, 賜福的, 極樂的"
    ]
   },
   {
    "form": "fold",
    "variants": [],
-   "meaning_zh": "形容詞/副詞：倍",
+   "meaning_zh": "形容詞/副詞：…倍、…重",
    "pos": "adj./adv.",
-   "meaning_en": "times",
-   "origin": "Old English",
+   "meaning_en": "multiplied by, times",
+   "origin": "Old English -feald 'multiplied by'",
+   "explain_zh": "two（二）＋ fold（倍）→ twofold 兩倍的；ten ＋ fold → tenfold 十倍。",
    "examples": [
+    "manifold",
     "twofold",
-    "manifold"
+    "tenfold",
+    "threefold",
+    "fourfold",
+    "hundredfold",
+    "fivefold",
+    "thousandfold"
+   ],
+   "examples_zh": [
+    "影印本, 多種",
+    "兩倍的, 兩重的",
+    "十倍的, 十重的",
+    "三倍的, 三重的",
+    "四重的, 四倍的, 四壘的",
+    "百倍的",
+    "五重的, 五倍的",
+    "千倍的"
    ]
   },
   {
    "form": "ful",
    "variants": [],
-   "meaning_zh": "形容詞：充滿；名詞：一…的量",
-   "pos": "adj./n.",
-   "meaning_en": "full of; amount",
-   "origin": "Old English",
+   "meaning_zh": "形容詞：充滿…的",
+   "pos": "adj.",
+   "meaning_en": "full of",
+   "origin": "Old English -full 'full of'",
+   "explain_zh": "beauty（美）＋ ful（充滿）→ beautiful 美麗的。注意字尾只有一個 l。",
    "examples": [
     "beautiful",
+    "successful",
+    "useful",
+    "powerful",
+    "wonderful",
     "careful",
-    "handful"
+    "helpful",
+    "peaceful"
+   ],
+   "examples_zh": [
+    "美麗的",
+    "成功的, 一帆風順的, 順利的",
+    "有用的, 有益的",
+    "有力的, 有權力的, 強大的",
+    "令人驚奇的, 奇妙的, 極好的",
+    "小心的, 謹慎的",
+    "有幫助的, 有益的, 有用的",
+    "平靜的, 和平的, 和平時期的, 愛好和平的, 喜愛安靜的"
+   ]
+  },
+  {
+   "form": "ful",
+   "variants": [],
+   "meaning_zh": "名詞：一…的量",
+   "pos": "n.",
+   "meaning_en": "amount that fills",
+   "origin": "Old English -full 'as much as fills'",
+   "explain_zh": "hand（手）＋ ful → handful 一把；spoon（湯匙）＋ ful → spoonful 一匙。",
+   "examples": [
+    "handful",
+    "mouthful",
+    "spoonful",
+    "armful",
+    "cupful",
+    "fistful",
+    "pocketful",
+    "bucketful"
+   ],
+   "examples_zh": [
+    "少數, 一把, 棘手事",
+    "一口, 滿口",
+    "一匙",
+    "一抱之量",
+    "(一)滿杯",
+    "一把, 相當大的數量",
+    "一口袋(的容量)",
+    "(一)桶, 滿桶"
    ]
   },
   {
@@ -2391,107 +4236,140 @@
     "ify",
     "efy"
    ],
-   "meaning_zh": "動詞：使成為",
+   "meaning_zh": "動詞：使成為、使…化",
    "pos": "v.",
-   "meaning_en": "make, cause",
-   "origin": "Latin",
+   "meaning_en": "to make, to cause to be",
+   "origin": "Latin facere 'to make'",
+   "explain_zh": "simple（簡單的）＋ ify → simplify 簡化；class（類別）＋ ify → classify 分類。",
    "examples": [
+    "identify",
+    "satisfy",
+    "justify",
+    "modify",
+    "clarify",
+    "classify",
     "simplify",
-    "beautify",
-    "liquefy"
+    "notify"
+   ],
+   "examples_zh": [
+    "識別, 認為...等同於, 確定, 使參與",
+    "使滿意, 滿足, 符合, 使確信, 賠償",
+    "替...辯護, 證明",
+    "修正, 變更, 修飾, 緩和, 減輕",
+    "澄清, 闡明",
+    "分類, 歸類, 分等",
+    "單一化, 簡單化",
+    "通知, 通告, 報告"
+   ]
+  },
+  {
+   "form": "gen",
+   "variants": [
+    "genic"
+   ],
+   "meaning_zh": "名詞/形容詞：產生…的東西；由…產生的",
+   "pos": "n./adj.",
+   "meaning_en": "thing that produces; produced by",
+   "origin": "Greek -genēs 'born of, producing'",
+   "explain_zh": "hydro（水）＋ gen（產生）→ 燒了會生成水的 hydrogen 氫；carcino（癌）＋ gen → carcinogen 致癌物。形容詞用 genic。",
+   "examples": [
+    "oxygen",
+    "hydrogen",
+    "nitrogen",
+    "pathogen",
+    "antigen",
+    "collagen",
+    "estrogen",
+    "carcinogen"
+   ],
+   "examples_zh": [
+    "氧",
+    "氫",
+    "氮",
+    "病原體",
+    "抗原",
+    "膠原",
+    "雌激素",
+    "致癌物質"
    ]
   },
   {
    "form": "gon",
    "variants": [],
-   "meaning_zh": "名詞：角形",
+   "meaning_zh": "名詞：…邊形、…角形",
    "pos": "n.",
-   "meaning_en": "angle",
-   "origin": "Greek",
+   "meaning_en": "figure with (so many) angles",
+   "origin": "Greek gōnia 'angle, corner'",
+   "explain_zh": "poly（多）＋ gon（角）→ polygon 多邊形；hexa（六）＋ gon → hexagon 六邊形。",
    "examples": [
+    "pentagon",
     "polygon",
-    "hexagon"
-   ]
-  },
-  {
-   "form": "gram",
-   "variants": [],
-   "meaning_zh": "名詞：寫下的東西",
-   "pos": "n.",
-   "meaning_en": "written, drawn",
-   "origin": "Greek",
-   "examples": [
-    "telegram",
-    "diagram",
-    "program"
-   ]
-  },
-  {
-   "form": "graph",
-   "variants": [
-    "graphy"
+    "hexagon",
+    "octagon"
    ],
-   "meaning_zh": "名詞：書寫、記錄",
-   "pos": "n.",
-   "meaning_en": "writing, record",
-   "origin": "Greek",
-   "examples": [
-    "autograph",
-    "photography",
-    "biography"
+   "examples_zh": [
+    "五角形, 五邊形",
+    "多角形, 多邊形",
+    "六角形, 六邊形",
+    "八邊形, 八角形"
    ]
   },
   {
    "form": "hood",
    "variants": [],
-   "meaning_zh": "名詞：身分、時期",
+   "meaning_zh": "名詞：身分、時期、狀態",
    "pos": "n.",
-   "meaning_en": "state, condition",
-   "origin": "Old English",
+   "meaning_en": "state, condition, period",
+   "origin": "Old English -hād 'condition, rank'",
+   "explain_zh": "child（小孩）＋ hood（時期）→ childhood 童年；neighbor（鄰居）＋ hood → neighborhood 鄰近地區。",
    "examples": [
     "childhood",
-    "neighborhood"
+    "neighborhood",
+    "likelihood",
+    "adulthood",
+    "brotherhood",
+    "motherhood",
+    "parenthood",
+    "manhood"
+   ],
+   "examples_zh": [
+    "孩童時期",
+    "附近, 鄰近",
+    "可能, 可能性",
+    "成年",
+    "手足情誼, 兄弟關係",
+    "母道, 母性, 母親們",
+    "父母身分",
+    "成年, 勇氣, 男兒"
    ]
   },
   {
    "form": "ia",
    "variants": [],
-   "meaning_zh": "名詞：疾病、地名、類別",
+   "meaning_zh": "名詞：病症、狀態",
    "pos": "n.",
-   "meaning_en": "condition, place",
-   "origin": "Latin/Greek",
+   "meaning_en": "disease, condition",
+   "origin": "Greek -ia 'state or condition'",
+   "explain_zh": "in（不）＋ somn（睡）＋ ia（病症）→ insomnia 失眠。希臘文和拉丁文都有這個字尾（insomnia、dementia 是拉丁文來的）。許多國名、地名也用 ia 結尾，如 Australia、Asia。",
    "examples": [
+    "pneumonia",
     "insomnia",
-    "Asia",
-    "bacteria"
-   ]
-  },
-  {
-   "form": "ial",
-   "variants": [
-    "ual"
+    "hysteria",
+    "nostalgia",
+    "dementia",
+    "amnesia",
+    "anorexia",
+    "paranoia"
    ],
-   "meaning_zh": "形容詞：…的",
-   "pos": "adj.",
-   "meaning_en": "relating to",
-   "origin": "Latin",
-   "examples": [
-    "official",
-    "facial",
-    "manual"
-   ]
-  },
-  {
-   "form": "ian",
-   "variants": [],
-   "meaning_zh": "名詞：專家、…的人",
-   "pos": "n.",
-   "meaning_en": "specialist, person",
-   "origin": "Latin",
-   "examples": [
-    "historian",
-    "librarian",
-    "musician"
+   "examples_zh": [
+    "肺炎",
+    "失眠症",
+    "歇斯底里症, 不正常的興奮, 癔病",
+    "鄉愁, 嚮往過去, 懷舊之情",
+    "痴呆",
+    "健忘症, 記憶缺失",
+    "食慾缺乏, 厭食",
+    "偏執狂, 多疑症"
    ]
   },
   {
@@ -2499,159 +4377,495 @@
    "variants": [
     "ical"
    ],
-   "meaning_zh": "形容詞：…的；名詞：學科",
-   "pos": "adj./n.",
+   "meaning_zh": "形容詞：…的、與…有關的",
+   "pos": "adj.",
    "meaning_en": "relating to",
-   "origin": "Greek",
+   "origin": "Greek -ikos 'pertaining to'",
+   "explain_zh": "hero（英雄）＋ ic → heroic 英勇的；history ＋ ic → historic 有歷史意義的，加長成 ical 的 historical 則是「歷史上的」。",
    "examples": [
-    "historic",
+    "basic",
+    "economic",
+    "political",
     "electric",
-    "logical",
-    "music"
+    "historic",
+    "typical",
+    "historical",
+    "artistic"
+   ],
+   "examples_zh": [
+    "基本原理, 要素, 基本規律",
+    "經濟上的, 實用的, 節省的",
+    "政治的, 政治上的, 政黨的, 從事政治的",
+    "電的, 導電的, 電動的",
+    "歷史上著名的, 有歷史性的",
+    "典型的, 象徵性的",
+    "歷史的, 史實的, 歷史上的",
+    "藝術的, 藝術家的, 富有藝術性的"
+   ]
+  },
+  {
+   "form": "ice",
+   "variants": [],
+   "meaning_zh": "名詞：性質、狀態、行為",
+   "pos": "n.",
+   "meaning_en": "state, quality, act",
+   "origin": "Latin -itia 'state or quality'",
+   "explain_zh": "just（公正的）＋ ice → justice 正義；coward（懦夫）＋ ice → cowardice 懦弱。",
+   "examples": [
+    "service",
+    "justice",
+    "notice",
+    "malice",
+    "cowardice",
+    "avarice"
+   ],
+   "examples_zh": [
+    "服務, 貢獻, 僱傭, 公職, 服役, 功勞, 儀式, 送達, 行政部門",
+    "正義, 公平, 公正, 正確, 司法, 審判",
+    "注意, 佈告, 通知, 預告, 短評",
+    "惡意, 蓄意害人, 怨恨",
+    "懦弱",
+    "貪婪"
    ]
   },
   {
    "form": "ics",
    "variants": [],
-   "meaning_zh": "名詞：學科",
+   "meaning_zh": "名詞：…學、…術",
    "pos": "n.",
-   "meaning_en": "science, study",
-   "origin": "Greek",
+   "meaning_en": "science or study of",
+   "origin": "Greek -ika 'matters relating to'",
+   "explain_zh": "economy（經濟）＋ ics → economics 經濟學。雖然字尾有 s，當學科名稱時動詞用單數。",
    "examples": [
-    "physics",
+    "politics",
     "economics",
-    "politics"
+    "physics",
+    "mathematics",
+    "statistics",
+    "electronics",
+    "ethics",
+    "genetics"
+   ],
+   "examples_zh": [
+    "政治, 政治學, 政見, 政治活動",
+    "經濟學",
+    "物理學, 物理過程, 物理現象",
+    "數學",
+    "統計學, 統計資料",
+    "電子學",
+    "道德規範",
+    "遺傳學"
+   ]
+  },
+  {
+   "form": "id",
+   "variants": [],
+   "meaning_zh": "形容詞：有…性質的",
+   "pos": "adj.",
+   "meaning_en": "having the quality of",
+   "origin": "Latin -idus 'having the quality of'",
+   "explain_zh": "viv（活）＋ id → 活靈活現的 vivid 生動的；hum（濕）＋ id → humid 潮濕的。",
+   "examples": [
+    "solid",
+    "rapid",
+    "valid",
+    "liquid",
+    "stupid",
+    "vivid",
+    "humid",
+    "rigid"
+   ],
+   "examples_zh": [
+    "固體",
+    "迅速的, 飛快的, 急促的, 陡的",
+    "有確實根據的, 有法律效力的, 正當的, 正確的",
+    "液體, 流體, 流音",
+    "愚蠢的, 麻木的",
+    "生動的, 鮮明的, 鮮豔的, 活潑的, 逼真的, 清晰的",
+    "潮溼的, 溼潤的, 多溼氣的",
+    "堅硬的, 剛性的, 嚴格的, 精密的, 刻板的"
    ]
   },
   {
    "form": "ide",
    "variants": [],
-   "meaning_zh": "名詞：化合物",
+   "meaning_zh": "名詞：…化物（化合物）",
    "pos": "n.",
    "meaning_en": "chemical compound",
-   "origin": "Greek",
+   "origin": "French oxide 'oxide (the word the ending was taken from)'",
+   "explain_zh": "ox（氧）＋ ide → oxide 氧化物；chlor（氯）＋ ide → chloride 氯化物。別和 pesticide 的 cide（殺）搞混。",
    "examples": [
     "oxide",
-    "chloride"
+    "dioxide",
+    "chloride",
+    "fluoride",
+    "cyanide",
+    "hydroxide",
+    "peroxide",
+    "monoxide"
+   ],
+   "examples_zh": [
+    "氧化物",
+    "二氧化物",
+    "氯化物",
+    "氟化物",
+    "氰化物",
+    "氫氧化物",
+    "過氧化物",
+    "一氧化物"
    ]
   },
   {
    "form": "ile",
    "variants": [],
-   "meaning_zh": "形容詞：能…的",
+   "meaning_zh": "形容詞：易…的、能…的、與…有關的",
    "pos": "adj.",
-   "meaning_en": "capable of",
-   "origin": "Latin",
+   "meaning_en": "able to be; relating to",
+   "origin": "Latin -ilis 'able to be; relating to'",
+   "explain_zh": "frag（打破）＋ ile → 容易破的 fragile 易碎的；ag（做、動）＋ ile → 動得快的 agile 敏捷的。",
    "examples": [
+    "agile",
+    "hostile",
     "fragile",
-    "mobile",
-    "juvenile"
+    "fertile",
+    "juvenile",
+    "sterile",
+    "versatile",
+    "volatile"
+   ],
+   "examples_zh": [
+    "敏捷的, 靈活的, 機敏的",
+    "敵人的, 懷敵意的, 敵對的",
+    "易碎的, 脆的",
+    "可繁殖的, 肥沃的, 生產多的",
+    "少年, 少年讀物",
+    "不毛的, 不孕的, 無菌的, 貧瘠的, 無效的, 枯燥的",
+    "多才多藝的, 萬用的, 萬向的",
+    "揮發性的, 可變的, 不穩定的, 飛行的, 輕快的, 爆炸性的"
    ]
   },
   {
    "form": "ine",
    "variants": [],
-   "meaning_zh": "形容詞：屬於…；名詞：物質",
-   "pos": "adj./n.",
-   "meaning_en": "relating to; substance",
-   "origin": "Latin",
+   "meaning_zh": "形容詞：…的、像…的",
+   "pos": "adj.",
+   "meaning_en": "of, like",
+   "origin": "Latin -inus 'of, like'",
+   "explain_zh": "mar（海）＋ ine → marine 海洋的；fel（貓）＋ ine → feline 貓科的、像貓的。",
    "examples": [
-    "feline",
     "marine",
-    "caffeine"
+    "genuine",
+    "divine",
+    "feminine",
+    "masculine",
+    "feline",
+    "canine",
+    "alpine"
+   ],
+   "examples_zh": [
+    "艦隊, 水兵, 海景畫",
+    "真正的, 真實的, 誠懇的",
+    "神的, 神聖的, 非凡的",
+    "女性的, 陰性的, 柔弱的",
+    "陽性, 男性",
+    "貓的, 貓科的, 貓一樣的",
+    "犬齒, 犬",
+    "高山的, 高山生長的"
+   ]
+  },
+  {
+   "form": "ine",
+   "variants": [],
+   "meaning_zh": "名詞：化學物質、藥物",
+   "pos": "n.",
+   "meaning_en": "chemical substance",
+   "origin": "French -ine 'chemical substance'",
+   "explain_zh": "caffe（咖啡）＋ ine → caffeine 咖啡因；nicot ＋ ine → nicotine 尼古丁。",
+   "examples": [
+    "gasoline",
+    "cocaine",
+    "caffeine",
+    "nicotine",
+    "chlorine",
+    "morphine",
+    "iodine",
+    "adrenaline"
+   ],
+   "examples_zh": [
+    "汽油",
+    "可卡因, 古柯鹼",
+    "咖啡因, 咖啡鹼",
+    "菸鹼, 尼古丁",
+    "氯",
+    "嗎啡",
+    "碘, 碘酒",
+    "腎上腺素"
    ]
   },
   {
    "form": "ing",
    "variants": [],
-   "meaning_zh": "名詞：行為；現在分詞",
-   "pos": "n./v.",
-   "meaning_en": "action; ongoing",
-   "origin": "Old English",
+   "meaning_zh": "名詞：行為、行為的結果",
+   "pos": "n.",
+   "meaning_en": "act or result of",
+   "origin": "Old English -ung 'act or result of'",
+   "explain_zh": "build（建造）＋ ing → building 建築物；mean（意指）＋ ing → meaning 意思。",
    "examples": [
-    "swimming",
-    "building"
+    "building",
+    "meaning",
+    "training",
+    "feeling",
+    "beginning",
+    "painting",
+    "opening",
+    "warning"
+   ],
+   "examples_zh": [
+    "建築物, 建築",
+    "意義, 含義, 目的, 意圖",
+    "訓練, 培養",
+    "摸, 觸覺, 知覺, 感覺, 情緒, 同情",
+    "開始",
+    "畫, 繪畫, 油漆",
+    "開始, 口子, 穴, 揭幕",
+    "警告, 預告, 預兆, 通知"
+   ]
+  },
+  {
+   "form": "ing",
+   "variants": [],
+   "meaning_zh": "形容詞：令人…的、正在…的",
+   "pos": "adj.",
+   "meaning_en": "causing; doing",
+   "origin": "Old English -ende 'present participle ending'",
+   "explain_zh": "interest ＋ ing → interesting 令人感興趣的。事物「令人…」用 ing，人「感到…」用 ed：an exciting game／I am excited。",
+   "examples": [
+    "interesting",
+    "following",
+    "exciting",
+    "amazing",
+    "surprising",
+    "boring",
+    "missing",
+    "charming"
+   ],
+   "examples_zh": [
+    "有趣的",
+    "下列各項, 部下, 追隨者",
+    "令人興奮的, 刺激的",
+    "令人驚異的",
+    "令人驚訝的",
+    "煩人的, 無聊的, 無趣的",
+    "不見的, 缺少的",
+    "迷人的, 有吸引力的"
    ]
   },
   {
    "form": "ion",
    "variants": [
-    "sion",
-    "tion"
+    "tion",
+    "ation",
+    "ition",
+    "sion"
    ],
-   "meaning_zh": "名詞：行為、狀態",
+   "meaning_zh": "名詞：行為、過程、結果",
    "pos": "n.",
-   "meaning_en": "act, state",
-   "origin": "Latin",
+   "meaning_en": "act, process, result",
+   "origin": "Latin -ionem 'act or result of'",
+   "explain_zh": "act（做）＋ ion → action 行動；inform（通知）＋ ation → information 資訊；decide（決定）→ decision 決定。",
    "examples": [
+    "information",
     "action",
+    "education",
     "decision",
-    "union"
+    "operation",
+    "collection",
+    "discussion",
+    "competition"
+   ],
+   "examples_zh": [
+    "訊息, 知識, 通知, 情報, 資訊, 問訊處, 起訴",
+    "行動, 活動, 動作, 作用, 戰鬥, 行為, 訴訟",
+    "教育, 訓練, 教育學",
+    "決定, 決心, 決斷",
+    "操作, 動作, 手術, 運算, 作用, 業務",
+    "收集, 採集, (一批)收藏品, 募捐",
+    "討論",
+    "競爭, 競賽"
    ]
   },
   {
    "form": "ish",
    "variants": [],
-   "meaning_zh": "形容詞：有點、像…的、…國的",
+   "meaning_zh": "形容詞：有點…的、像…的；…國的",
    "pos": "adj.",
-   "meaning_en": "somewhat, like",
-   "origin": "Old English",
+   "meaning_en": "somewhat, like; of a nation",
+   "origin": "Old English -isc 'of the nature of, belonging to'",
+   "explain_zh": "child（小孩）＋ ish → childish 幼稚的；red（紅）＋ ish → reddish 帶點紅的。也用在國籍：English、Spanish。",
    "examples": [
+    "foolish",
+    "selfish",
     "childish",
+    "stylish",
     "reddish",
-    "English"
+    "boyish",
+    "greenish",
+    "feverish"
+   ],
+   "examples_zh": [
+    "愚蠢的, 傻的",
+    "自私的, 利己主義的, 自我中心的",
+    "天真的, 孩子氣的",
+    "現代風格的, 流行的, 瀟灑的",
+    "微紅的, 略帶紅色的",
+    "男孩的, 像男孩的",
+    "呈綠色的",
+    "發熱的, 極度興奮的, 不安的"
+   ]
+  },
+  {
+   "form": "ish",
+   "variants": [],
+   "meaning_zh": "動詞：做…、使…",
+   "pos": "v.",
+   "meaning_en": "to do, to make",
+   "origin": "Old French -iss- 'stem extension of verbs in -ir'",
+   "explain_zh": "這個 ish 來自法文動詞，和「有點…」的 ish 無關：fin（結束）＋ ish → finish 完成；pun（罰）＋ ish → punish 處罰。",
+   "examples": [
+    "establish",
+    "publish",
+    "finish",
+    "punish",
+    "abolish",
+    "vanish",
+    "diminish",
+    "furnish"
+   ],
+   "examples_zh": [
+    "建立, 確立, 制定",
+    "出版, 發行, 公開, 發表, 宣傳, 公佈",
+    "完成, 結束, 末道漆, 磨光, 完美",
+    "處罰, 懲罰, 嚴厲對待",
+    "廢止, 革除, 消滅",
+    "消失, 不見, 成為零",
+    "(使)減少, (使)變小",
+    "供給, 提供, 裝設"
    ]
   },
   {
    "form": "ism",
    "variants": [],
-   "meaning_zh": "名詞：主義、行為",
+   "meaning_zh": "名詞：主義、學說；行為、狀態",
    "pos": "n.",
-   "meaning_en": "doctrine, practice",
-   "origin": "Greek",
+   "meaning_en": "doctrine; practice, condition",
+   "origin": "Greek -ismos 'practice, doctrine, state'",
+   "explain_zh": "capital（資本）＋ ism（主義）→ capitalism 資本主義。也表示行為或狀態：critic ＋ ism → criticism 批評，alcohol ＋ ism → alcoholism 酗酒。",
    "examples": [
+    "criticism",
     "capitalism",
-    "heroism",
-    "racism"
+    "socialism",
+    "tourism",
+    "racism",
+    "terrorism",
+    "journalism",
+    "alcoholism"
+   ],
+   "examples_zh": [
+    "批評, 評論, 非難",
+    "資本主義",
+    "社會主義, 社會主義運動",
+    "觀光業, 遊覽",
+    "種族主義, 種族偏見",
+    "恐怖主義, 恐怖統治, 恐怖狀態",
+    "新聞業, 報章雜誌",
+    "酗酒, 酒精中毒"
    ]
   },
   {
    "form": "ist",
    "variants": [],
-   "meaning_zh": "名詞：…者、專家",
+   "meaning_zh": "名詞：從事…的人、…主義者",
    "pos": "n.",
-   "meaning_en": "one who practices",
-   "origin": "Greek",
+   "meaning_en": "one who practises or believes in",
+   "origin": "Greek -istēs 'one who does'",
+   "explain_zh": "art（藝術）＋ ist → artist 藝術家；capital ＋ ist → capitalist 資本家。",
    "examples": [
     "artist",
     "scientist",
-    "dentist"
+    "tourist",
+    "specialist",
+    "journalist",
+    "dentist",
+    "novelist",
+    "pianist"
+   ],
+   "examples_zh": [
+    "藝術家, 畫家",
+    "科學家",
+    "觀光客, 旅行者",
+    "專門醫師, 專家",
+    "新聞記者, 從事新聞雜誌業的人",
+    "牙科醫生",
+    "小說家",
+    "鋼琴家, 鋼琴演奏者"
    ]
   },
   {
    "form": "ite",
    "variants": [],
-   "meaning_zh": "名詞：…人、礦物",
+   "meaning_zh": "名詞：礦物、岩石；…的人",
    "pos": "n.",
-   "meaning_en": "member, mineral",
-   "origin": "Greek",
+   "meaning_en": "mineral, rock; person connected with",
+   "origin": "Greek -itēs 'belonging to, connected with'",
+   "explain_zh": "graph（寫）＋ ite → 可以拿來寫字的礦物 graphite 石墨；meteor（流星）＋ ite → 掉到地上的 meteorite 隕石。",
    "examples": [
-    "Israelite",
-    "granite",
-    "favorite"
+    "dynamite",
+    "graphite",
+    "meteorite",
+    "socialite",
+    "stalactite",
+    "bauxite",
+    "anthracite",
+    "calcite"
+   ],
+   "examples_zh": [
+    "炸藥",
+    "石墨",
+    "隕星",
+    "社交名流",
+    "鐘乳石",
+    "鋁礬土, 鋁土礦",
+    "無煙煤",
+    "方解石"
    ]
   },
   {
    "form": "itis",
    "variants": [],
-   "meaning_zh": "名詞：炎症",
+   "meaning_zh": "名詞：…炎（發炎）",
    "pos": "n.",
-   "meaning_en": "inflammation",
-   "origin": "Greek",
+   "meaning_en": "inflammation of",
+   "origin": "Greek -itis 'disease of, inflammation of'",
+   "explain_zh": "arthr（關節）＋ itis（發炎）→ arthritis 關節炎。看到 itis 就知道是某個部位發炎。",
    "examples": [
     "arthritis",
+    "hepatitis",
     "bronchitis",
-    "tonsillitis"
+    "meningitis",
+    "appendicitis",
+    "dermatitis",
+    "tonsillitis",
+    "gastritis"
+   ],
+   "examples_zh": [
+    "關節炎",
+    "肝炎",
+    "支氣管炎",
+    "腦膜炎",
+    "闌尾炎",
+    "皮膚炎",
+    "扁桃腺炎",
+    "胃炎"
    ]
   },
   {
@@ -2659,14 +4873,59 @@
    "variants": [
     "ty"
    ],
-   "meaning_zh": "名詞：性質",
+   "meaning_zh": "名詞：性質、狀態",
    "pos": "n.",
-   "meaning_en": "quality",
-   "origin": "Latin",
+   "meaning_en": "state, quality",
+   "origin": "Latin -itas 'state or quality'",
+   "explain_zh": "able（能夠的）→ abil ＋ ity → ability 能力；safe（安全的）＋ ty → safety 安全。",
    "examples": [
     "ability",
+    "quality",
+    "activity",
+    "security",
     "reality",
-    "safety"
+    "safety",
+    "possibility",
+    "beauty"
+   ],
+   "examples_zh": [
+    "能力, 才幹",
+    "品質, 特性, 才能, 質量",
+    "活動, 行動, 活躍, 活力",
+    "安全, 安全性, 防護物, 保安, 可靠性, 擔保人, 抵押品, 保證金",
+    "實在, 事實, 實體, 逼真",
+    "安全, 保險, 平安, 保安裝置",
+    "可能性, 可能的事",
+    "美, 美人"
+   ]
+  },
+  {
+   "form": "ium",
+   "variants": [],
+   "meaning_zh": "名詞：金屬、化學元素",
+   "pos": "n.",
+   "meaning_en": "metal, chemical element",
+   "origin": "Latin -ium 'neuter noun ending'",
+   "explain_zh": "sod（蘇打 soda）＋ ium → sodium 鈉；calc（石灰）＋ ium → calcium 鈣。金屬元素幾乎都用 ium 命名。",
+   "examples": [
+    "calcium",
+    "sodium",
+    "potassium",
+    "uranium",
+    "helium",
+    "magnesium",
+    "aluminium",
+    "lithium"
+   ],
+   "examples_zh": [
+    "鈣",
+    "鈉",
+    "鉀",
+    "鈾",
+    "氦",
+    "鎂",
+    "鋁",
+    "鋰"
    ]
   },
   {
@@ -2675,14 +4934,59 @@
     "ative",
     "itive"
    ],
-   "meaning_zh": "形容詞：有…傾向的",
+   "meaning_zh": "形容詞：有…性質的、傾向…的",
    "pos": "adj.",
-   "meaning_en": "tending to",
-   "origin": "Latin",
+   "meaning_en": "tending to, having the nature of",
+   "origin": "Latin -ivus 'tending to'",
+   "explain_zh": "act（做）＋ ive → active 活躍的；create（創造）＋ ive → creative 有創造力的。",
    "examples": [
     "active",
+    "effective",
+    "positive",
+    "expensive",
+    "negative",
     "creative",
-    "sensitive"
+    "sensitive",
+    "competitive"
+   ],
+   "examples_zh": [
+    "活躍的, 起作用的, 積極的, 有效的, 主動的, 活性的, 現行的, 現役的",
+    "有效的, 有力的, 實際的",
+    "肯定的, 積極的, 有把握的",
+    "貴的, 奢華的, 費用浩大的, 亂化錢的",
+    "否定, 否定語, 負數, 底片",
+    "有創造力的, 創作的, 產生的",
+    "敏感的, 易感的, 靈敏的, 感光的",
+    "競爭的"
+   ]
+  },
+  {
+   "form": "ive",
+   "variants": [],
+   "meaning_zh": "名詞：…的人或物",
+   "pos": "n.",
+   "meaning_en": "person or thing that does",
+   "origin": "Latin -ivus 'tending to (adjective used as a noun)'",
+   "explain_zh": "detect（偵查）＋ ive → detective 偵探。本來是形容詞字尾，直接拿來當名詞用。",
+   "examples": [
+    "executive",
+    "representative",
+    "alternative",
+    "relative",
+    "objective",
+    "initiative",
+    "detective",
+    "native"
+   ],
+   "examples_zh": [
+    "執行部門, 執行委員會, 執行者, 經理主管人員",
+    "代表, 眾議員, 典型",
+    "兩者擇一, 供替代的選擇",
+    "親戚, 關係詞",
+    "目的, 目標, 宗旨, 賓格, 實物",
+    "主動行動, 首創精神, 主動權",
+    "偵探",
+    "本地人, 土產, 當地人"
    ]
   },
   {
@@ -2690,51 +4994,140 @@
    "variants": [
     "ise"
    ],
-   "meaning_zh": "動詞：使…化",
+   "meaning_zh": "動詞：使…化、使成為",
    "pos": "v.",
-   "meaning_en": "make, become",
-   "origin": "Greek",
+   "meaning_en": "to make, to become",
+   "origin": "Greek -izein 'to make, to act like'",
+   "explain_zh": "modern（現代的）＋ ize → modernize 現代化；apology（道歉）＋ ize → apologize 道歉。英式拼法常寫成 ise。",
    "examples": [
     "realize",
-    "modernize",
-    "apologize"
+    "organize",
+    "emphasize",
+    "criticize",
+    "apologize",
+    "summarize",
+    "specialize",
+    "memorize"
+   ],
+   "examples_zh": [
+    "瞭解, 實現, 使顯得逼真, 變賣",
+    "組織, 有機化, 給予生機",
+    "強調, 加強語氣, 著重",
+    "批評, 吹毛求疵, 非難",
+    "道歉, 辯解",
+    "概述, 總結",
+    "使特殊化, 列舉, 特別指明, 限定...的範圍",
+    "記住, 熟記, 背熟"
    ]
   },
   {
    "form": "kin",
    "variants": [],
-   "meaning_zh": "名詞：小",
+   "meaning_zh": "名詞：小…",
    "pos": "n.",
    "meaning_en": "small",
-   "origin": "Dutch",
+   "origin": "Dutch -kijn 'little (diminutive ending)'",
+   "explain_zh": "古字 nape（桌布）＋ kin（小）→ 小塊的布 napkin 餐巾。現在已經不再用它造新字，認得就好。",
    "examples": [
+    "pumpkin",
     "napkin",
-    "pumpkin"
+    "bumpkin",
+    "catkin",
+    "manikin"
+   ],
+   "examples_zh": [
+    "南瓜",
+    "餐巾, 餐巾紙, 尿布",
+    "鄉下人, 土佬兒",
+    "柔荑花序",
+    "侏儒, 人體模特, 時裝模特"
+   ]
+  },
+  {
+   "form": "le",
+   "variants": [],
+   "meaning_zh": "動詞：反覆、連續的小動作",
+   "pos": "v.",
+   "meaning_en": "to do again and again in small movements",
+   "origin": "Old English -lian 'frequentative verb ending'",
+   "explain_zh": "spark（火花）＋ le → 火花一閃一閃，就是 sparkle 閃耀；crack（裂開聲）＋ le → crackle 劈啪作響。",
+   "examples": [
+    "wrestle",
+    "sparkle",
+    "startle",
+    "twinkle",
+    "dazzle",
+    "crackle",
+    "nestle",
+    "waddle"
+   ],
+   "examples_zh": [
+    "摔跤, 角力, 扭鬥",
+    "閃耀, 火花, 活力, 發泡",
+    "驚愕, 驚恐",
+    "閃爍, 閃耀, 瞬息",
+    "(使)眼花, 炫耀",
+    "劈啪響, 裂紋",
+    "舒適地坐定, 挨靠, 偎依",
+    "搖搖擺擺地走, 蹣跚而行"
    ]
   },
   {
    "form": "less",
    "variants": [],
-   "meaning_zh": "形容詞：沒有",
+   "meaning_zh": "形容詞：沒有…的",
    "pos": "adj.",
    "meaning_en": "without",
-   "origin": "Old English",
+   "origin": "Old English -lēas 'free from, without'",
+   "explain_zh": "home（家）＋ less（沒有）→ homeless 無家可歸的；care（小心）＋ less → careless 粗心的。",
    "examples": [
     "homeless",
-    "careless"
+    "useless",
+    "endless",
+    "wireless",
+    "helpless",
+    "hopeless",
+    "careless",
+    "harmless"
+   ],
+   "examples_zh": [
+    "無家的, 無養主的",
+    "無用的, 無效的, 無益的",
+    "不停的, 無窮盡的, 無盡的",
+    "無線電",
+    "無助的, 無能為力的, 無依無靠的",
+    "無希望的, 絕望的, 不可救藥的",
+    "粗心的, 不關心的, 無憂無慮的",
+    "無害處的, 未受損害的, 無辜的, 無惡意的"
    ]
   },
   {
    "form": "let",
    "variants": [],
-   "meaning_zh": "名詞：小",
+   "meaning_zh": "名詞：小…",
    "pos": "n.",
    "meaning_en": "small",
-   "origin": "French",
+   "origin": "Old French -elet 'small (double diminutive ending)'",
+   "explain_zh": "book（書）＋ let（小）→ booklet 小冊子；pig（豬）＋ let → piglet 小豬。",
    "examples": [
+    "leaflet",
     "booklet",
+    "bracelet",
+    "droplet",
     "piglet",
-    "droplet"
+    "starlet",
+    "ringlet",
+    "eaglet"
+   ],
+   "examples_zh": [
+    "小葉, 傳單",
+    "小冊子",
+    "手鐲",
+    "小滴",
+    "小豬, 豬仔",
+    "小星星, 小明星",
+    "長鬈髮, 小圈, 小環",
+    "小鷹"
    ]
   },
   {
@@ -2743,23 +5136,56 @@
    "meaning_zh": "形容詞：像…的",
    "pos": "adj.",
    "meaning_en": "resembling",
-   "origin": "Old English",
+   "origin": "Old English gelīc 'similar'",
+   "explain_zh": "child（小孩）＋ like（像）→ childlike 像孩子一樣純真的（好的意思；childish 則是幼稚）。",
    "examples": [
+    "businesslike",
     "childlike",
-    "lifelike"
+    "lifelike",
+    "warlike",
+    "ladylike",
+    "godlike",
+    "dreamlike",
+    "birdlike"
+   ],
+   "examples_zh": [
+    "有條理的, 有效率的",
+    "孩子似的, 天真爛漫的",
+    "栩栩如生的, 逼真的, 酷象實物的",
+    "準備戰鬥的, 好戰的, 尚武的, 勇於作戰的, 軍事的",
+    "嫻淑的, 如淑女的, 高雅的",
+    "似神的, 莊嚴的",
+    "夢一般的, 夢幻的",
+    " 似鳥的, 敏捷輕快的"
    ]
   },
   {
    "form": "ling",
    "variants": [],
-   "meaning_zh": "名詞：小、幼",
+   "meaning_zh": "名詞：小…、幼…；有…特質的人",
    "pos": "n.",
-   "meaning_en": "small, young",
-   "origin": "Old English",
+   "meaning_en": "small or young one; person of a kind",
+   "origin": "Old English -ling 'person or thing belonging to; small'",
+   "explain_zh": "duck（鴨）＋ ling（幼小的）→ duckling 小鴨；dear（親愛的）＋ ling → darling 親愛的人。",
    "examples": [
-    "duckling",
     "darling",
-    "seedling"
+    "sibling",
+    "seedling",
+    "duckling",
+    "sapling",
+    "underling",
+    "fledgling",
+    "weakling"
+   ],
+   "examples_zh": [
+    "親愛的, 可愛的人, 可愛的物",
+    "兄弟, 同胞",
+    "秧苗, 樹苗",
+    "小鴨子",
+    "樹苗, 小樹",
+    "部下, 下手, 下屬",
+    "羽毛初長的雛鳥, 剛會飛的幼鳥, 無經驗的人",
+    "虛弱的人, 弱小的動物, 低能兒"
    ]
   },
   {
@@ -2767,39 +5193,117 @@
    "variants": [
     "ology"
    ],
-   "meaning_zh": "名詞：學科",
+   "meaning_zh": "名詞：…學、…研究",
    "pos": "n.",
    "meaning_en": "study of",
-   "origin": "Greek",
+   "origin": "Greek -logia 'the study of'",
+   "explain_zh": "bio（生命）＋ logy（學問）→ biology 生物學；psycho（心理）＋ logy → psychology 心理學。",
    "examples": [
-    "biology",
+    "technology",
     "psychology",
-    "geology"
+    "biology",
+    "ecology",
+    "geology",
+    "sociology",
+    "mythology",
+    "zoology"
+   ],
+   "examples_zh": [
+    "技術, 工業技術, 術語",
+    "心理學, 心理狀態",
+    "生物學",
+    "生態學, 社會生態學",
+    "地質學, 地質情況",
+    "社會學",
+    "神話",
+    "動物學, 動物區系"
    ]
   },
   {
    "form": "ly",
    "variants": [],
-   "meaning_zh": "副詞：…地；形容詞：像…的",
-   "pos": "adv./adj.",
-   "meaning_en": "in a manner; like",
-   "origin": "Old English",
+   "meaning_zh": "副詞：…地",
+   "pos": "adv.",
+   "meaning_en": "in a … manner",
+   "origin": "Old English -līce 'in the manner of'",
+   "explain_zh": "quick（快的）＋ ly → quickly 很快地。形容詞加 ly 變副詞，是最常見的用法。",
    "examples": [
+    "really",
+    "usually",
+    "finally",
     "quickly",
-    "friendly"
+    "exactly",
+    "easily",
+    "slowly",
+    "carefully"
+   ],
+   "examples_zh": [
+    "實際上, 真實地, 實在",
+    "通常, 大抵",
+    "最後, 終於",
+    "很快地",
+    "確切地, 精確地, 恰好, 完全地, 確實, 恰恰正是, 確實如此",
+    "容易地, 輕易地, 流利地",
+    "慢慢地, 遲緩地",
+    "小心地, 謹慎地"
+   ]
+  },
+  {
+   "form": "ly",
+   "variants": [],
+   "meaning_zh": "形容詞：像…的、每…的",
+   "pos": "adj.",
+   "meaning_en": "like; happening every",
+   "origin": "Old English -līc 'having the form of'",
+   "explain_zh": "friend（朋友）＋ ly → friendly 友善的；day ＋ ly → daily 每天的。名詞加 ly 是形容詞，不是副詞。",
+   "examples": [
+    "daily",
+    "friendly",
+    "lovely",
+    "weekly",
+    "monthly",
+    "lonely",
+    "elderly",
+    "costly"
+   ],
+   "examples_zh": [
+    "每日的, 日常的",
+    "友好的, 親切的, 互助的",
+    "可愛的, 有趣的",
+    "週刊, 週報",
+    "月刊",
+    "孤單的, 孤寂的, 荒涼的",
+    "過了中年的, 稍老的",
+    "昂貴的, 奢華的, 費用大的"
    ]
   },
   {
    "form": "ment",
    "variants": [],
-   "meaning_zh": "名詞：行為、結果",
+   "meaning_zh": "名詞：行為、結果、手段",
    "pos": "n.",
-   "meaning_en": "action, result",
-   "origin": "Latin",
+   "meaning_en": "action, result, means",
+   "origin": "Latin -mentum 'result or means of an action'",
+   "explain_zh": "move（移動）＋ ment → movement 運動；agree（同意）＋ ment → agreement 協議。",
    "examples": [
+    "government",
+    "development",
+    "management",
     "movement",
+    "statement",
     "agreement",
-    "government"
+    "treatment",
+    "payment"
+   ],
+   "examples_zh": [
+    "政府, 內閣",
+    "發展",
+    "經營, 支配, 管理",
+    "運動, 動作, 運轉, 移動, 傾向, 變化, 活動, 樂章",
+    "陳述, 指令, 宣告",
+    "同意, 合約, 協議",
+    "治療, 待遇, 處理",
+    "付款, 支付的款項(或實物), 償還, 報應, 懲罰"
    ]
   },
   {
@@ -2807,25 +5311,86 @@
    "variants": [
     "metre"
    ],
-   "meaning_zh": "名詞：測量器",
+   "meaning_zh": "名詞：測量儀器；公尺（長度單位）",
    "pos": "n.",
-   "meaning_en": "measuring device",
-   "origin": "Greek",
+   "meaning_en": "measuring device; unit of length",
+   "origin": "Greek metron 'measure'",
+   "explain_zh": "thermo（熱）＋ meter（測量器）→ thermometer 溫度計；kilo（千）＋ meter → kilometer 公里。",
    "examples": [
+    "diameter",
+    "kilometer",
     "thermometer",
+    "centimeter",
+    "perimeter",
+    "millimeter",
+    "barometer",
     "speedometer"
+   ],
+   "examples_zh": [
+    "直徑",
+    "千米, 公里",
+    "溫度計, 體溫計",
+    "釐米",
+    "周長, 周界, 邊緣",
+    "毫米",
+    "氣壓計",
+    "速度計, 里程計"
+   ]
+  },
+  {
+   "form": "mony",
+   "variants": [],
+   "meaning_zh": "名詞：狀態、結果、身分",
+   "pos": "n.",
+   "meaning_en": "state, result, condition",
+   "origin": "Latin -monia, -monium 'state or condition'",
+   "explain_zh": "拉丁文 testis（證人）＋ mony → testimony 證詞；matri（母親）＋ mony → matrimony 婚姻。",
+   "examples": [
+    "testimony",
+    "matrimony",
+    "alimony",
+    "acrimony",
+    "patrimony",
+    "parsimony",
+    "sanctimony"
+   ],
+   "examples_zh": [
+    "證言, 證據, 宣告",
+    "結婚, 婚姻生活, 婚禮",
+    "瞻養費, 生活費",
+    "嚴厲, 尖刻",
+    "祖傳的財物, 繼承物",
+    "過度節儉, 吝嗇, 惜墨如金",
+    "假裝的聖人氣派, 假裝的虔誠, 道貌岸然"
    ]
   },
   {
    "form": "most",
    "variants": [],
-   "meaning_zh": "形容詞：最",
+   "meaning_zh": "形容詞：最…的",
    "pos": "adj.",
-   "meaning_en": "most",
-   "origin": "Old English",
+   "meaning_en": "most, furthest",
+   "origin": "Old English -mest 'superlative ending'",
+   "explain_zh": "top（頂）＋ most → topmost 最上面的；inner（裡面的）＋ most → innermost 最裡面的。加在表示位置的字後面。",
    "examples": [
     "utmost",
-    "topmost"
+    "foremost",
+    "innermost",
+    "uppermost",
+    "outermost",
+    "topmost",
+    "northernmost",
+    "southernmost"
+   ],
+   "examples_zh": [
+    "極限, 最大限度, 極度",
+    "最初的, 最重要的",
+    "內心的, 秘密的, 最深處的",
+    "最高的, 最上面的",
+    "最外面的, 最遠離中心的",
+    "最高的, 頂端的",
+    "最北的",
+    "最南的"
    ]
   },
   {
@@ -2834,23 +5399,145 @@
    "meaning_zh": "名詞：性質、狀態",
    "pos": "n.",
    "meaning_en": "state, quality",
-   "origin": "Old English",
+   "origin": "Old English -nes 'state or quality'",
+   "explain_zh": "happy（快樂的）y 改成 i ＋ ness → happiness 快樂。幾乎任何形容詞都能加 ness 變成名詞。",
    "examples": [
+    "business",
+    "illness",
+    "awareness",
     "happiness",
-    "kindness"
+    "darkness",
+    "weakness",
+    "kindness",
+    "fitness"
+   ],
+   "examples_zh": [
+    "生意, 事情, 業務, 商業, 商行, 職責",
+    "疾病, 惡意",
+    "意識, 認識",
+    "快樂, 幸運, 適當",
+    "黑暗, 暗, 深色, 隱密, 模糊, 無知",
+    "虛弱, 薄弱, 弱點",
+    "仁慈, 親切, 和藹",
+    "適合, 合宜, 合理, 恰當, 健康"
+   ]
+  },
+  {
+   "form": "nomy",
+   "variants": [
+    "nomics"
+   ],
+   "meaning_zh": "名詞：…的法則、…學",
+   "pos": "n.",
+   "meaning_en": "law of, system of knowledge",
+   "origin": "Greek nomos 'law, custom'",
+   "explain_zh": "astro（星）＋ nomy（法則）→ 研究星星運行規律的 astronomy 天文學；auto（自己）＋ nomy → autonomy 自治。",
+   "examples": [
+    "economy",
+    "economics",
+    "autonomy",
+    "astronomy",
+    "taxonomy",
+    "ergonomics",
+    "gastronomy",
+    "agronomy"
+   ],
+   "examples_zh": [
+    "經濟, 理財, 節約",
+    "經濟學",
+    "自治, 自治權",
+    "天文學",
+    "分類學, 分類系統",
+    "工效學, 人類工程學",
+    "美食法, 烹飪法",
+    "農藝學, 農學"
    ]
   },
   {
    "form": "oid",
    "variants": [],
-   "meaning_zh": "形容詞/名詞：像…的",
+   "meaning_zh": "形容詞/名詞：像…的（東西）",
    "pos": "adj./n.",
    "meaning_en": "resembling",
-   "origin": "Greek",
+   "origin": "Greek -oeidēs 'having the form of'",
+   "explain_zh": "human（人）＋ oid（像…的）→ humanoid 人形的；aster（星）＋ oid → 看起來像星星的 asteroid 小行星。",
    "examples": [
-    "android",
     "asteroid",
-    "humanoid"
+    "steroid",
+    "tabloid",
+    "thyroid",
+    "android",
+    "humanoid",
+    "celluloid",
+    "alkaloid"
+   ],
+   "examples_zh": [
+    "小行星, 海盤車",
+    "類固醇",
+    "小報, 小型畫報, 藥片, 文摘",
+    "甲狀腺的, 甲狀的, 甲狀軟骨的",
+    "機器人",
+    "類人的",
+    "賽璐珞",
+    "生物鹼"
+   ]
+  },
+  {
+   "form": "oma",
+   "variants": [],
+   "meaning_zh": "名詞：腫瘤、病變",
+   "pos": "n.",
+   "meaning_en": "tumour, growth",
+   "origin": "Greek -ōma 'result of a process (in medicine: tumour)'",
+   "explain_zh": "carcin（癌）＋ oma（腫瘤）→ carcinoma 癌；melan（黑）＋ oma → melanoma 黑色素瘤。",
+   "examples": [
+    "carcinoma",
+    "lymphoma",
+    "melanoma",
+    "glaucoma",
+    "sarcoma",
+    "hematoma",
+    "myeloma",
+    "adenoma"
+   ],
+   "examples_zh": [
+    "癌",
+    "淋巴瘤, 淋巴組織瘤, 淋巴腺瘤",
+    "黑瘤",
+    "綠內障, 青光眼",
+    "肉瘤",
+    "血腫",
+    "骨髓瘤",
+    "腺瘤"
+   ]
+  },
+  {
+   "form": "or",
+   "variants": [],
+   "meaning_zh": "名詞：做…的人或東西",
+   "pos": "n.",
+   "meaning_en": "person or thing that does",
+   "origin": "Latin -tor 'doer (agent noun ending)'",
+   "explain_zh": "act（表演）＋ or → actor 演員；edit（編輯）＋ or → editor 編輯。拉丁文來的動詞多用 or，其他多用 er。",
+   "examples": [
+    "doctor",
+    "director",
+    "actor",
+    "editor",
+    "professor",
+    "visitor",
+    "operator",
+    "inventor"
+   ],
+   "examples_zh": [
+    "醫生, 博士",
+    "主管, 導演, 董事",
+    "男演員, 行動者",
+    "編者, 編輯, 主筆, 編輯器, 編輯裝置",
+    "教授",
+    "參觀者, 遊客, 訪客",
+    "操作員, 行家, 經紀人, 運算元, 運算子",
+    "發明家"
    ]
   },
   {
@@ -2858,14 +5545,30 @@
    "variants": [
     "our"
    ],
-   "meaning_zh": "名詞：做…的人/物",
+   "meaning_zh": "名詞：狀態、性質、情緒",
    "pos": "n.",
-   "meaning_en": "one who",
-   "origin": "Latin",
+   "meaning_en": "state, quality, feeling",
+   "origin": "Latin -or 'state or quality (abstract noun ending)'",
+   "explain_zh": "terr（嚇）＋ or → terror 恐怖；err（走錯）＋ or → error 錯誤。英式拼法多寫 our（colour、honour）。別和「做…的人」的 or 搞混。",
    "examples": [
-    "actor",
-    "doctor",
-    "editor"
+    "error",
+    "labor",
+    "honor",
+    "terror",
+    "horror",
+    "favor",
+    "humor",
+    "colour"
+   ],
+   "examples_zh": [
+    "錯誤, 過失, 失誤, 誤差",
+    "勞動, 努力, 工作, 勞工, 分娩",
+    "榮譽, 頭銜, 信用, 尊敬, 名譽, 閣下, 勳章",
+    "恐怖, 可怕的人",
+    "驚駭, 恐怖, 慘狀",
+    "好意, 喜愛",
+    "幽默, 詼諧, 心情",
+    "顏色, 面色, 顏料, 外貌"
    ]
   },
   {
@@ -2873,42 +5576,140 @@
    "variants": [
     "atory"
    ],
-   "meaning_zh": "名詞/形容詞：場所、…的",
-   "pos": "n./adj.",
-   "meaning_en": "place for; relating to",
-   "origin": "Latin",
+   "meaning_zh": "名詞：…的地方",
+   "pos": "n.",
+   "meaning_en": "place for",
+   "origin": "Latin -orium 'place for'",
+   "explain_zh": "labor（工作）＋ atory → 做實驗工作的地方 laboratory 實驗室；dormit（睡）＋ ory → dormitory 宿舍。",
    "examples": [
-    "laboratory",
     "factory",
-    "mandatory"
+    "territory",
+    "laboratory",
+    "directory",
+    "observatory",
+    "dormitory",
+    "conservatory",
+    "lavatory"
+   ],
+   "examples_zh": [
+    "工廠, 產生地, 代理店",
+    "領土, 領地, 版圖, 地區, 活動範圍",
+    "實驗室, 研究室, 化工廠",
+    "目錄, 工商名錄, 指南",
+    "天文臺, 氣象臺, 瞭望臺",
+    "宿舍",
+    "儲存性的, 有儲存力的",
+    "洗臉盆, 廁所"
+   ]
+  },
+  {
+   "form": "ory",
+   "variants": [
+    "atory"
+   ],
+   "meaning_zh": "形容詞：…性質的、用來…的",
+   "pos": "adj.",
+   "meaning_en": "relating to, serving for",
+   "origin": "Latin -orius 'relating to, serving for'",
+   "explain_zh": "satisfact（滿足）＋ ory → satisfactory 令人滿意的；introduct（介紹）＋ ory → introductory 入門的。",
+   "examples": [
+    "mandatory",
+    "regulatory",
+    "compulsory",
+    "satisfactory",
+    "advisory",
+    "sensory",
+    "introductory",
+    "contradictory"
+   ],
+   "examples_zh": [
+    "命令的, 託管的",
+    "受控制的, 統制的, 調整的",
+    "被強制的, 強迫的, 義務的",
+    "滿意的, 贖罪的",
+    "顧問的, 諮詢的, 勸告的",
+    "知覺的, 感覺的, 傳遞感覺的",
+    "介紹的, 引導的, 開端的",
+    "反駁的, 反對的, 抗辯的"
    ]
   },
   {
    "form": "ose",
    "variants": [],
-   "meaning_zh": "形容詞：充滿；名詞：糖類",
-   "pos": "adj./n.",
-   "meaning_en": "full of; sugar",
-   "origin": "Latin",
+   "meaning_zh": "形容詞：充滿…的、多…的",
+   "pos": "adj.",
+   "meaning_en": "full of",
+   "origin": "Latin -osus 'full of'",
+   "explain_zh": "verb（字）＋ ose（多）→ 字很多的 verbose 囉嗦的。和 ous 是同一個來源。",
    "examples": [
+    "grandiose",
     "verbose",
+    "morose",
+    "comatose",
+    "bellicose",
+    "jocose",
+    "lachrymose"
+   ],
+   "examples_zh": [
+    "宏偉的, 壯麗的, 誇張的",
+    "用字多的, 冗長的, 累贅的",
+    "鬱悶的, 孤僻的",
+    "昏睡的, 昏睡狀態的",
+    "好戰的, 好鬥的",
+    "開玩笑的, 詼諧的, 戲謔的",
+    "愛哭的, 悲哀的"
+   ]
+  },
+  {
+   "form": "ose",
+   "variants": [],
+   "meaning_zh": "名詞：…糖（醣類）",
+   "pos": "n.",
+   "meaning_en": "sugar, carbohydrate",
+   "origin": "French glucose 'glucose (the word the ending was taken from)'",
+   "explain_zh": "fruct（水果）＋ ose（糖）→ fructose 果糖；lact（乳）＋ ose → lactose 乳糖。",
+   "examples": [
     "glucose",
-    "grandiose"
+    "cellulose",
+    "fructose",
+    "lactose",
+    "sucrose"
+   ],
+   "examples_zh": [
+    "葡萄糖",
+    "纖維素",
+    "果糖",
+    "乳糖",
+    "蔗糖"
    ]
   },
   {
    "form": "osis",
-   "variants": [
-    "sis"
-   ],
-   "meaning_zh": "名詞：病症、過程",
+   "variants": [],
+   "meaning_zh": "名詞：病症、異常狀態；過程",
    "pos": "n.",
-   "meaning_en": "condition, process",
-   "origin": "Greek",
+   "meaning_en": "diseased condition; process",
+   "origin": "Greek -ōsis 'condition, process'",
+   "explain_zh": "neur（神經）＋ osis → neurosis 神經官能症；hypn（睡）＋ osis → hypnosis 催眠狀態。複數把 is 改成 es。",
    "examples": [
-    "diagnosis",
+    "tuberculosis",
+    "psychosis",
     "neurosis",
-    "crisis"
+    "hypnosis",
+    "osmosis",
+    "metamorphosis",
+    "sclerosis",
+    "thrombosis"
+   ],
+   "examples_zh": [
+    "肺結核",
+    "精神病, 精神不正常",
+    "神經症, 神經機能病",
+    "催眠狀態, 催眠術",
+    "滲透作用, 滲透性, 潛移默化, 耳濡目染",
+    "蛻變, 變質, 變形",
+    "硬化症, 硬化, 僵化",
+    "血栓形成"
    ]
   },
   {
@@ -2918,122 +5719,344 @@
     "eous",
     "uous"
    ],
-   "meaning_zh": "形容詞：充滿…的",
+   "meaning_zh": "形容詞：充滿…的、有…性質的",
    "pos": "adj.",
-   "meaning_en": "full of",
-   "origin": "Latin",
+   "meaning_en": "full of, having the quality of",
+   "origin": "Latin -osus 'full of'",
+   "explain_zh": "danger（危險）＋ ous → dangerous 危險的；fame（名聲）＋ ous → famous 有名的。",
    "examples": [
-    "dangerous",
+    "various",
+    "serious",
     "famous",
+    "dangerous",
+    "nervous",
+    "continuous",
     "curious",
-    "courteous"
-   ]
-  },
-  {
-   "form": "phile",
-   "variants": [
-    "phil",
-    "philia"
+    "hideous"
    ],
-   "meaning_zh": "名詞：愛好者",
-   "pos": "n.",
-   "meaning_en": "lover of",
-   "origin": "Greek",
-   "examples": [
-    "bibliophile",
-    "cinephile",
-    "hemophilia"
+   "examples_zh": [
+    "不同的, 各種的, 多方面的, 許多的, 個別的, 雜色的",
+    "嚴肅的, 認真的, 重要的, 嚴重的",
+    "出名的, 極好的",
+    "危險的",
+    "神經緊張的, 不安的, 神經的",
+    "連續的, 繼續的, 連續不斷的",
+    "好奇的, 求知的, 古怪的",
+    "醜惡的, 可憎的, 令人沮喪的"
    ]
   },
   {
    "form": "phobia",
    "variants": [
-    "phobe"
+    "phobe",
+    "phobic"
    ],
-   "meaning_zh": "名詞：恐懼",
+   "meaning_zh": "名詞：對…的恐懼、厭惡",
    "pos": "n.",
-   "meaning_en": "fear of",
-   "origin": "Greek",
+   "meaning_en": "fear of, dislike of",
+   "origin": "Greek phobos 'fear'",
+   "explain_zh": "claustro（封閉的空間）＋ phobia（恐懼）→ claustrophobia 幽閉恐懼症。怕的人是 phobe，形容詞是 phobic。",
    "examples": [
+    "homophobia",
+    "xenophobia",
     "claustrophobia",
+    "agoraphobia",
+    "acrophobia",
+    "homophobic",
+    "claustrophobic",
     "xenophobe"
+   ],
+   "examples_zh": [
+    "對同性戀的憎惡（或恐懼）",
+    "無端畏懼和憎恨外國人/陌生人, 對外國人的畏懼和憎恨",
+    "幽閉恐怖症",
+    "廣場恐怖症",
+    "恐高症",
+    "害怕同性戀的",
+    "(患)幽閉恐怖症的,導致幽閉恐怖症的",
+    "畏懼和憎恨外國人的人"
    ]
   },
   {
    "form": "phone",
    "variants": [],
-   "meaning_zh": "名詞：聲音",
+   "meaning_zh": "名詞：聲音；發聲或傳聲的器具",
    "pos": "n.",
-   "meaning_en": "sound",
-   "origin": "Greek",
+   "meaning_en": "sound; device for sound",
+   "origin": "Greek phōnē 'sound, voice'",
+   "explain_zh": "tele（遠）＋ phone（聲音）→ 把聲音傳到遠方的 telephone 電話；micro（小）＋ phone → microphone 麥克風。",
    "examples": [
     "telephone",
     "microphone",
-    "saxophone"
+    "headphone",
+    "saxophone",
+    "megaphone",
+    "earphone",
+    "xylophone",
+    "gramophone"
+   ],
+   "examples_zh": [
+    "電話, 電話機",
+    "擴音器, 麥克風",
+    "戴在頭上的收話器, 耳機",
+    "薩克斯管",
+    "擴音器",
+    "耳機, 聽筒",
+    "木琴",
+    "留聲機"
    ]
   },
   {
-   "form": "scope",
+   "form": "proof",
    "variants": [],
-   "meaning_zh": "名詞：觀察工具",
-   "pos": "n.",
-   "meaning_en": "instrument for viewing",
-   "origin": "Greek",
+   "meaning_zh": "形容詞：防…的、不怕…的",
+   "pos": "adj.",
+   "meaning_en": "resistant to",
+   "origin": "Old French prueve 'test, proof'",
+   "explain_zh": "water（水）＋ proof（擋得住）→ waterproof 防水的；bullet（子彈）＋ proof → bulletproof 防彈的。",
    "examples": [
-    "microscope",
-    "telescope"
+    "waterproof",
+    "bulletproof",
+    "fireproof",
+    "foolproof",
+    "soundproof",
+    "weatherproof"
+   ],
+   "examples_zh": [
+    "防水材料",
+    "防彈的",
+    "耐火的, 防火的",
+    "十分簡單的, 十分安全的",
+    "隔音的",
+    "防風雨的, 不受天氣影響的"
+   ]
+  },
+  {
+   "form": "scape",
+   "variants": [],
+   "meaning_zh": "名詞：…的景色",
+   "pos": "n.",
+   "meaning_en": "view or scene of",
+   "origin": "Dutch -schap 'condition, -ship (as in landschap)'",
+   "explain_zh": "land（土地）＋ scape（景色）→ landscape 風景。這個字是跟荷蘭畫家學來的，後來才仿造出 seascape 海景、cityscape 市景。",
+   "examples": [
+    "landscape",
+    "seascape",
+    "cityscape",
+    "townscape",
+    "moonscape",
+    "streetscape",
+    "dreamscape",
+    "soundscape"
+   ],
+   "examples_zh": [
+    "風景, 山水, 風景畫",
+    "海景, 海景畫",
+    "都市風景",
+    "城鎮的風景, 城鎮風光",
+    "月球表面",
+    " 街景畫",
+    "幻景",
+    "音響範圍"
    ]
   },
   {
    "form": "ship",
    "variants": [],
-   "meaning_zh": "名詞：身分、技能、關係",
+   "meaning_zh": "名詞：關係、身分、技能",
    "pos": "n.",
-   "meaning_en": "state, skill",
-   "origin": "Old English",
+   "meaning_en": "state, status, skill",
+   "origin": "Old English -scipe 'state, condition'",
+   "explain_zh": "friend（朋友）＋ ship → friendship 友誼；leader（領袖）＋ ship → leadership 領導能力。和「船」的 ship 無關。",
    "examples": [
-    "friendship",
+    "relationship",
     "leadership",
-    "citizenship"
+    "membership",
+    "championship",
+    "partnership",
+    "friendship",
+    "ownership",
+    "scholarship"
+   ],
+   "examples_zh": [
+    "關係, 關聯",
+    "領導能力, 領導階層",
+    "會員的資格, 全體會員, 會員數目",
+    "冠軍身份, 冠軍稱號, 捍衛",
+    "合夥, 合股, 合作關係",
+    "友誼, 友愛, 友善",
+    "所有權, 物主身份",
+    "學問, 學術成就, 獎學金"
+   ]
+  },
+  {
+   "form": "sis",
+   "variants": [],
+   "meaning_zh": "名詞：動作、過程（的結果）",
+   "pos": "n.",
+   "meaning_en": "action or process",
+   "origin": "Greek -sis 'action or process (verbal noun ending)'",
+   "explain_zh": "ana（分開）＋ ly（鬆開）＋ sis → 把東西拆開來看，就是 analysis 分析。複數把 is 改成 es：analyses、crises。",
+   "examples": [
+    "analysis",
+    "crisis",
+    "basis",
+    "emphasis",
+    "thesis",
+    "hypothesis",
+    "diagnosis",
+    "synthesis"
+   ],
+   "examples_zh": [
+    "分析",
+    "危機, 危險期, 緊要關頭",
+    "基礎, 主要成分",
+    "強調, 加強, 重點, 強語氣",
+    "論題, 論文",
+    "假設",
+    "診斷",
+    "綜合, 組織, 綜合體"
    ]
   },
   {
    "form": "some",
    "variants": [],
-   "meaning_zh": "形容詞：易於…的；名詞：群組",
-   "pos": "adj./n.",
-   "meaning_en": "tending to; group",
-   "origin": "Old English",
+   "meaning_zh": "形容詞：容易…的、令人…的",
+   "pos": "adj.",
+   "meaning_en": "tending to, causing",
+   "origin": "Old English -sum 'tending to, causing'",
+   "explain_zh": "trouble（麻煩）＋ some → troublesome 令人頭痛的。加在數字後面是「…人一組」（twosome 兩人組）；chromosome 的 some 是希臘文的「身體」，是另一回事。",
    "examples": [
-    "troublesome",
     "handsome",
-    "twosome"
+    "awesome",
+    "troublesome",
+    "lonesome",
+    "wholesome",
+    "tiresome",
+    "cumbersome",
+    "gruesome"
+   ],
+   "examples_zh": [
+    "英俊的, 大方的, 慷慨的, 相當可觀的, 美觀的, 靈敏的",
+    "引起敬畏的, 可怕的",
+    "麻煩的, 令人討厭的",
+    "寂寞的",
+    "有益健康的, 合乎衛生的, 健全的, 有益的, 有生氣的, 審慎的",
+    "累人的, 煩人的",
+    "笨重的, 麻煩的, 累贅的",
+    "可怕的, 令人毛骨悚然的, 陰森的"
    ]
   },
   {
    "form": "ster",
    "variants": [],
-   "meaning_zh": "名詞：（某類）人",
+   "meaning_zh": "名詞：…的人（常帶輕蔑或口語）",
    "pos": "n.",
-   "meaning_en": "person (often informal)",
-   "origin": "Old English",
+   "meaning_en": "person who is or does (often informal)",
+   "origin": "Old English -estre 'one who does (originally a woman)'",
+   "explain_zh": "gang（幫派）＋ ster → gangster 幫派分子；young（年輕）＋ ster → youngster 年輕人。",
    "examples": [
     "gangster",
     "youngster",
-    "trickster"
+    "spinster",
+    "hipster",
+    "mobster",
+    "trickster",
+    "prankster"
+   ],
+   "examples_zh": [
+    "流氓, 歹徒",
+    "小孩, 年輕人, 少年",
+    "未婚女人, 老處女",
+    "世面靈通的人",
+    "犯罪集團成員",
+    "騙子, 魔術師",
+    "惡作劇者"
+   ]
+  },
+  {
+   "form": "teen",
+   "variants": [],
+   "meaning_zh": "名詞/形容詞：十幾（13～19）",
+   "pos": "n./adj.",
+   "meaning_en": "ten more than",
+   "origin": "Old English -tēne 'ten more than'",
+   "explain_zh": "four（四）＋ teen（加十）→ fourteen 十四。thirteen 到 nineteen 這段年紀的人就叫 teenager。",
+   "examples": [
+    "fifteen",
+    "eighteen",
+    "sixteen",
+    "fourteen",
+    "thirteen",
+    "seventeen",
+    "nineteen"
+   ],
+   "examples_zh": [
+    "十五, 十五個",
+    "十八, 十八個",
+    "十六, 十六個",
+    "十四, 十四個",
+    "十三, 十三個",
+    "十七, 十七個",
+    "十九, 十九個"
    ]
   },
   {
    "form": "th",
    "variants": [],
-   "meaning_zh": "名詞：狀態；序數",
-   "pos": "n./adj.",
-   "meaning_en": "state; ordinal",
-   "origin": "Old English",
+   "meaning_zh": "名詞：性質、狀態",
+   "pos": "n.",
+   "meaning_en": "state, quality",
+   "origin": "Old English -thu 'state or quality'",
+   "explain_zh": "warm（暖的）＋ th → warmth 溫暖；long（長的）母音變成 e ＋ th → length 長度。",
    "examples": [
-    "growth",
+    "health",
     "warmth",
-    "fifth"
+    "growth",
+    "truth",
+    "strength",
+    "length",
+    "depth",
+    "wealth"
+   ],
+   "examples_zh": [
+    "健康, 衛生, 蓬勃, 健康狀態",
+    "溫暖, 溫情, 暖和, 激動, 生氣",
+    "生長, 栽培, 增長",
+    "事實, 實情",
+    "力量, 實力, 強度, 濃度, 人數, 抵抗力",
+    "長度, 長, 期間, 一段",
+    "深度, 深處, 深奧",
+    "財富, 資源, 財產, 豐富, 富裕, 大量"
+   ]
+  },
+  {
+   "form": "th",
+   "variants": [],
+   "meaning_zh": "形容詞：第…（序數）",
+   "pos": "adj.",
+   "meaning_en": "ordinal number",
+   "origin": "Old English -tha 'ordinal number ending'",
+   "explain_zh": "four（四）＋ th → fourth 第四。也用來說分數：one fifth 是五分之一。",
+   "examples": [
+    "fourth",
+    "fifth",
+    "sixth",
+    "seventh",
+    "tenth",
+    "eighth",
+    "ninth",
+    "hundredth"
+   ],
+   "examples_zh": [
+    "第四, 四分之一",
+    "第五, 五分之一",
+    "第六, 六分之一",
+    "第七, 七分之一",
+    "第十, 十分之一",
+    "第八, 八分之一",
+    "第九, 九分之一",
+    "第一百的"
    ]
   },
   {
@@ -3041,14 +6064,90 @@
    "variants": [
     "itude"
    ],
-   "meaning_zh": "名詞：狀態、性質",
+   "meaning_zh": "名詞：性質、狀態",
    "pos": "n.",
    "meaning_en": "state, quality",
-   "origin": "Latin",
+   "origin": "Latin -tudo 'state or quality'",
+   "explain_zh": "sol（單獨）＋ itude → solitude 孤獨；alt（高）＋ itude → altitude 高度。",
    "examples": [
     "attitude",
+    "magnitude",
+    "altitude",
+    "gratitude",
+    "latitude",
+    "multitude",
     "solitude",
-    "magnitude"
+    "aptitude"
+   ],
+   "examples_zh": [
+    "態度, 看法, 姿勢",
+    "巨大, 重大, 重要, 大小, 數量, 星等(指星的亮度)",
+    "高度, 海拔, 高處",
+    "感激之情",
+    "緯度, 範圍",
+    "多數, 群眾",
+    "孤獨, 單獨, 孤寂",
+    "資質, 才能, 自然傾向"
+   ]
+  },
+  {
+   "form": "ty",
+   "variants": [],
+   "meaning_zh": "名詞/形容詞：…十（十的倍數）",
+   "pos": "n./adj.",
+   "meaning_en": "tens, times ten",
+   "origin": "Old English -tig 'group of ten'",
+   "explain_zh": "six（六）＋ ty（十）→ sixty 六十。和 teen 很像，別聽錯：sixteen 是 16，sixty 是 60。",
+   "examples": [
+    "twenty",
+    "thirty",
+    "forty",
+    "fifty",
+    "sixty",
+    "seventy",
+    "eighty",
+    "ninety"
+   ],
+   "examples_zh": [
+    "二十, 二十個",
+    "三十, 三十個",
+    "四十, 四十個",
+    "五十, 五十個",
+    "六十, 六十個",
+    "七十, 七十個",
+    "八十, 八十個",
+    "九十, 九十個"
+   ]
+  },
+  {
+   "form": "ulent",
+   "variants": [
+    "olent"
+   ],
+   "meaning_zh": "形容詞：充滿…的",
+   "pos": "adj.",
+   "meaning_en": "full of",
+   "origin": "Latin -ulentus 'full of'",
+   "explain_zh": "fraud（詐欺）＋ ulent → fraudulent 詐欺的；拉丁文 vis（力量）＋ olent → violent 暴力的。",
+   "examples": [
+    "violent",
+    "turbulent",
+    "fraudulent",
+    "virulent",
+    "opulent",
+    "succulent",
+    "corpulent",
+    "truculent"
+   ],
+   "examples_zh": [
+    "暴力的, 猛烈的, 激烈的, 極端的, 兇暴的",
+    "狂暴的, 騷亂的, 紊亂的",
+    "欺詐的, 不正的, 不誠實的",
+    "劇毒的, 致命的, 刻毒的, 惡毒的, 惡性的, 有病毒的, 過強的",
+    "富裕的, 豪華的, 奢侈的, 豐富的, 大量的",
+    "多汁的, 多水分的",
+    "肥大的, 肥胖的",
+    "野蠻的, 粗暴的, 致命的, 好鬥的"
    ]
   },
   {
@@ -3059,11 +6158,27 @@
    "meaning_zh": "名詞：行為、結果",
    "pos": "n.",
    "meaning_en": "act, result",
-   "origin": "Latin",
+   "origin": "Latin -ura 'act or result of'",
+   "explain_zh": "press（壓）＋ ure → pressure 壓力；mix（混合）＋ ture → mixture 混合物。",
    "examples": [
-    "failure",
+    "culture",
     "pressure",
-    "culture"
+    "failure",
+    "closure",
+    "creature",
+    "exposure",
+    "signature",
+    "mixture"
+   ],
+   "examples_zh": [
+    "文化, 修養, 耕種",
+    "壓, 榨, 按, 強制, 壓力, 壓迫, 壓強",
+    "失敗, 失敗者, 不足, 缺乏, 破產",
+    "關閉",
+    "人, 動物, 創造物, 生物",
+    "暴露, 揭發, 揭露",
+    "簽字, 識別標誌, 調號",
+    "混合, 混淆, 混合物"
    ]
   },
   {
@@ -3074,401 +6189,228 @@
    "meaning_zh": "副詞/形容詞：朝…方向",
    "pos": "adv./adj.",
    "meaning_en": "in the direction of",
-   "origin": "Old English",
+   "origin": "Old English -weard 'turned toward'",
+   "explain_zh": "back（後）＋ ward（朝向）→ backward 向後。加 s 的 backwards 只當副詞用。",
    "examples": [
-    "backward",
+    "toward",
     "forward",
-    "homeward"
+    "towards",
+    "afterward",
+    "upward",
+    "backward",
+    "downward",
+    "outward"
+   ],
+   "examples_zh": [
+    "向, 對於, 為了",
+    "向前的, 早的, 迅速的, 在前的, 進步的",
+    "向, 對於, 為了",
+    "然後, 後來",
+    "向上的",
+    "向後地, 相反地",
+    "向下的",
+    "向外的, 表面的, 外服的"
    ]
   },
   {
-   "form": "ways",
+   "form": "ware",
    "variants": [],
-   "meaning_zh": "副詞：方式、方向",
-   "pos": "adv.",
-   "meaning_en": "manner, direction",
-   "origin": "Old English",
+   "meaning_zh": "名詞：…器具、…製品；…軟體",
+   "pos": "n.",
+   "meaning_en": "articles of a kind; software",
+   "origin": "Old English waru 'goods, merchandise'",
+   "explain_zh": "soft（軟）＋ ware（製品）→ software 軟體；kitchen（廚房）＋ ware → kitchenware 廚具。",
    "examples": [
-    "always",
-    "sideways"
+    "software",
+    "hardware",
+    "malware",
+    "silverware",
+    "glassware",
+    "kitchenware",
+    "spyware",
+    "freeware"
+   ],
+   "examples_zh": [
+    "軟體",
+    "硬體, 五金器具, 零件",
+    "惡意軟體; 惡意軟體。malware是malicious software的合成形式; 流氓軟體",
+    "銀器",
+    "玻璃器具",
+    "廚房用具",
+    "間諜軟體；後門程式",
+    "免費軟體, 自由軟體"
+   ]
+  },
+  {
+   "form": "wide",
+   "variants": [],
+   "meaning_zh": "形容詞/副詞：遍及整個…的",
+   "pos": "adj./adv.",
+   "meaning_en": "throughout the whole",
+   "origin": "Old English wīd 'wide, far'",
+   "explain_zh": "world（世界）＋ wide（遍及）→ worldwide 全世界的；nation（國家）＋ wide → nationwide 全國的。",
+   "examples": [
+    "worldwide",
+    "nationwide",
+    "statewide",
+    "citywide",
+    "countrywide"
+   ],
+   "examples_zh": [
+    "全世界的",
+    "全國性的",
+    "全州的, 遍及全州的",
+    "全市的, 全市性的",
+    "全國範圍的"
    ]
   },
   {
    "form": "wise",
-   "variants": [],
-   "meaning_zh": "副詞：在…方面",
+   "variants": [
+    "ways"
+   ],
+   "meaning_zh": "副詞：以…方式、朝…方向；在…方面",
    "pos": "adv.",
-   "meaning_en": "in the manner of",
-   "origin": "Old English",
+   "meaning_en": "in the manner or direction of",
+   "origin": "Old English wīse 'manner, way'",
+   "explain_zh": "clock（時鐘）＋ wise（方式）→ 照時鐘走的方向，就是 clockwise 順時針；side（旁邊）＋ ways → sideways 往旁邊，ways 是同樣意思的另一種拼法。和「聰明」的 wise 無關。",
    "examples": [
-    "clockwise",
     "otherwise",
-    "likewise"
+    "always",
+    "likewise",
+    "sideways",
+    "clockwise",
+    "lengthwise",
+    "crosswise",
+    "counterclockwise"
+   ],
+   "examples_zh": [
+    "否則, 不同地, 別的方式",
+    "總是, 始終",
+    "同樣地, 也",
+    "向旁邊, 向側面地",
+    "順時針方向的",
+    "縱長的",
+    "斜地, 成十字狀地, 交叉地",
+    "反時針方向的"
+   ]
+  },
+  {
+   "form": "worthy",
+   "variants": [],
+   "meaning_zh": "形容詞：值得…的、適合…的",
+   "pos": "adj.",
+   "meaning_en": "deserving, fit for",
+   "origin": "Old English weorth 'worth, deserving'",
+   "explain_zh": "trust（信任）＋ worthy（值得）→ trustworthy 值得信賴的；news ＋ worthy → newsworthy 有新聞價值的。",
+   "examples": [
+    "trustworthy",
+    "noteworthy",
+    "newsworthy",
+    "praiseworthy",
+    "seaworthy",
+    "creditworthy",
+    "airworthy",
+    "blameworthy"
+   ],
+   "examples_zh": [
+    "可信賴的",
+    "值得注目的, 顯著的",
+    "有報導價值的",
+    "值得稱讚的, 令人欽佩的, 可欽佩的",
+    "適於航海的, 經得起航海的",
+    "資信可靠的",
+    "飛行效能好的, 適宜航空的",
+    "該受責備的, 應受譴責的"
+   ]
+  },
+  {
+   "form": "y",
+   "variants": [],
+   "meaning_zh": "形容詞：有…的、多…的",
+   "pos": "adj.",
+   "meaning_en": "full of, having",
+   "origin": "Old English -ig 'full of, having'",
+   "explain_zh": "rain（雨）＋ y → rainy 多雨的；cloud（雲）＋ y → cloudy 多雲的。",
+   "examples": [
+    "healthy",
+    "dirty",
+    "lucky",
+    "sunny",
+    "cloudy",
+    "rainy",
+    "windy",
+    "sleepy"
+   ],
+   "examples_zh": [
+    "健康的, 有益健康的, 衛生的",
+    "骯髒的, 卑鄙的",
+    "幸運的, 吉祥的, 好運的, 僥倖的",
+    "陽光充足的, 樂觀的, 快樂的, 像太陽的",
+    "多雲的, 有愁容的, 雲的, 渾濁的",
+    "下雨的, 多雨的",
+    "多風的, 風強的, 腹脹的, 吹牛的",
+    "睏乏的, 欲睡的"
    ]
   },
   {
    "form": "y",
    "variants": [
-    "ey"
+    "ie"
    ],
-   "meaning_zh": "形容詞：有…的；名詞：小",
-   "pos": "adj./n.",
-   "meaning_en": "having; diminutive",
-   "origin": "Old English",
+   "meaning_zh": "名詞：小…、親暱的叫法",
+   "pos": "n.",
+   "meaning_en": "small or dear one",
+   "origin": "Middle English -ie 'pet-name ending'",
+   "explain_zh": "dog（狗）＋ y → doggy 狗狗；dad（爸）＋ y → daddy 爸比。小孩說話或表示親暱時用，也拼成 ie（auntie）。",
    "examples": [
-    "rainy",
-    "sunny",
-    "doggy"
+    "baby",
+    "daddy",
+    "mommy",
+    "kitty",
+    "granny",
+    "doggy",
+    "auntie",
+    "sweetie"
+   ],
+   "examples_zh": [
+    "嬰孩",
+    "爸爸",
+    "媽咪",
+    "小貓, 全部賭注",
+    "奶奶, 老奶奶, 老婆婆, 外婆, 婆婆媽媽的人, 嘮叨挑剔的人, 接生婆",
+    "小狗兒",
+    "阿姨, 姨媽, 舅媽, 姑媽, 伯母",
+    "情人, 愛人, 甜食"
    ]
   },
   {
-   "form": "ance",
+   "form": "y",
    "variants": [],
-   "meaning_zh": "名詞：行為、狀態",
+   "meaning_zh": "名詞：性質、狀態、行為",
    "pos": "n.",
-   "meaning_en": "action, state",
-   "origin": "Latin",
+   "meaning_en": "state, quality, action",
+   "origin": "Latin -ia 'state or quality (through French -ie)'",
+   "explain_zh": "jealous（嫉妒的）＋ y → jealousy 嫉妒；discover（發現）＋ y → discovery 發現。",
    "examples": [
-    "assistance",
-    "tolerance"
-   ]
-  },
-  {
-   "form": "ency",
-   "variants": [],
-   "meaning_zh": "名詞：性質、狀態",
-   "pos": "n.",
-   "meaning_en": "quality, state",
-   "origin": "Latin",
-   "examples": [
-    "urgency",
-    "efficiency"
-   ]
-  },
-  {
-   "form": "ible",
-   "variants": [],
-   "meaning_zh": "形容詞：能被…的",
-   "pos": "adj.",
-   "meaning_en": "able to be",
-   "origin": "Latin",
-   "examples": [
-    "possible",
-    "flexible",
-    "edible"
-   ]
-  },
-  {
-   "form": "ify",
-   "variants": [],
-   "meaning_zh": "動詞：使成為",
-   "pos": "v.",
-   "meaning_en": "make",
-   "origin": "Latin",
-   "examples": [
-    "identify",
-    "clarify",
-    "justify"
-   ]
-  },
-  {
-   "form": "ian",
-   "variants": [],
-   "meaning_zh": "形容詞：屬於…的",
-   "pos": "adj.",
-   "meaning_en": "belonging to",
-   "origin": "Latin",
-   "examples": [
-    "Italian",
-    "Canadian"
-   ]
-  },
-  {
-   "form": "ism",
-   "variants": [],
-   "meaning_zh": "名詞：特徵、語言特色",
-   "pos": "n.",
-   "meaning_en": "characteristic",
-   "origin": "Greek",
-   "examples": [
-    "Americanism",
-    "witticism"
-   ]
-  },
-  {
-   "form": "ive",
-   "variants": [],
-   "meaning_zh": "名詞：…者",
-   "pos": "n.",
-   "meaning_en": "one that",
-   "origin": "Latin",
-   "examples": [
-    "detective",
-    "representative"
-   ]
-  },
-  {
-   "form": "ary",
-   "variants": [],
-   "meaning_zh": "名詞：人",
-   "pos": "n.",
-   "meaning_en": "person",
-   "origin": "Latin",
-   "examples": [
-    "secretary",
-    "missionary"
-   ]
-  },
-  {
-   "form": "cule",
-   "variants": [
-    "cle",
-    "ule"
+    "discovery",
+    "recovery",
+    "injury",
+    "inquiry",
+    "jealousy",
+    "courtesy",
+    "modesty",
+    "mastery"
    ],
-   "meaning_zh": "名詞：小",
-   "pos": "n.",
-   "meaning_en": "small",
-   "origin": "Latin",
-   "examples": [
-    "molecule",
-    "particle",
-    "capsule"
-   ]
-  },
-  {
-   "form": "ulent",
-   "variants": [
-    "olent"
-   ],
-   "meaning_zh": "形容詞：充滿",
-   "pos": "adj.",
-   "meaning_en": "full of",
-   "origin": "Latin",
-   "examples": [
-    "fraudulent",
-    "turbulent",
-    "violent"
-   ]
-  },
-  {
-   "form": "escent",
-   "variants": [
-    "escence"
-   ],
-   "meaning_zh": "形容詞/名詞：開始成為",
-   "pos": "adj./n.",
-   "meaning_en": "becoming",
-   "origin": "Latin",
-   "examples": [
-    "adolescent",
-    "fluorescent",
-    "convalescence"
-   ]
-  },
-  {
-   "form": "ferous",
-   "variants": [],
-   "meaning_zh": "形容詞：帶有、產生",
-   "pos": "adj.",
-   "meaning_en": "bearing, producing",
-   "origin": "Latin",
-   "examples": [
-    "coniferous",
-    "carboniferous"
-   ]
-  },
-  {
-   "form": "fic",
-   "variants": [
-    "ific"
-   ],
-   "meaning_zh": "形容詞：使…、產生",
-   "pos": "adj.",
-   "meaning_en": "making, causing",
-   "origin": "Latin",
-   "examples": [
-    "terrific",
-    "scientific",
-    "horrific"
-   ]
-  },
-  {
-   "form": "form",
-   "variants": [
-    "iform"
-   ],
-   "meaning_zh": "形容詞：…形狀的",
-   "pos": "adj.",
-   "meaning_en": "having the form of",
-   "origin": "Latin",
-   "examples": [
-    "uniform",
-    "cruciform"
-   ]
-  },
-  {
-   "form": "ary",
-   "variants": [
-    "arium"
-   ],
-   "meaning_zh": "名詞：場所",
-   "pos": "n.",
-   "meaning_en": "place",
-   "origin": "Latin",
-   "examples": [
-    "aquarium",
-    "sanitarium"
-   ]
-  },
-  {
-   "form": "ium",
-   "variants": [
-    "um"
-   ],
-   "meaning_zh": "名詞：場所、元素",
-   "pos": "n.",
-   "meaning_en": "place, element",
-   "origin": "Latin",
-   "examples": [
-    "stadium",
-    "auditorium",
-    "sodium"
-   ]
-  },
-  {
-   "form": "ectomy",
-   "variants": [],
-   "meaning_zh": "名詞：切除術",
-   "pos": "n.",
-   "meaning_en": "surgical removal",
-   "origin": "Greek",
-   "examples": [
-    "appendectomy",
-    "tonsillectomy"
-   ]
-  },
-  {
-   "form": "emia",
-   "variants": [
-    "aemia"
-   ],
-   "meaning_zh": "名詞：血液病",
-   "pos": "n.",
-   "meaning_en": "blood condition",
-   "origin": "Greek",
-   "examples": [
-    "anemia",
-    "leukemia"
-   ]
-  },
-  {
-   "form": "genic",
-   "variants": [
-    "gen"
-   ],
-   "meaning_zh": "形容詞/名詞：產生",
-   "pos": "adj./n.",
-   "meaning_en": "producing",
-   "origin": "Greek",
-   "examples": [
-    "photogenic",
-    "oxygen",
-    "carcinogen"
-   ]
-  },
-  {
-   "form": "ism",
-   "variants": [],
-   "meaning_zh": "名詞：狀況",
-   "pos": "n.",
-   "meaning_en": "condition",
-   "origin": "Greek",
-   "examples": [
-    "alcoholism",
-    "autism"
-   ]
-  },
-  {
-   "form": "archy",
-   "variants": [
-    "arch"
-   ],
-   "meaning_zh": "名詞：統治",
-   "pos": "n.",
-   "meaning_en": "rule",
-   "origin": "Greek",
-   "examples": [
-    "monarchy",
-    "anarchy",
-    "patriarch"
-   ]
-  },
-  {
-   "form": "mania",
-   "variants": [
-    "maniac"
-   ],
-   "meaning_zh": "名詞：狂熱",
-   "pos": "n.",
-   "meaning_en": "madness, obsession",
-   "origin": "Greek",
-   "examples": [
-    "kleptomania",
-    "egomaniac"
-   ]
-  },
-  {
-   "form": "nomy",
-   "variants": [
-    "nomics"
-   ],
-   "meaning_zh": "名詞：法則、學科",
-   "pos": "n.",
-   "meaning_en": "law, field",
-   "origin": "Greek",
-   "examples": [
-    "astronomy",
-    "economy",
-    "autonomy"
-   ]
-  },
-  {
-   "form": "pathy",
-   "variants": [
-    "path"
-   ],
-   "meaning_zh": "名詞：感受、疾病",
-   "pos": "n.",
-   "meaning_en": "feeling, disease",
-   "origin": "Greek",
-   "examples": [
-    "sympathy",
-    "empathy",
-    "psychopath"
-   ]
-  },
-  {
-   "form": "phyte",
-   "variants": [],
-   "meaning_zh": "名詞：植物",
-   "pos": "n.",
-   "meaning_en": "plant",
-   "origin": "Greek",
-   "examples": [
-    "neophyte",
-    "epiphyte"
-   ]
-  },
-  {
-   "form": "cratic",
-   "variants": [],
-   "meaning_zh": "形容詞：統治的",
-   "pos": "adj.",
-   "meaning_en": "of rule",
-   "origin": "Greek",
-   "examples": [
-    "democratic",
-    "aristocratic"
+   "examples_zh": [
+    "發現, 被發現的事物",
+    "恢復, 復原, 痊癒, 重獲",
+    "傷害, 侮辱",
+    "質詢, 探索, 調查, 詢盤",
+    "妒忌, 猜忌, 羨慕",
+    "禮貌, 謙恭, 好意",
+    "謙遜, 質樸, 羞怯",
+    "征服, 統治權, 優勢, 精通, 掌握"
    ]
   }
  ]

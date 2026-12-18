@@ -1,0 +1,223 @@
+{
+  "id": "15",
+  "unit": "C",
+  "title": "make / let / have 和 see / hear",
+  "rule": "make、let、have、see、hear＋人，不加 to",
+  "steps": [
+    "make、let、have 後面的人自己做 → 原形",
+    "see、hear + 人 → 原形或 V-ing",
+    "後面是東西、是被做的 → p.p."
+  ],
+  "good": "My boss let me go home early.",
+  "bad": "My boss let me to go home early.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The manager made us ___ late last night.",
+      "options": [
+        "work",
+        "to work",
+        "working",
+        "worked"
+      ],
+      "correctIndex": 0,
+      "explanation": "made + 人 + 原形：made us work。不加 to；make 不接 working；過去式已經放在 made，後面不用 worked。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Please let me ___ if you need help.",
+      "options": [
+        "to know",
+        "know",
+        "knowing",
+        "known"
+      ],
+      "correctIndex": 1,
+      "explanation": "let + 人 + 原形：let me know。不加 to；knowing、known 都不是原形。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I saw him ___ the building a few minutes ago.",
+      "options": [
+        "to leave",
+        "left",
+        "leave",
+        "leaves"
+      ],
+      "correctIndex": 2,
+      "explanation": "saw + 人 + 原形（leaving 也可以，但選項沒有）。see 後面不加 to；過去式已經放在 saw，後面不用 left、leaves。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Ms. Lin had her assistant ___ the tickets.",
+      "options": [
+        "to book",
+        "books",
+        "booked",
+        "book"
+      ],
+      "correctIndex": 3,
+      "explanation": "had + 人 + 原形：叫助理去訂票。不加 to；助理是自己動手訂的人，所以不是 booked；books 不是原形。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I had my car ___ at the shop yesterday.",
+      "options": [
+        "fix",
+        "to fix",
+        "fixed",
+        "fixing"
+      ],
+      "correctIndex": 2,
+      "explanation": "had 後面是東西 my car，車是被修的，用 p.p. fixed。fix、fixing 變成車自己修東西；have 後面不加 to。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We heard someone ___ for help outside.",
+      "options": [
+        "shouting",
+        "to shout",
+        "shouted",
+        "shouts"
+      ],
+      "correctIndex": 0,
+      "explanation": "heard + 人 + V-ing（或原形）：聽到有人正在喊。hear 後面不加 to；過去式已經放在 heard，後面不用 shouted、shouts。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The sad movie made me ___. (cry)",
+      "answers": [
+        "cry"
+      ],
+      "explanation": "made + 人 + 原形：made me cry，不寫 to cry，也不寫 cried。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "My parents never let me ___ out at night. (go)",
+      "answers": [
+        "go"
+      ],
+      "explanation": "let + 人 + 原形：let me go out，不加 to。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "His words made everyone in the room ___.",
+      "options": [
+        "laughed",
+        "laugh",
+        "to laugh",
+        "laughs"
+      ],
+      "correctIndex": 1,
+      "explanation": "made + 人 + 原形：made everyone laugh。不加 to；過去式已經放在 made，不用 laughed；laughs 不是原形。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Don't let the children ___ with the machine.",
+      "options": [
+        "play",
+        "playing",
+        "to play",
+        "played"
+      ],
+      "correctIndex": 0,
+      "explanation": "let + 人 + 原形：let the children play。不加 to；playing、played 都不是原形。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I will have someone ___ you at the airport.",
+      "options": [
+        "to meet",
+        "meets",
+        "meet",
+        "met"
+      ],
+      "correctIndex": 2,
+      "explanation": "have + 人 + 原形：叫人去接你。不加 to；meets 不是原形；someone 是自己去接的人，所以不是 met。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We need to have the printer ___ before Monday.",
+      "options": [
+        "repair",
+        "to repair",
+        "repairing",
+        "repaired"
+      ],
+      "correctIndex": 3,
+      "explanation": "have 後面是東西 the printer，印表機是被修的，用 p.p. repaired。repair、repairing 變成印表機自己修東西；不加 to。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Did you hear the phone ___ just now?",
+      "options": [
+        "ring",
+        "to ring",
+        "rang",
+        "rings"
+      ],
+      "correctIndex": 0,
+      "explanation": "電話是自己響的，不是被做的，所以用原形 ring（ringing 也可以，但選項沒有）。hear 後面不加 to；rang、rings 不是原形。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I saw two men ___ boxes into the truck.",
+      "options": [
+        "to carry",
+        "carrying",
+        "carried",
+        "carries"
+      ],
+      "correctIndex": 1,
+      "explanation": "saw + 人 + V-ing（或原形）：看到他們正在搬。see 後面不加 to；過去式已經放在 saw，不用 carried；carries 不是原形。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "The teacher made the students ___ the room. (clean)",
+      "answers": [
+        "clean"
+      ],
+      "explanation": "made + 人 + 原形：made the students clean，不寫 to clean，也不寫 cleaned。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "She had her bag ___ on the train last week. (steal)",
+      "answers": [
+        "stolen"
+      ],
+      "explanation": "had 後面是東西 her bag，包包是被偷的，用 p.p.；steal 的 p.p. 是 stolen。"
+    }
+  ]
+}

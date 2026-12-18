@@ -97,7 +97,7 @@ export function QuizDetail({ quizId }: Props) {
   return (
     <div className="space-y-4">
       <div>
-        <BackLink to="/grammar">文法</BackLink>
+        <BackLink to="/grammar?tab=quizzes">文法</BackLink>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h1 className="text-xl font-bold">{quiz.name}</h1>

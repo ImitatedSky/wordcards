@@ -1,0 +1,225 @@
+{
+  "id": "12",
+  "unit": "C",
+  "title": "被動 be + p.p.",
+  "rule": "主詞是被做的那一個，就用 be + p.p.",
+  "steps": [
+    "問：主詞是做的人，還是被做的東西？",
+    "被做的 → be + p.p.；空格後有 by 也是",
+    "空格後面直接有名詞，通常是主動"
+  ],
+  "good": "The report was written by Ms. Lin.",
+  "bad": "The report wrote by Ms. Lin.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The meeting room ___ every morning.",
+      "options": [
+        "is cleaned",
+        "cleans",
+        "cleaning",
+        "clean"
+      ],
+      "correctIndex": 0,
+      "explanation": "房間不會自己打掃，是被打掃的，用 be + p.p.。cleans、clean 變成房間去打掃別人；cleaning 前面少了 be。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This letter was ___ by Mr. Wang.",
+      "options": [
+        "write",
+        "wrote",
+        "written",
+        "writing"
+      ],
+      "correctIndex": 2,
+      "explanation": "信是被寫的，後面又有 by，用 was + p.p.，write 的 p.p. 是 written。wrote 是過去式、write 是原形，不能接在 was 後面；was writing 變成信在寫東西。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The company ___ a new store last month.",
+      "options": [
+        "was opened",
+        "opened",
+        "opening",
+        "is opened"
+      ],
+      "correctIndex": 1,
+      "explanation": "公司是開店的人，空格後面又直接有名詞 a new store，用主動 opened。was opened、is opened 是公司被打開；opening 前面少了 be。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The report must ___ by Friday.",
+      "options": [
+        "finish",
+        "finished",
+        "be finishing",
+        "be finished"
+      ],
+      "correctIndex": 3,
+      "explanation": "報告是被完成的，must 後面用原形 be，再加 p.p.。這裡 by Friday 是「星期五以前」。finish、be finishing 變成報告自己做事；must 後面不能接 finished。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "These cars ___ in Japan in 2020.",
+      "options": [
+        "made",
+        "were made",
+        "was made",
+        "make"
+      ],
+      "correctIndex": 1,
+      "explanation": "車子是被製造的，用 be + p.p.；cars 複數、in 2020 是過去，be 用 were。was 配單數；made、make 變成車子自己製造東西。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Your order has ___ sent to your home address.",
+      "options": [
+        "be",
+        "being",
+        "been",
+        "was"
+      ],
+      "correctIndex": 2,
+      "explanation": "訂單是被寄出的；前面有 has，be 要變成 p.p. 的 been：has been sent。has 後面不能接 be、being、was。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "English ___ in many countries today. (speak)",
+      "answers": [
+        "is spoken"
+      ],
+      "explanation": "英文是被人說的，用 be + p.p.；English 單數、today 是現在，be 用 is；speak 的 p.p. 是 spoken。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "My bike ___ by someone last night. (steal)",
+      "answers": [
+        "was stolen",
+        "got stolen"
+      ],
+      "explanation": "腳踏車是被偷的，後面有 by；last night 是過去，用 was + p.p.，steal 的 p.p. 是 stolen。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The windows ___ once a month.",
+      "options": [
+        "wash",
+        "are washed",
+        "are washing",
+        "washes"
+      ],
+      "correctIndex": 1,
+      "explanation": "窗戶是被洗的，用 be + p.p.。wash、washes、are washing 都變成窗戶自己去洗東西，後面也沒有被洗的名詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The email was ___ to all employees yesterday.",
+      "options": [
+        "send",
+        "sending",
+        "sent",
+        "sends"
+      ],
+      "correctIndex": 2,
+      "explanation": "email 是被寄出的，用 was + p.p.，send 的 p.p. 是 sent。was sending 變成 email 在寄東西；was 後面不能接 send、sends。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Mr. Wu ___ the meeting to next Tuesday.",
+      "options": [
+        "moved",
+        "was moved",
+        "moving",
+        "is moved"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mr. Wu 是改時間的人，空格後面直接有名詞 the meeting，用主動 moved。was moved、is moved 是他被搬走；moving 前面少了 be。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The new bridge will ___ next year.",
+      "options": [
+        "build",
+        "built",
+        "be building",
+        "be built"
+      ],
+      "correctIndex": 3,
+      "explanation": "橋是被蓋的，will 後面用原形 be，再加 p.p. built。build、be building 變成橋自己蓋東西；will 後面不能接 built。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The accident ___ in front of our office last night.",
+      "options": [
+        "was happened",
+        "happened",
+        "is happened",
+        "happening"
+      ],
+      "correctIndex": 1,
+      "explanation": "happen（發生）沒有「被發生」，永遠用主動；last night 用過去式 happened。was happened、is happened 是常見的錯；happening 前面少了 be。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The road is ___ fixed now, so we must take another way.",
+      "options": [
+        "be",
+        "been",
+        "being",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "路「現在正在被修」：is + being + p.p.。is 後面不能接 be、is；been 要跟在 have / has 後面。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "This school ___ in 1990. (build)",
+      "answers": [
+        "was built"
+      ],
+      "explanation": "學校是被蓋的，in 1990 是過去，用 was + p.p.；build 的 p.p. 是 built。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Today, most phones ___ in Asia. (make)",
+      "answers": [
+        "are made",
+        "are being made"
+      ],
+      "explanation": "手機是被製造的，用 be + p.p.；phones 複數、today 是現在，be 用 are；make 的 p.p. 是 made。"
+    }
+  ]
+}

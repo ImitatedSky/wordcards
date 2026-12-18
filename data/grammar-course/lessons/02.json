@@ -1,0 +1,225 @@
+{
+  "id": "02",
+  "unit": "A",
+  "title": "be 動詞和一般動詞不能並用",
+  "rule": "be 和動詞原形不能疊在一起，二選一。",
+  "steps": [
+    "句子有一般動詞（like、go）：不加 be",
+    "沒有動詞，只有形容詞或名詞：加 be",
+    "be 後面接動詞只有兩種：V-ing、p.p."
+  ],
+  "good": "I agree with you.",
+  "bad": "I am agree with you.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I ___ with you.",
+      "options": [
+        "agree",
+        "am agree",
+        "be agree",
+        "agreeing"
+      ],
+      "correctIndex": 0,
+      "explanation": "agree 本身就是動詞，前面不用再加 am。am agree、be agree 是 be 和動詞疊在一起；agreeing 單獨放不算動詞。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "My mother ___ very busy today.",
+      "options": [
+        "does",
+        "is",
+        "be",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "busy 是形容詞，句子裡沒有動詞，要加 be，主詞 my mother 用 is。does、has 後面不能接 busy；be 是原形。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "She ___ coffee every morning.",
+      "options": [
+        "is drink",
+        "drinking",
+        "drinks",
+        "are drink"
+      ],
+      "correctIndex": 2,
+      "explanation": "drink 是一般動詞，直接用，she 是單數加 s。is drink、are drink 是 be 和原形疊在一起；drinking 單獨不算動詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "He ___ TV right now.",
+      "options": [
+        "watch",
+        "is watch",
+        "is watching",
+        "watching"
+      ],
+      "correctIndex": 2,
+      "explanation": "right now 是正在做，用 be + V-ing。is watch 是 be 加原形，不行；watch 不是正在做，也少了 s；watching 少了 be。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Tom ___ from Japan. He lives in Tokyo.",
+      "options": [
+        "is come",
+        "is comes",
+        "coming",
+        "comes"
+      ],
+      "correctIndex": 3,
+      "explanation": "come 是一般動詞，直接加 s 就好。is come、is comes 是 be 和動詞疊在一起；coming 單獨放不算動詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This bag ___ to my sister.",
+      "options": [
+        "is belong",
+        "belongs",
+        "is belongs",
+        "belonging"
+      ],
+      "correctIndex": 1,
+      "explanation": "belong 是一般動詞，直接加 s。is belong、is belongs 都是 be 和動詞疊在一起；belonging 單獨放不算動詞。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "I ___ what you mean now. (understand)",
+      "answers": [
+        "understand"
+      ],
+      "explanation": "understand 是一般動詞，前面不加 am。懂不懂是一種狀態，也不寫 am understanding。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Look! The baby ___ at you. (smile)",
+      "answers": [
+        "is smiling",
+        "'s smiling",
+        "’s smiling"
+      ],
+      "explanation": "Look! 表示正在發生，用 be + V-ing，主詞 the baby 配 is。is smile 是 be 加原形，不行；只寫 smiles 不是「正在」。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We ___ late for the meeting yesterday.",
+      "options": [
+        "did",
+        "were",
+        "be",
+        "had"
+      ],
+      "correctIndex": 1,
+      "explanation": "late 是形容詞，句子沒有動詞，要加 be；yesterday 加上主詞 we 用 were。did、had 後面不能接 late；be 是原形。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I ___ understand this question.",
+      "options": [
+        "don't",
+        "am not",
+        "not",
+        "isn't"
+      ],
+      "correctIndex": 0,
+      "explanation": "understand 是一般動詞，否定用 don't。am not、isn't 是 be，不能和 understand 疊在一起；not 不能單獨用。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "My brother ___ basketball every Saturday.",
+      "options": [
+        "is play",
+        "playing",
+        "are play",
+        "plays"
+      ],
+      "correctIndex": 3,
+      "explanation": "play 是一般動詞，直接用，my brother 是單數加 s。is play、are play 是 be 加原形；playing 單獨不算動詞。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The children ___ in the garden now.",
+      "options": [
+        "are playing",
+        "are play",
+        "playing",
+        "be play"
+      ],
+      "correctIndex": 0,
+      "explanation": "now 是正在做，用 be + V-ing。are play、be play 是 be 加原形，不行；playing 前面少了 be。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "This soup ___ good.",
+      "options": [
+        "is taste",
+        "is tastes",
+        "tasting",
+        "tastes"
+      ],
+      "correctIndex": 3,
+      "explanation": "taste 是一般動詞，直接加 s。is taste、is tastes 是 be 和動詞疊在一起；tasting 單獨放不算動詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "She ___ a new job in Taipei.",
+      "options": [
+        "is have",
+        "is has",
+        "has",
+        "having"
+      ],
+      "correctIndex": 2,
+      "explanation": "have 是一般動詞，she 配 has，前面不加 is。is have、is has 是 be 和動詞疊在一起；having 單獨不算動詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "She ___ a glass of water now. (want)",
+      "answers": [
+        "wants"
+      ],
+      "explanation": "want 是一般動詞，直接用，she 是單數加 s。想要是一種狀態，不寫 is wanting，更不能寫 is want。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Listen! The baby ___ in the next room. (cry)",
+      "answers": [
+        "is crying"
+      ],
+      "explanation": "Listen! 表示現在正在哭，用 be + V-ing，主詞 the baby 配 is。is cry 是 be 加原形，不行。"
+    }
+  ]
+}

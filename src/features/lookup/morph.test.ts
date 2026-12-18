@@ -9,7 +9,7 @@ const parts = (w: string) => split(w, index).map((p) => `${p.part}:${p.type}`).j
 
 describe('split', () => {
   it.each([
-    ['benevolent', 'bene:prefix vol:root ent:suffix'],
+    ['benevolent', 'bene:root vol:root ent:suffix'],
     ['philanthropy', 'phil:root anthrop:root y:suffix'],
     ['transportation', 'trans:prefix port:root ation:suffix'],
     ['incredible', 'in:prefix cred:root ible:suffix'],

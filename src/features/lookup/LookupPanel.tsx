@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { Check, Plus, Volume2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -9,7 +9,9 @@ import { newCard } from '@/features/vocab/factories'
 import { headwordOf } from '@/utils/headword'
 import { canSpeak, speakWord } from '@/utils/speech'
 import { cardFields, lookupAll, type LookupResult } from './fill'
+import type { Piece } from './morph'
 import { WordSearch } from './WordSearch'
+import { RootsCatalog } from './RootsCatalog'
 
 const PIECE_STYLE = {
   prefix: 'bg-chart-1 text-chart-foreground',
@@ -30,9 +32,37 @@ export function LookupPanel() {
 
   return (
     <div className="space-y-5">
-      <WordSearch key={q} initial={q} autoFocus={!q} onGo={go} />
-      {q && <WordView key={q} q={q} onGo={go} />}
+      <WordSearch key={`search-${q}`} initial={q} autoFocus={!q} onGo={go} />
+      {q ? <WordView key={`word-${q}`} q={q} onGo={go} /> : (
+        // 兩個搜尋框疊在一起會分不清，用標題把圖鑑隔開
+        <div className="space-y-3 pt-2">
+          <h2 className="text-xl font-bold">字根字首字尾</h2>
+          <RootsCatalog />
+        </div>
+      )}
     </div>
+  )
+}
+
+const PIECE_TAB = { prefix: 'prefixes', root: 'roots', suffix: 'suffixes' } as const
+
+/** 字首、字根、字尾的色塊點了開圖鑑裡的那一筆；連接字母沒有東西可看，只是色塊。 */
+function PieceBlock({ piece: p }: { piece: Piece }) {
+  const className = cn('flex min-h-11 flex-col rounded-xl px-3 py-2', PIECE_STYLE[p.type])
+  const body = (
+    <>
+      <span className="text-2xl font-bold leading-tight">{p.part}</span>
+      <span className="text-sm">{p.meaning || ' '}</span>
+    </>
+  )
+  if (p.type === 'link') return <div className={className}>{body}</div>
+  return (
+    <Link
+      to={`/lookup/roots?tab=${PIECE_TAB[p.type]}&f=${p.part}`}
+      className={cn(className, 'outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background')}
+    >
+      {body}
+    </Link>
   )
 }
 
@@ -122,10 +152,7 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
           <section aria-label="字根拆解" className="space-y-2">
             <div className="flex flex-wrap gap-1.5">
               {result.pieces.map((p, i) => (
-                <div key={i} className={cn('flex flex-col rounded-xl px-3 py-2', PIECE_STYLE[p.type])}>
-                  <span className="text-2xl font-bold leading-tight">{p.part}</span>
-                  <span className="text-sm">{p.meaning || ' '}</span>
-                </div>
+                <PieceBlock key={i} piece={p} />
               ))}
             </div>
           </section>

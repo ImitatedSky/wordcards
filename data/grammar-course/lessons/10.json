@@ -1,0 +1,225 @@
+{
+  "id": "10",
+  "unit": "C",
+  "title": "看時間詞選時態",
+  "rule": "先找時間詞，時間詞通常決定時態。",
+  "steps": [
+    "yesterday、ago、last week：過去式",
+    "tomorrow、next week：will + 原形",
+    "every day：現在式；now：be + V-ing"
+  ],
+  "good": "I called him yesterday.",
+  "bad": "I call him yesterday.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Mr. Lin ___ the report to the manager yesterday.",
+      "options": [
+        "sends",
+        "sent",
+        "will send",
+        "is sending"
+      ],
+      "correctIndex": 1,
+      "explanation": "yesterday 是過去，用過去式 sent。sends 是平常的習慣；will send 是未來；is sending 是現在正在做。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We ___ the new office next week.",
+      "options": [
+        "visited",
+        "visits",
+        "will visit",
+        "visiting"
+      ],
+      "correctIndex": 2,
+      "explanation": "next week 是未來，用 will + 原形。visited 是過去；we 不能配 visits；visiting 前面少了 be。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Our boss ___ lunch at his desk every day, but today he is out.",
+      "options": [
+        "eats",
+        "ate",
+        "will eat",
+        "eating"
+      ],
+      "correctIndex": 0,
+      "explanation": "every day 是習慣，用現在式，boss 單數加 s。後面 today he is 是現在，所以不是 ate；will eat 是未來；eating 前面少了 be。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Ms. Chen can't answer the phone because she ___ with a customer right now.",
+      "options": [
+        "talks",
+        "talked",
+        "is talking",
+        "will talk"
+      ],
+      "correctIndex": 2,
+      "explanation": "right now 是此刻正在做，用 be + V-ing。talks 是平常的習慣；talked 是過去；will talk 是未來。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The company ___ its first store ten years ago.",
+      "options": [
+        "opened",
+        "opens",
+        "has opened",
+        "will open"
+      ],
+      "correctIndex": 0,
+      "explanation": "ago 是過去，用過去式。has opened 不能和 ago 一起用（第 11 課）；opens 是現在；will open 是未來。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I ___ dinner when the phone rang.",
+      "options": [
+        "am cooking",
+        "will cook",
+        "cook",
+        "was cooking"
+      ],
+      "correctIndex": 3,
+      "explanation": "沒有時間詞就看另一個動詞：rang 是過去式，所以這句也是過去。電話響的時候正在煮，用 was cooking。其他三個都不是過去。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "They ___ to Japan last summer. (go)",
+      "answers": [
+        "went"
+      ],
+      "explanation": "last summer 是過去，用過去式；go 的過去式是 went。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Look! It ___ outside right now. (rain)",
+      "answers": [
+        "is raining",
+        "'s raining"
+      ],
+      "explanation": "right now 是此刻正在發生，用 be + V-ing；主詞 it 配 is。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The new manager ___ work next Monday.",
+      "options": [
+        "started",
+        "has started",
+        "will start",
+        "starting"
+      ],
+      "correctIndex": 2,
+      "explanation": "next Monday 是未來，用 will + 原形。started 是過去；has started 是已經開始了；starting 前面少了 be。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We ___ this machine two years ago.",
+      "options": [
+        "buy",
+        "bought",
+        "will buy",
+        "are buying"
+      ],
+      "correctIndex": 1,
+      "explanation": "ago 是過去，用過去式 bought。buy 是現在；will buy 是未來；are buying 是現在正在買。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The workers ___ the road in front of our office at the moment.",
+      "options": [
+        "are fixing",
+        "fix",
+        "fixed",
+        "will fix"
+      ],
+      "correctIndex": 0,
+      "explanation": "at the moment 就是 now，用 be + V-ing。fix 是平常的習慣；fixed 是過去；will fix 是未來。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Our office usually ___ at six, but today it is still open.",
+      "options": [
+        "closes",
+        "closed",
+        "will close",
+        "closing"
+      ],
+      "correctIndex": 0,
+      "explanation": "usually 和 every day 一樣是習慣，用現在式，office 單數加 s。後面 today it is 是現在，所以不是 closed；will close 是未來；closing 前面少了 be。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "When I got home, my children ___ TV.",
+      "options": [
+        "are watching",
+        "watch",
+        "were watching",
+        "will watch"
+      ],
+      "correctIndex": 2,
+      "explanation": "看另一個動詞：got 是過去式，所以這句也是過去。到家的時候正在看，用 were watching。其他三個都不是過去。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Our team ___ three new customers last month.",
+      "options": [
+        "finds",
+        "will find",
+        "has found",
+        "found"
+      ],
+      "correctIndex": 3,
+      "explanation": "last month 是過去，用過去式 found。finds 是現在；will find 是未來；has found 不能和 last month 一起用。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "She ___ her keys on the bus yesterday. (lose)",
+      "answers": [
+        "lost"
+      ],
+      "explanation": "yesterday 是過去，用過去式；lose 的過去式是 lost。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Be quiet. The students ___ a test now. (take)",
+      "answers": [
+        "are taking",
+        "'re taking"
+      ],
+      "explanation": "now 是此刻正在做，用 be + V-ing；students 複數，be 用 are。"
+    }
+  ]
+}

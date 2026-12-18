@@ -1,0 +1,223 @@
+{
+  "id": "28",
+  "unit": "F",
+  "title": "many / much / each / every",
+  "rule": "看名詞：有 s 用 many，不能數用 much。",
+  "steps": [
+    "名詞是複數（多半有 s）：many / few",
+    "沒加 s、不能數：much / little",
+    "each / every 接單數名詞和單數動詞"
+  ],
+  "good": "We do not have much time.",
+  "bad": "We do not have many time.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "How ___ books do you have?",
+      "options": [
+        "much",
+        "many",
+        "every",
+        "each"
+      ],
+      "correctIndex": 1,
+      "explanation": "books 有加 s，可以數，用 many。much 配不能數的；every、each 後面要接單數名詞。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We don't have ___ time.",
+      "options": [
+        "many",
+        "few",
+        "much",
+        "every"
+      ],
+      "correctIndex": 2,
+      "explanation": "time 沒有 s，不能數，用 much。many、few 配有加 s 的名詞；every 後面要接可以數的單數名詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ student in the class has a desk.",
+      "options": [
+        "Every",
+        "Many",
+        "All",
+        "Few"
+      ],
+      "correctIndex": 0,
+      "explanation": "student 是單數，動詞也是單數的 has，用 Every。Many、All、Few 後面都要接複數 students。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I need some ___ about the trip.",
+      "options": [
+        "informations",
+        "an information",
+        "information",
+        "many information"
+      ],
+      "correctIndex": 2,
+      "explanation": "information 不能數，不加 s，前面也不能放 an。many 是配可以數的名詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "She gave me ___ good advice.",
+      "options": [
+        "many",
+        "a few",
+        "a",
+        "some"
+      ],
+      "correctIndex": 3,
+      "explanation": "advice 不能數，用 some。many、a few 配可以數的複數；不能數的名詞前面不放 a。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Each of the rooms ___ a window.",
+      "options": [
+        "have",
+        "having",
+        "are",
+        "has"
+      ],
+      "correctIndex": 3,
+      "explanation": "each of the rooms 看的是 each，算單數，動詞用 has。have、are 是複數的寫法，而且 are 意思不通；having 不是動詞。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "There isn't ___ milk in the bottle. (many / much)",
+      "answers": [
+        "much"
+      ],
+      "explanation": "milk 不能數，沒有 s，用 much。many 是配有加 s、可以數的名詞。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Each ___ has a number. (ticket / tickets)",
+      "answers": [
+        "ticket"
+      ],
+      "explanation": "each 後面接單數名詞，後面的動詞 has 也是單數，所以寫 ticket。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "There are too ___ cars on this road.",
+      "options": [
+        "much",
+        "many",
+        "every",
+        "little"
+      ],
+      "correctIndex": 1,
+      "explanation": "cars 有加 s，可以數，用 many。much、little 配不能數的；every 要接單數名詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "How ___ money do you need?",
+      "options": [
+        "many",
+        "few",
+        "each",
+        "much"
+      ],
+      "correctIndex": 3,
+      "explanation": "money 不能數，沒有 s，用 much。many、few 配可以數的複數；each 不放在 How 後面問數量。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The teacher gave ___ student a pencil.",
+      "options": [
+        "all",
+        "many",
+        "each",
+        "few"
+      ],
+      "correctIndex": 2,
+      "explanation": "student 是單數，用 each（每一個）。all、many、few 後面都要接複數 students。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The school bought new ___ for the gym.",
+      "options": [
+        "equipment",
+        "equipments",
+        "an equipment",
+        "many equipment"
+      ],
+      "correctIndex": 0,
+      "explanation": "equipment 不能數，不加 s，前面不放 an，也不能用 many。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "He has only ___ friends in this city.",
+      "options": [
+        "a little",
+        "much",
+        "a few",
+        "every"
+      ],
+      "correctIndex": 2,
+      "explanation": "friends 有加 s，可以數，用 a few。a little、much 配不能數的；every 要接單數名詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Every room in this hotel ___ a nice view.",
+      "options": [
+        "have",
+        "has",
+        "were",
+        "having"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every room 算單數，動詞用 has。have、were 是複數的寫法；having 不是動詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Can you give me some ___? (advice / advices)",
+      "answers": [
+        "advice"
+      ],
+      "explanation": "advice 不能數，永遠不加 s。要說「一個建議」是 a piece of advice。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "We didn't get ___ homework today. (many / much)",
+      "answers": [
+        "much"
+      ],
+      "explanation": "homework 不能數，沒有 s，用 much。many 是配可以數的複數。"
+    }
+  ]
+}

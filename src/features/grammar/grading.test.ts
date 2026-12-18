@@ -66,3 +66,11 @@ describe('gradeAnswer — fill in blank (case-sensitive)', () => {
     expect(gradeAnswer(fib, { kind: 'fib', text: 'PARIS' })).toBe('incorrect')
   })
 })
+
+describe('gradeAnswer — 手機鍵盤的輸入', () => {
+  const fib = newFibQuestion({ prompt: 'p', answers: ["doesn't like"] })
+
+  it('彎的撇號和多打的空白照樣算對', () => {
+    expect(gradeAnswer(fib, { kind: 'fib', text: ' doesn\u2019t  like ' })).toBe('correct')
+  })
+})

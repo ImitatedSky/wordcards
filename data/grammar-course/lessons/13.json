@@ -1,0 +1,223 @@
+{
+  "id": "13",
+  "unit": "C",
+  "title": "助動詞後面用原形",
+  "rule": "can、will、must、should 後面用原形",
+  "steps": [
+    "空格前面有 can、will、must、should",
+    "後面用原形：不加 s、ed、ing，也不加 to",
+    "中間夾 not、also、always 也照樣用原形"
+  ],
+  "good": "She can speak three languages.",
+  "bad": "She can speaks three languages.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Mr. Wu can ___ the machine by himself.",
+      "options": [
+        "fix",
+        "fixes",
+        "fixed",
+        "fixing"
+      ],
+      "correctIndex": 0,
+      "explanation": "can 後面用原形 fix。主詞是單數也不加 s；can 後面不能接過去式 fixed 或 fixing。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The new store will ___ next Friday.",
+      "options": [
+        "opens",
+        "open",
+        "opened",
+        "opening"
+      ],
+      "correctIndex": 1,
+      "explanation": "will 後面用原形 open。opens 多了 s；opened 是過去式；will opening 中間少了 be。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "All visitors must ___ their names at the front desk.",
+      "options": [
+        "to write",
+        "writing",
+        "write",
+        "wrote"
+      ],
+      "correctIndex": 2,
+      "explanation": "must 後面直接接原形 write，不加 to。writing、wrote 都不是原形。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "You should not ___ your phone during the meeting.",
+      "options": [
+        "used",
+        "to use",
+        "using",
+        "use"
+      ],
+      "correctIndex": 3,
+      "explanation": "should 和動詞中間夾了 not，後面照樣用原形 use。不加 to，也不能用 used、using。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We will probably ___ the project by June.",
+      "options": [
+        "finishing",
+        "finish",
+        "finishes",
+        "finished"
+      ],
+      "correctIndex": 1,
+      "explanation": "will 和動詞中間夾了 probably（大概），後面還是原形 finish。finishes、finished、finishing 都不是原形。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This card can ___ used in any of our stores.",
+      "options": [
+        "is",
+        "was",
+        "be",
+        "been"
+      ],
+      "correctIndex": 2,
+      "explanation": "can 後面用原形，is / was 的原形就是 be：can be used。been 要跟在 have 後面。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "He may ___ late tomorrow. (be)",
+      "answers": [
+        "be"
+      ],
+      "explanation": "may 後面用原形 be，不寫 is，也不用再加 will。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Tom could not ___ his keys yesterday. (find)",
+      "answers": [
+        "find"
+      ],
+      "explanation": "could 已經表示過去了，後面的動詞還是原形 find，不能寫 found。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "You should ___ this form before you sign it.",
+      "options": [
+        "reads",
+        "read",
+        "to read",
+        "reading"
+      ],
+      "correctIndex": 1,
+      "explanation": "should 後面用原形 read。reads 多了 s；不加 to；reading 不是原形。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Employees may not ___ in this area.",
+      "options": [
+        "smoke",
+        "smokes",
+        "smoked",
+        "smoking"
+      ],
+      "correctIndex": 0,
+      "explanation": "may 和動詞中間夾了 not，後面照樣用原形 smoke。smokes、smoked、smoking 都不是原形。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I am sorry, but I cannot ___ the meeting tomorrow.",
+      "options": [
+        "attending",
+        "attended",
+        "attends",
+        "attend"
+      ],
+      "correctIndex": 3,
+      "explanation": "cannot 就是 can 加 not，後面照樣用原形 attend。attending、attended、attends 都不是原形。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Our team will soon ___ to a new office.",
+      "options": [
+        "moves",
+        "moved",
+        "move",
+        "moving"
+      ],
+      "correctIndex": 2,
+      "explanation": "will 和動詞中間夾了 soon，後面還是原形 move。moves、moved、moving 都不是原形。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Your phone must ___ turned off during the test.",
+      "options": [
+        "be",
+        "is",
+        "are",
+        "being"
+      ],
+      "correctIndex": 0,
+      "explanation": "must 後面用原形，is / are 的原形是 be：must be turned off。being 不是原形。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Would you ___ me the report by noon?",
+      "options": [
+        "sending",
+        "send",
+        "sent",
+        "to send"
+      ],
+      "correctIndex": 1,
+      "explanation": "問句裡 would 搬到主詞前面，動詞還是原形 send。不加 to；sending、sent 都不是原形。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "When I was a child, I could ___ very fast. (run)",
+      "answers": [
+        "run"
+      ],
+      "explanation": "could 已經表示過去，後面的動詞用原形 run，不能寫 ran。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "It may ___ this afternoon, so take an umbrella. (rain)",
+      "answers": [
+        "rain"
+      ],
+      "explanation": "may 後面用原形 rain。主詞 it 是單數也不加 s。"
+    }
+  ]
+}

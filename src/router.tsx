@@ -3,11 +3,15 @@ import App from './App'
 import { HomePage } from './pages/HomePage'
 import { VocabPage } from './pages/VocabPage'
 import { LookupPage } from './pages/LookupPage'
+import { RootsPage } from './pages/RootsPage'
 import { DeckPage } from './pages/DeckPage'
 import { PracticePage } from './pages/PracticePage'
 import { GrammarPage } from './pages/GrammarPage'
 import { QuizPage } from './pages/QuizPage'
 import { QuizSessionPage } from './pages/QuizSessionPage'
+import { CourseLessonPage } from './pages/CourseLessonPage'
+import { CoursePracticePage } from './pages/CoursePracticePage'
+import { CourseReviewPage } from './pages/CourseReviewPage'
 import { SettingsPage } from './pages/SettingsPage'
 import { NotificationsPage } from './pages/NotificationsPage'
 import { NotFoundPage } from './pages/NotFoundPage'
@@ -24,10 +28,14 @@ export const router = createBrowserRouter(
     children: [
       { index: true, element: <HomePage /> },
       { path: 'lookup', element: <LookupPage /> },
+      { path: 'lookup/roots', element: <RootsPage /> },
       { path: 'vocab', element: <VocabPage /> },
       { path: 'vocab/:id', element: <DeckPage /> },
       { path: 'vocab/:id/practice', element: <PracticePage /> },
       { path: 'grammar', element: <GrammarPage /> },
+      { path: 'grammar/course/review', element: <CourseReviewPage /> },
+      { path: 'grammar/course/:lessonId', element: <CourseLessonPage /> },
+      { path: 'grammar/course/:lessonId/practice', element: <CoursePracticePage /> },
       { path: 'grammar/:id', element: <QuizPage /> },
       { path: 'grammar/:id/quiz', element: <QuizSessionPage /> },
       { path: 'settings', element: <SettingsPage /> },
