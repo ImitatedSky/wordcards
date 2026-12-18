@@ -1,0 +1,3475 @@
+{
+ "prefixes": [
+  {
+   "form": "a",
+   "variants": [
+    "an"
+   ],
+   "meaning_zh": "無、不",
+   "meaning_en": "not, without",
+   "origin": "Greek",
+   "examples": [
+    "atypical",
+    "amoral",
+    "anarchy"
+   ]
+  },
+  {
+   "form": "a",
+   "variants": [],
+   "meaning_zh": "在…上、處於",
+   "meaning_en": "on, in a state of",
+   "origin": "Old English",
+   "examples": [
+    "asleep",
+    "aboard",
+    "ashore"
+   ]
+  },
+  {
+   "form": "ab",
+   "variants": [
+    "abs",
+    "a"
+   ],
+   "meaning_zh": "離開",
+   "meaning_en": "away from",
+   "origin": "Latin",
+   "examples": [
+    "abnormal",
+    "absent",
+    "abstract",
+    "avert"
+   ]
+  },
+  {
+   "form": "ad",
+   "variants": [
+    "ac",
+    "af",
+    "ag",
+    "al",
+    "an",
+    "ap",
+    "ar",
+    "as",
+    "at",
+    "a"
+   ],
+   "meaning_zh": "朝向、加強",
+   "meaning_en": "to, toward",
+   "origin": "Latin",
+   "examples": [
+    "adhere",
+    "accept",
+    "affix",
+    "aggress",
+    "allude",
+    "annex",
+    "appear",
+    "arrive",
+    "assist",
+    "attract"
+   ]
+  },
+  {
+   "form": "ambi",
+   "variants": [
+    "amb"
+   ],
+   "meaning_zh": "兩邊、雙",
+   "meaning_en": "both, around",
+   "origin": "Latin",
+   "examples": [
+    "ambiguous",
+    "ambidextrous",
+    "ambition"
+   ]
+  },
+  {
+   "form": "amphi",
+   "variants": [],
+   "meaning_zh": "兩側、周圍",
+   "meaning_en": "both, around",
+   "origin": "Greek",
+   "examples": [
+    "amphibian",
+    "amphitheater"
+   ]
+  },
+  {
+   "form": "ana",
+   "variants": [
+    "an"
+   ],
+   "meaning_zh": "向上、再、反",
+   "meaning_en": "up, again, back",
+   "origin": "Greek",
+   "examples": [
+    "analyze",
+    "anatomy",
+    "anachronism"
+   ]
+  },
+  {
+   "form": "ante",
+   "variants": [],
+   "meaning_zh": "之前",
+   "meaning_en": "before",
+   "origin": "Latin",
+   "examples": [
+    "antecedent",
+    "anteroom",
+    "antedate"
+   ]
+  },
+  {
+   "form": "anti",
+   "variants": [
+    "ant"
+   ],
+   "meaning_zh": "反對",
+   "meaning_en": "against",
+   "origin": "Greek",
+   "examples": [
+    "antibody",
+    "antisocial",
+    "antarctic"
+   ]
+  },
+  {
+   "form": "apo",
+   "variants": [
+    "ap"
+   ],
+   "meaning_zh": "離開",
+   "meaning_en": "away from",
+   "origin": "Greek",
+   "examples": [
+    "apology",
+    "apostle",
+    "apogee"
+   ]
+  },
+  {
+   "form": "arch",
+   "variants": [
+    "archi"
+   ],
+   "meaning_zh": "首要、統治",
+   "meaning_en": "chief, ruling",
+   "origin": "Greek",
+   "examples": [
+    "archbishop",
+    "archenemy",
+    "architect"
+   ]
+  },
+  {
+   "form": "auto",
+   "variants": [
+    "aut"
+   ],
+   "meaning_zh": "自己",
+   "meaning_en": "self",
+   "origin": "Greek",
+   "examples": [
+    "automatic",
+    "autobiography",
+    "autonomy"
+   ]
+  },
+  {
+   "form": "be",
+   "variants": [],
+   "meaning_zh": "使成為、加強",
+   "meaning_en": "make, thoroughly",
+   "origin": "Old English",
+   "examples": [
+    "befriend",
+    "belittle",
+    "bewitch"
+   ]
+  },
+  {
+   "form": "bene",
+   "variants": [
+    "bon"
+   ],
+   "meaning_zh": "好",
+   "meaning_en": "good, well",
+   "origin": "Latin",
+   "examples": [
+    "benefit",
+    "benevolent",
+    "bonus"
+   ]
+  },
+  {
+   "form": "bi",
+   "variants": [
+    "bin",
+    "bis"
+   ],
+   "meaning_zh": "二",
+   "meaning_en": "two",
+   "origin": "Latin",
+   "examples": [
+    "bicycle",
+    "binary",
+    "biscuit"
+   ]
+  },
+  {
+   "form": "bio",
+   "variants": [],
+   "meaning_zh": "生命",
+   "meaning_en": "life",
+   "origin": "Greek",
+   "examples": [
+    "biology",
+    "biography",
+    "biome"
+   ]
+  },
+  {
+   "form": "cata",
+   "variants": [
+    "cat",
+    "cath"
+   ],
+   "meaning_zh": "向下、完全",
+   "meaning_en": "down, completely",
+   "origin": "Greek",
+   "examples": [
+    "catalog",
+    "catastrophe",
+    "cathode"
+   ]
+  },
+  {
+   "form": "centi",
+   "variants": [
+    "cent"
+   ],
+   "meaning_zh": "百、百分之一",
+   "meaning_en": "hundred",
+   "origin": "Latin",
+   "examples": [
+    "centimeter",
+    "century",
+    "centipede"
+   ]
+  },
+  {
+   "form": "circum",
+   "variants": [
+    "circ"
+   ],
+   "meaning_zh": "環繞",
+   "meaning_en": "around",
+   "origin": "Latin",
+   "examples": [
+    "circumference",
+    "circumvent",
+    "circuit"
+   ]
+  },
+  {
+   "form": "cis",
+   "variants": [],
+   "meaning_zh": "在此側",
+   "meaning_en": "on this side",
+   "origin": "Latin",
+   "examples": [
+    "cisgender",
+    "cisalpine"
+   ]
+  },
+  {
+   "form": "co",
+   "variants": [
+    "com",
+    "con",
+    "col",
+    "cor",
+    "cog"
+   ],
+   "meaning_zh": "共同、一起",
+   "meaning_en": "together, with",
+   "origin": "Latin",
+   "examples": [
+    "cooperate",
+    "combine",
+    "connect",
+    "collect",
+    "correct",
+    "cognate"
+   ]
+  },
+  {
+   "form": "contra",
+   "variants": [
+    "contro",
+    "counter"
+   ],
+   "meaning_zh": "反對、相對",
+   "meaning_en": "against, opposite",
+   "origin": "Latin",
+   "examples": [
+    "contradict",
+    "controversy",
+    "counteract"
+   ]
+  },
+  {
+   "form": "de",
+   "variants": [],
+   "meaning_zh": "向下、去除、相反",
+   "meaning_en": "down, away, reverse",
+   "origin": "Latin",
+   "examples": [
+    "descend",
+    "defrost",
+    "decode"
+   ]
+  },
+  {
+   "form": "deca",
+   "variants": [
+    "dec",
+    "deka"
+   ],
+   "meaning_zh": "十",
+   "meaning_en": "ten",
+   "origin": "Greek",
+   "examples": [
+    "decade",
+    "decathlon",
+    "decagon"
+   ]
+  },
+  {
+   "form": "deci",
+   "variants": [],
+   "meaning_zh": "十分之一",
+   "meaning_en": "tenth",
+   "origin": "Latin",
+   "examples": [
+    "decimal",
+    "decimeter"
+   ]
+  },
+  {
+   "form": "demi",
+   "variants": [],
+   "meaning_zh": "半",
+   "meaning_en": "half",
+   "origin": "French",
+   "examples": [
+    "demigod",
+    "demitasse"
+   ]
+  },
+  {
+   "form": "di",
+   "variants": [
+    "dis"
+   ],
+   "meaning_zh": "二、雙",
+   "meaning_en": "two, double",
+   "origin": "Greek",
+   "examples": [
+    "dioxide",
+    "dilemma",
+    "diphthong"
+   ]
+  },
+  {
+   "form": "dia",
+   "variants": [
+    "di"
+   ],
+   "meaning_zh": "穿過、之間",
+   "meaning_en": "through, across",
+   "origin": "Greek",
+   "examples": [
+    "diagonal",
+    "dialogue",
+    "diameter"
+   ]
+  },
+  {
+   "form": "dis",
+   "variants": [
+    "di",
+    "dif"
+   ],
+   "meaning_zh": "不、分開、相反",
+   "meaning_en": "not, apart, opposite",
+   "origin": "Latin",
+   "examples": [
+    "disagree",
+    "divide",
+    "differ",
+    "diffuse"
+   ]
+  },
+  {
+   "form": "dys",
+   "variants": [],
+   "meaning_zh": "不良、困難",
+   "meaning_en": "bad, difficult",
+   "origin": "Greek",
+   "examples": [
+    "dysfunction",
+    "dyslexia",
+    "dystopia"
+   ]
+  },
+  {
+   "form": "ec",
+   "variants": [
+    "ex"
+   ],
+   "meaning_zh": "向外",
+   "meaning_en": "out of",
+   "origin": "Greek",
+   "examples": [
+    "eccentric",
+    "ecstasy",
+    "eclipse"
+   ]
+  },
+  {
+   "form": "en",
+   "variants": [
+    "em"
+   ],
+   "meaning_zh": "使…、放入",
+   "meaning_en": "cause to, put into",
+   "origin": "French",
+   "examples": [
+    "enable",
+    "enclose",
+    "empower",
+    "embrace"
+   ]
+  },
+  {
+   "form": "endo",
+   "variants": [
+    "end"
+   ],
+   "meaning_zh": "內部",
+   "meaning_en": "within",
+   "origin": "Greek",
+   "examples": [
+    "endocrine",
+    "endoscope",
+    "endemic"
+   ]
+  },
+  {
+   "form": "epi",
+   "variants": [
+    "ep"
+   ],
+   "meaning_zh": "在上、在外加",
+   "meaning_en": "upon, over",
+   "origin": "Greek",
+   "examples": [
+    "epidemic",
+    "epilogue",
+    "epicenter"
+   ]
+  },
+  {
+   "form": "equi",
+   "variants": [
+    "equ"
+   ],
+   "meaning_zh": "相等",
+   "meaning_en": "equal",
+   "origin": "Latin",
+   "examples": [
+    "equivalent",
+    "equilibrium",
+    "equator"
+   ]
+  },
+  {
+   "form": "eu",
+   "variants": [
+    "ev"
+   ],
+   "meaning_zh": "好、優",
+   "meaning_en": "good, well",
+   "origin": "Greek",
+   "examples": [
+    "euphoria",
+    "eulogy",
+    "evangelist"
+   ]
+  },
+  {
+   "form": "ex",
+   "variants": [
+    "e",
+    "ef",
+    "ec"
+   ],
+   "meaning_zh": "向外、前任",
+   "meaning_en": "out, former",
+   "origin": "Latin",
+   "examples": [
+    "exit",
+    "emit",
+    "effect",
+    "eccentric",
+    "ex-wife"
+   ]
+  },
+  {
+   "form": "exo",
+   "variants": [],
+   "meaning_zh": "外部",
+   "meaning_en": "outside",
+   "origin": "Greek",
+   "examples": [
+    "exotic",
+    "exoskeleton",
+    "exodus"
+   ]
+  },
+  {
+   "form": "extra",
+   "variants": [
+    "extro"
+   ],
+   "meaning_zh": "超出、額外",
+   "meaning_en": "beyond, outside",
+   "origin": "Latin",
+   "examples": [
+    "extraordinary",
+    "extracurricular",
+    "extrovert"
+   ]
+  },
+  {
+   "form": "fore",
+   "variants": [],
+   "meaning_zh": "之前、前面",
+   "meaning_en": "before, front",
+   "origin": "Old English",
+   "examples": [
+    "forecast",
+    "foresee",
+    "forehead"
+   ]
+  },
+  {
+   "form": "geo",
+   "variants": [],
+   "meaning_zh": "地球、土地",
+   "meaning_en": "earth",
+   "origin": "Greek",
+   "examples": [
+    "geography",
+    "geology",
+    "geometry"
+   ]
+  },
+  {
+   "form": "giga",
+   "variants": [],
+   "meaning_zh": "十億、巨大",
+   "meaning_en": "billion, giant",
+   "origin": "Greek",
+   "examples": [
+    "gigabyte",
+    "gigantic"
+   ]
+  },
+  {
+   "form": "hemi",
+   "variants": [],
+   "meaning_zh": "半",
+   "meaning_en": "half",
+   "origin": "Greek",
+   "examples": [
+    "hemisphere",
+    "hemicycle"
+   ]
+  },
+  {
+   "form": "hetero",
+   "variants": [],
+   "meaning_zh": "不同、異",
+   "meaning_en": "different",
+   "origin": "Greek",
+   "examples": [
+    "heterogeneous",
+    "heterosexual"
+   ]
+  },
+  {
+   "form": "hexa",
+   "variants": [
+    "hex"
+   ],
+   "meaning_zh": "六",
+   "meaning_en": "six",
+   "origin": "Greek",
+   "examples": [
+    "hexagon",
+    "hexameter"
+   ]
+  },
+  {
+   "form": "homo",
+   "variants": [
+    "homeo"
+   ],
+   "meaning_zh": "相同",
+   "meaning_en": "same",
+   "origin": "Greek",
+   "examples": [
+    "homogeneous",
+    "homonym",
+    "homeostasis"
+   ]
+  },
+  {
+   "form": "hydro",
+   "variants": [
+    "hydr"
+   ],
+   "meaning_zh": "水",
+   "meaning_en": "water",
+   "origin": "Greek",
+   "examples": [
+    "hydrogen",
+    "hydrant",
+    "dehydrate"
+   ]
+  },
+  {
+   "form": "hyper",
+   "variants": [],
+   "meaning_zh": "超過、過度",
+   "meaning_en": "over, excessive",
+   "origin": "Greek",
+   "examples": [
+    "hyperactive",
+    "hypertension",
+    "hyperbole"
+   ]
+  },
+  {
+   "form": "hypo",
+   "variants": [
+    "hyp"
+   ],
+   "meaning_zh": "下、不足",
+   "meaning_en": "under, below",
+   "origin": "Greek",
+   "examples": [
+    "hypothesis",
+    "hypodermic",
+    "hypothermia"
+   ]
+  },
+  {
+   "form": "il",
+   "variants": [],
+   "meaning_zh": "不（l 前）",
+   "meaning_en": "not",
+   "origin": "Latin",
+   "examples": [
+    "illegal",
+    "illogical",
+    "illiterate"
+   ]
+  },
+  {
+   "form": "im",
+   "variants": [],
+   "meaning_zh": "不（b/m/p 前）；向內",
+   "meaning_en": "not; into",
+   "origin": "Latin",
+   "examples": [
+    "impossible",
+    "immature",
+    "import",
+    "imbibe"
+   ]
+  },
+  {
+   "form": "in",
+   "variants": [
+    "im",
+    "il",
+    "ir",
+    "i"
+   ],
+   "meaning_zh": "不；向內",
+   "meaning_en": "not; into, in",
+   "origin": "Latin",
+   "examples": [
+    "invisible",
+    "impossible",
+    "illegal",
+    "irregular",
+    "ignoble",
+    "include"
+   ]
+  },
+  {
+   "form": "infra",
+   "variants": [],
+   "meaning_zh": "下方、低於",
+   "meaning_en": "below",
+   "origin": "Latin",
+   "examples": [
+    "infrared",
+    "infrastructure"
+   ]
+  },
+  {
+   "form": "inter",
+   "variants": [
+    "intel"
+   ],
+   "meaning_zh": "之間、相互",
+   "meaning_en": "between, among",
+   "origin": "Latin",
+   "examples": [
+    "international",
+    "interact",
+    "intelligent"
+   ]
+  },
+  {
+   "form": "intra",
+   "variants": [
+    "intro"
+   ],
+   "meaning_zh": "在內",
+   "meaning_en": "within, inside",
+   "origin": "Latin",
+   "examples": [
+    "intravenous",
+    "intramural",
+    "introduce"
+   ]
+  },
+  {
+   "form": "ir",
+   "variants": [],
+   "meaning_zh": "不（r 前）",
+   "meaning_en": "not",
+   "origin": "Latin",
+   "examples": [
+    "irregular",
+    "irresponsible",
+    "irrational"
+   ]
+  },
+  {
+   "form": "iso",
+   "variants": [],
+   "meaning_zh": "相等",
+   "meaning_en": "equal",
+   "origin": "Greek",
+   "examples": [
+    "isotope",
+    "isometric",
+    "isosceles"
+   ]
+  },
+  {
+   "form": "kilo",
+   "variants": [],
+   "meaning_zh": "千",
+   "meaning_en": "thousand",
+   "origin": "Greek",
+   "examples": [
+    "kilogram",
+    "kilometer"
+   ]
+  },
+  {
+   "form": "macro",
+   "variants": [],
+   "meaning_zh": "大、宏觀",
+   "meaning_en": "large",
+   "origin": "Greek",
+   "examples": [
+    "macroeconomics",
+    "macrocosm"
+   ]
+  },
+  {
+   "form": "magni",
+   "variants": [
+    "magn"
+   ],
+   "meaning_zh": "大",
+   "meaning_en": "great",
+   "origin": "Latin",
+   "examples": [
+    "magnify",
+    "magnitude",
+    "magnificent"
+   ]
+  },
+  {
+   "form": "mal",
+   "variants": [
+    "male"
+   ],
+   "meaning_zh": "壞、不良",
+   "meaning_en": "bad, badly",
+   "origin": "Latin",
+   "examples": [
+    "malfunction",
+    "malnutrition",
+    "malevolent"
+   ]
+  },
+  {
+   "form": "mega",
+   "variants": [],
+   "meaning_zh": "巨大、百萬",
+   "meaning_en": "great, million",
+   "origin": "Greek",
+   "examples": [
+    "megaphone",
+    "megabyte",
+    "megalith"
+   ]
+  },
+  {
+   "form": "meta",
+   "variants": [
+    "met"
+   ],
+   "meaning_zh": "之後、超越、變化",
+   "meaning_en": "after, beyond, change",
+   "origin": "Greek",
+   "examples": [
+    "metaphor",
+    "metabolism",
+    "metaphysics"
+   ]
+  },
+  {
+   "form": "micro",
+   "variants": [],
+   "meaning_zh": "微小",
+   "meaning_en": "small",
+   "origin": "Greek",
+   "examples": [
+    "microscope",
+    "microwave",
+    "microbe"
+   ]
+  },
+  {
+   "form": "mid",
+   "variants": [],
+   "meaning_zh": "中間",
+   "meaning_en": "middle",
+   "origin": "Old English",
+   "examples": [
+    "midnight",
+    "midway",
+    "midterm"
+   ]
+  },
+  {
+   "form": "milli",
+   "variants": [],
+   "meaning_zh": "千分之一",
+   "meaning_en": "thousandth",
+   "origin": "Latin",
+   "examples": [
+    "millimeter",
+    "milligram"
+   ]
+  },
+  {
+   "form": "mis",
+   "variants": [],
+   "meaning_zh": "錯誤、壞",
+   "meaning_en": "wrongly, badly",
+   "origin": "Old English",
+   "examples": [
+    "mistake",
+    "misunderstand",
+    "mislead"
+   ]
+  },
+  {
+   "form": "mono",
+   "variants": [
+    "mon"
+   ],
+   "meaning_zh": "單一",
+   "meaning_en": "one",
+   "origin": "Greek",
+   "examples": [
+    "monotone",
+    "monopoly",
+    "monarch"
+   ]
+  },
+  {
+   "form": "multi",
+   "variants": [],
+   "meaning_zh": "多",
+   "meaning_en": "many",
+   "origin": "Latin",
+   "examples": [
+    "multiply",
+    "multimedia",
+    "multinational"
+   ]
+  },
+  {
+   "form": "nano",
+   "variants": [],
+   "meaning_zh": "極微、十億分之一",
+   "meaning_en": "very small, billionth",
+   "origin": "Greek",
+   "examples": [
+    "nanometer",
+    "nanotechnology"
+   ]
+  },
+  {
+   "form": "neo",
+   "variants": [],
+   "meaning_zh": "新",
+   "meaning_en": "new",
+   "origin": "Greek",
+   "examples": [
+    "neonatal",
+    "neologism",
+    "neon"
+   ]
+  },
+  {
+   "form": "non",
+   "variants": [],
+   "meaning_zh": "非、不",
+   "meaning_en": "not",
+   "origin": "Latin",
+   "examples": [
+    "nonsense",
+    "nonstop",
+    "nonprofit"
+   ]
+  },
+  {
+   "form": "ob",
+   "variants": [
+    "oc",
+    "of",
+    "op",
+    "o"
+   ],
+   "meaning_zh": "朝向、反對、阻礙",
+   "meaning_en": "toward, against",
+   "origin": "Latin",
+   "examples": [
+    "object",
+    "obstacle",
+    "occur",
+    "offend",
+    "oppose",
+    "omit"
+   ]
+  },
+  {
+   "form": "octo",
+   "variants": [
+    "oct",
+    "octa"
+   ],
+   "meaning_zh": "八",
+   "meaning_en": "eight",
+   "origin": "Latin/Greek",
+   "examples": [
+    "octopus",
+    "October",
+    "octagon"
+   ]
+  },
+  {
+   "form": "omni",
+   "variants": [],
+   "meaning_zh": "全部",
+   "meaning_en": "all",
+   "origin": "Latin",
+   "examples": [
+    "omnipresent",
+    "omnivore",
+    "omnipotent"
+   ]
+  },
+  {
+   "form": "out",
+   "variants": [],
+   "meaning_zh": "超過、向外",
+   "meaning_en": "beyond, out",
+   "origin": "Old English",
+   "examples": [
+    "outrun",
+    "outdoor",
+    "outlive"
+   ]
+  },
+  {
+   "form": "over",
+   "variants": [],
+   "meaning_zh": "過度、在上",
+   "meaning_en": "too much, above",
+   "origin": "Old English",
+   "examples": [
+    "overeat",
+    "overlook",
+    "overcome"
+   ]
+  },
+  {
+   "form": "paleo",
+   "variants": [
+    "palaeo"
+   ],
+   "meaning_zh": "古",
+   "meaning_en": "ancient",
+   "origin": "Greek",
+   "examples": [
+    "paleontology",
+    "paleolithic"
+   ]
+  },
+  {
+   "form": "pan",
+   "variants": [
+    "panto"
+   ],
+   "meaning_zh": "全部",
+   "meaning_en": "all",
+   "origin": "Greek",
+   "examples": [
+    "panorama",
+    "pandemic",
+    "pantomime"
+   ]
+  },
+  {
+   "form": "para",
+   "variants": [
+    "par"
+   ],
+   "meaning_zh": "旁邊、類似、防護",
+   "meaning_en": "beside, against",
+   "origin": "Greek",
+   "examples": [
+    "parallel",
+    "paragraph",
+    "parachute"
+   ]
+  },
+  {
+   "form": "pen",
+   "variants": [
+    "pene"
+   ],
+   "meaning_zh": "幾乎",
+   "meaning_en": "almost",
+   "origin": "Latin",
+   "examples": [
+    "peninsula",
+    "penultimate"
+   ]
+  },
+  {
+   "form": "penta",
+   "variants": [
+    "pent"
+   ],
+   "meaning_zh": "五",
+   "meaning_en": "five",
+   "origin": "Greek",
+   "examples": [
+    "pentagon",
+    "pentathlon"
+   ]
+  },
+  {
+   "form": "per",
+   "variants": [],
+   "meaning_zh": "穿過、徹底",
+   "meaning_en": "through, thoroughly",
+   "origin": "Latin",
+   "examples": [
+    "perfect",
+    "perspire",
+    "persist"
+   ]
+  },
+  {
+   "form": "peri",
+   "variants": [],
+   "meaning_zh": "周圍",
+   "meaning_en": "around",
+   "origin": "Greek",
+   "examples": [
+    "perimeter",
+    "periscope",
+    "period"
+   ]
+  },
+  {
+   "form": "poly",
+   "variants": [],
+   "meaning_zh": "多",
+   "meaning_en": "many",
+   "origin": "Greek",
+   "examples": [
+    "polygon",
+    "polyglot",
+    "polymer"
+   ]
+  },
+  {
+   "form": "post",
+   "variants": [],
+   "meaning_zh": "之後",
+   "meaning_en": "after",
+   "origin": "Latin",
+   "examples": [
+    "postpone",
+    "postwar",
+    "postscript"
+   ]
+  },
+  {
+   "form": "pre",
+   "variants": [],
+   "meaning_zh": "之前",
+   "meaning_en": "before",
+   "origin": "Latin",
+   "examples": [
+    "predict",
+    "prepare",
+    "preview"
+   ]
+  },
+  {
+   "form": "preter",
+   "variants": [],
+   "meaning_zh": "超過",
+   "meaning_en": "beyond",
+   "origin": "Latin",
+   "examples": [
+    "preternatural",
+    "pretermit"
+   ]
+  },
+  {
+   "form": "pro",
+   "variants": [],
+   "meaning_zh": "向前、支持",
+   "meaning_en": "forward, for",
+   "origin": "Latin",
+   "examples": [
+    "progress",
+    "promote",
+    "pro-choice"
+   ]
+  },
+  {
+   "form": "proto",
+   "variants": [
+    "prot"
+   ],
+   "meaning_zh": "最初",
+   "meaning_en": "first",
+   "origin": "Greek",
+   "examples": [
+    "prototype",
+    "protocol",
+    "protagonist"
+   ]
+  },
+  {
+   "form": "pseudo",
+   "variants": [
+    "pseud"
+   ],
+   "meaning_zh": "假",
+   "meaning_en": "false",
+   "origin": "Greek",
+   "examples": [
+    "pseudonym",
+    "pseudoscience"
+   ]
+  },
+  {
+   "form": "quadri",
+   "variants": [
+    "quadr",
+    "quadru"
+   ],
+   "meaning_zh": "四",
+   "meaning_en": "four",
+   "origin": "Latin",
+   "examples": [
+    "quadrilateral",
+    "quadruple",
+    "quarter"
+   ]
+  },
+  {
+   "form": "quasi",
+   "variants": [],
+   "meaning_zh": "類似、準",
+   "meaning_en": "as if, partly",
+   "origin": "Latin",
+   "examples": [
+    "quasi-official",
+    "quasar"
+   ]
+  },
+  {
+   "form": "re",
+   "variants": [
+    "red"
+   ],
+   "meaning_zh": "再、回",
+   "meaning_en": "again, back",
+   "origin": "Latin",
+   "examples": [
+    "return",
+    "rebuild",
+    "recede",
+    "redeem"
+   ]
+  },
+  {
+   "form": "retro",
+   "variants": [],
+   "meaning_zh": "向後",
+   "meaning_en": "backward",
+   "origin": "Latin",
+   "examples": [
+    "retrospect",
+    "retroactive",
+    "retrograde"
+   ]
+  },
+  {
+   "form": "se",
+   "variants": [
+    "sed"
+   ],
+   "meaning_zh": "分開",
+   "meaning_en": "apart",
+   "origin": "Latin",
+   "examples": [
+    "separate",
+    "select",
+    "secede",
+    "sedition"
+   ]
+  },
+  {
+   "form": "self",
+   "variants": [],
+   "meaning_zh": "自己",
+   "meaning_en": "self",
+   "origin": "Old English",
+   "examples": [
+    "self-esteem",
+    "selfish"
+   ]
+  },
+  {
+   "form": "semi",
+   "variants": [],
+   "meaning_zh": "半",
+   "meaning_en": "half",
+   "origin": "Latin",
+   "examples": [
+    "semicircle",
+    "semifinal"
+   ]
+  },
+  {
+   "form": "sept",
+   "variants": [
+    "septi"
+   ],
+   "meaning_zh": "七",
+   "meaning_en": "seven",
+   "origin": "Latin",
+   "examples": [
+    "September",
+    "septuagenarian"
+   ]
+  },
+  {
+   "form": "sex",
+   "variants": [
+    "sexa"
+   ],
+   "meaning_zh": "六",
+   "meaning_en": "six",
+   "origin": "Latin",
+   "examples": [
+    "sextet",
+    "sexagenarian"
+   ]
+  },
+  {
+   "form": "sub",
+   "variants": [
+    "suc",
+    "suf",
+    "sug",
+    "sum",
+    "sup",
+    "sur",
+    "sus",
+    "su"
+   ],
+   "meaning_zh": "下、次",
+   "meaning_en": "under, below",
+   "origin": "Latin",
+   "examples": [
+    "submarine",
+    "succeed",
+    "suffer",
+    "suggest",
+    "summon",
+    "support",
+    "surrogate",
+    "suspend"
+   ]
+  },
+  {
+   "form": "super",
+   "variants": [
+    "sur",
+    "supra"
+   ],
+   "meaning_zh": "上、超",
+   "meaning_en": "above, over",
+   "origin": "Latin",
+   "examples": [
+    "superior",
+    "supervise",
+    "surface",
+    "surpass"
+   ]
+  },
+  {
+   "form": "syn",
+   "variants": [
+    "sym",
+    "syl",
+    "sys",
+    "sy"
+   ],
+   "meaning_zh": "共同、同時",
+   "meaning_en": "together, with",
+   "origin": "Greek",
+   "examples": [
+    "synonym",
+    "sympathy",
+    "syllable",
+    "system"
+   ]
+  },
+  {
+   "form": "tele",
+   "variants": [],
+   "meaning_zh": "遠",
+   "meaning_en": "far",
+   "origin": "Greek",
+   "examples": [
+    "telephone",
+    "television",
+    "telescope"
+   ]
+  },
+  {
+   "form": "tetra",
+   "variants": [
+    "tetr"
+   ],
+   "meaning_zh": "四",
+   "meaning_en": "four",
+   "origin": "Greek",
+   "examples": [
+    "tetrahedron",
+    "tetralogy"
+   ]
+  },
+  {
+   "form": "trans",
+   "variants": [
+    "tra",
+    "tran"
+   ],
+   "meaning_zh": "穿越、轉換",
+   "meaning_en": "across, through",
+   "origin": "Latin",
+   "examples": [
+    "transport",
+    "transfer",
+    "traverse"
+   ]
+  },
+  {
+   "form": "tri",
+   "variants": [],
+   "meaning_zh": "三",
+   "meaning_en": "three",
+   "origin": "Latin/Greek",
+   "examples": [
+    "triangle",
+    "tricycle",
+    "trilogy"
+   ]
+  },
+  {
+   "form": "twi",
+   "variants": [],
+   "meaning_zh": "二",
+   "meaning_en": "two",
+   "origin": "Old English",
+   "examples": [
+    "twilight",
+    "twin",
+    "twice"
+   ]
+  },
+  {
+   "form": "ultra",
+   "variants": [],
+   "meaning_zh": "超越、極",
+   "meaning_en": "beyond, extreme",
+   "origin": "Latin",
+   "examples": [
+    "ultraviolet",
+    "ultrasound",
+    "ultimate"
+   ]
+  },
+  {
+   "form": "un",
+   "variants": [],
+   "meaning_zh": "不、相反動作",
+   "meaning_en": "not, reverse",
+   "origin": "Old English",
+   "examples": [
+    "unhappy",
+    "undo",
+    "unlock"
+   ]
+  },
+  {
+   "form": "under",
+   "variants": [],
+   "meaning_zh": "下、不足",
+   "meaning_en": "below, too little",
+   "origin": "Old English",
+   "examples": [
+    "underground",
+    "underestimate",
+    "undergo"
+   ]
+  },
+  {
+   "form": "uni",
+   "variants": [
+    "un"
+   ],
+   "meaning_zh": "單一",
+   "meaning_en": "one",
+   "origin": "Latin",
+   "examples": [
+    "uniform",
+    "unicorn",
+    "unanimous"
+   ]
+  },
+  {
+   "form": "vice",
+   "variants": [
+    "vis"
+   ],
+   "meaning_zh": "副",
+   "meaning_en": "deputy",
+   "origin": "Latin",
+   "examples": [
+    "vice-president",
+    "viceroy",
+    "viscount"
+   ]
+  },
+  {
+   "form": "with",
+   "variants": [],
+   "meaning_zh": "對抗、向後",
+   "meaning_en": "against, back",
+   "origin": "Old English",
+   "examples": [
+    "withdraw",
+    "withstand",
+    "withhold"
+   ]
+  },
+  {
+   "form": "ac",
+   "variants": [],
+   "meaning_zh": "朝向（c/q 前，ad 變體）",
+   "meaning_en": "to (ad- before c,q)",
+   "origin": "Latin",
+   "examples": [
+    "accept",
+    "accord",
+    "acquire"
+   ]
+  },
+  {
+   "form": "af",
+   "variants": [],
+   "meaning_zh": "朝向（f 前，ad 變體）",
+   "meaning_en": "to (ad- before f)",
+   "origin": "Latin",
+   "examples": [
+    "affect",
+    "affirm",
+    "affix"
+   ]
+  },
+  {
+   "form": "ag",
+   "variants": [],
+   "meaning_zh": "朝向（g 前，ad 變體）",
+   "meaning_en": "to (ad- before g)",
+   "origin": "Latin",
+   "examples": [
+    "aggressive",
+    "aggravate"
+   ]
+  },
+  {
+   "form": "al",
+   "variants": [],
+   "meaning_zh": "朝向（l 前，ad 變體）",
+   "meaning_en": "to (ad- before l)",
+   "origin": "Latin",
+   "examples": [
+    "allude",
+    "allocate",
+    "alleviate"
+   ]
+  },
+  {
+   "form": "ap",
+   "variants": [],
+   "meaning_zh": "朝向（p 前，ad 變體）",
+   "meaning_en": "to (ad- before p)",
+   "origin": "Latin",
+   "examples": [
+    "appear",
+    "approve",
+    "appoint"
+   ]
+  },
+  {
+   "form": "ar",
+   "variants": [],
+   "meaning_zh": "朝向（r 前，ad 變體）",
+   "meaning_en": "to (ad- before r)",
+   "origin": "Latin",
+   "examples": [
+    "arrive",
+    "arrange",
+    "arrest"
+   ]
+  },
+  {
+   "form": "as",
+   "variants": [],
+   "meaning_zh": "朝向（s 前，ad 變體）",
+   "meaning_en": "to (ad- before s)",
+   "origin": "Latin",
+   "examples": [
+    "assist",
+    "assemble",
+    "assign"
+   ]
+  },
+  {
+   "form": "at",
+   "variants": [],
+   "meaning_zh": "朝向（t 前，ad 變體）",
+   "meaning_en": "to (ad- before t)",
+   "origin": "Latin",
+   "examples": [
+    "attract",
+    "attend",
+    "attain"
+   ]
+  },
+  {
+   "form": "com",
+   "variants": [],
+   "meaning_zh": "共同（b/m/p 前，con 變體）",
+   "meaning_en": "with (before b,m,p)",
+   "origin": "Latin",
+   "examples": [
+    "combine",
+    "commit",
+    "compose"
+   ]
+  },
+  {
+   "form": "con",
+   "variants": [],
+   "meaning_zh": "共同、加強",
+   "meaning_en": "with, together, thoroughly",
+   "origin": "Latin",
+   "examples": [
+    "connect",
+    "construct",
+    "consent"
+   ]
+  },
+  {
+   "form": "col",
+   "variants": [],
+   "meaning_zh": "共同（l 前）",
+   "meaning_en": "with (before l)",
+   "origin": "Latin",
+   "examples": [
+    "collect",
+    "collide",
+    "collapse"
+   ]
+  },
+  {
+   "form": "cor",
+   "variants": [],
+   "meaning_zh": "共同（r 前）",
+   "meaning_en": "with (before r)",
+   "origin": "Latin",
+   "examples": [
+    "correct",
+    "correspond",
+    "corrode"
+   ]
+  },
+  {
+   "form": "e",
+   "variants": [],
+   "meaning_zh": "向外（ex 變體）",
+   "meaning_en": "out (ex- before consonants)",
+   "origin": "Latin",
+   "examples": [
+    "emit",
+    "evade",
+    "erupt",
+    "emerge"
+   ]
+  },
+  {
+   "form": "ef",
+   "variants": [],
+   "meaning_zh": "向外（f 前）",
+   "meaning_en": "out (ex- before f)",
+   "origin": "Latin",
+   "examples": [
+    "effect",
+    "effort",
+    "efface"
+   ]
+  },
+  {
+   "form": "dif",
+   "variants": [],
+   "meaning_zh": "分開（f 前，dis 變體）",
+   "meaning_en": "apart (dis- before f)",
+   "origin": "Latin",
+   "examples": [
+    "differ",
+    "diffuse",
+    "difficult"
+   ]
+  },
+  {
+   "form": "suc",
+   "variants": [],
+   "meaning_zh": "下（c 前，sub 變體）",
+   "meaning_en": "under (before c)",
+   "origin": "Latin",
+   "examples": [
+    "succeed",
+    "succumb",
+    "succinct"
+   ]
+  },
+  {
+   "form": "suf",
+   "variants": [],
+   "meaning_zh": "下（f 前）",
+   "meaning_en": "under (before f)",
+   "origin": "Latin",
+   "examples": [
+    "suffer",
+    "suffix",
+    "sufficient"
+   ]
+  },
+  {
+   "form": "sup",
+   "variants": [],
+   "meaning_zh": "下（p 前）",
+   "meaning_en": "under (before p)",
+   "origin": "Latin",
+   "examples": [
+    "support",
+    "suppress",
+    "supply"
+   ]
+  },
+  {
+   "form": "sus",
+   "variants": [],
+   "meaning_zh": "下、向上（c/p/t 前）",
+   "meaning_en": "under, up (before c,p,t)",
+   "origin": "Latin",
+   "examples": [
+    "suspend",
+    "sustain",
+    "suspect"
+   ]
+  },
+  {
+   "form": "sug",
+   "variants": [],
+   "meaning_zh": "下（g 前）",
+   "meaning_en": "under (before g)",
+   "origin": "Latin",
+   "examples": [
+    "suggest"
+   ]
+  },
+  {
+   "form": "oc",
+   "variants": [],
+   "meaning_zh": "朝向、反對（c 前，ob 變體）",
+   "meaning_en": "toward (before c)",
+   "origin": "Latin",
+   "examples": [
+    "occur",
+    "occasion",
+    "occupy"
+   ]
+  },
+  {
+   "form": "of",
+   "variants": [],
+   "meaning_zh": "反對（f 前）",
+   "meaning_en": "against (before f)",
+   "origin": "Latin",
+   "examples": [
+    "offend",
+    "offer"
+   ]
+  },
+  {
+   "form": "op",
+   "variants": [],
+   "meaning_zh": "反對（p 前）",
+   "meaning_en": "against (before p)",
+   "origin": "Latin",
+   "examples": [
+    "oppose",
+    "oppress",
+    "opponent"
+   ]
+  },
+  {
+   "form": "counter",
+   "variants": [],
+   "meaning_zh": "反對、相對",
+   "meaning_en": "against, opposite",
+   "origin": "French",
+   "examples": [
+    "counteract",
+    "counterpart",
+    "counterfeit"
+   ]
+  },
+  {
+   "form": "cyber",
+   "variants": [],
+   "meaning_zh": "網路、電腦",
+   "meaning_en": "computer, network",
+   "origin": "Greek",
+   "examples": [
+    "cyberspace",
+    "cybersecurity"
+   ]
+  },
+  {
+   "form": "eco",
+   "variants": [],
+   "meaning_zh": "生態、環境",
+   "meaning_en": "ecology, environment",
+   "origin": "Greek",
+   "examples": [
+    "ecosystem",
+    "ecology",
+    "economy"
+   ]
+  },
+  {
+   "form": "electro",
+   "variants": [
+    "electr"
+   ],
+   "meaning_zh": "電",
+   "meaning_en": "electric",
+   "origin": "Greek",
+   "examples": [
+    "electronic",
+    "electrolysis"
+   ]
+  },
+  {
+   "form": "photo",
+   "variants": [
+    "phot"
+   ],
+   "meaning_zh": "光",
+   "meaning_en": "light",
+   "origin": "Greek",
+   "examples": [
+    "photograph",
+    "photosynthesis"
+   ]
+  },
+  {
+   "form": "psycho",
+   "variants": [
+    "psych"
+   ],
+   "meaning_zh": "心理",
+   "meaning_en": "mind",
+   "origin": "Greek",
+   "examples": [
+    "psychology",
+    "psychiatry"
+   ]
+  },
+  {
+   "form": "socio",
+   "variants": [],
+   "meaning_zh": "社會",
+   "meaning_en": "society",
+   "origin": "Latin",
+   "examples": [
+    "sociology",
+    "socioeconomic"
+   ]
+  },
+  {
+   "form": "thermo",
+   "variants": [
+    "therm"
+   ],
+   "meaning_zh": "熱",
+   "meaning_en": "heat",
+   "origin": "Greek",
+   "examples": [
+    "thermometer",
+    "thermostat"
+   ]
+  },
+  {
+   "form": "astro",
+   "variants": [
+    "aster"
+   ],
+   "meaning_zh": "星星",
+   "meaning_en": "star",
+   "origin": "Greek",
+   "examples": [
+    "astronomy",
+    "astronaut",
+    "disaster"
+   ]
+  },
+  {
+   "form": "chrono",
+   "variants": [
+    "chron"
+   ],
+   "meaning_zh": "時間",
+   "meaning_en": "time",
+   "origin": "Greek",
+   "examples": [
+    "chronology",
+    "chronic",
+    "synchronize"
+   ]
+  }
+ ],
+ "suffixes": [
+  {
+   "form": "able",
+   "variants": [
+    "ible",
+    "ble"
+   ],
+   "meaning_zh": "形容詞：能夠…的",
+   "pos": "adj.",
+   "meaning_en": "able to be",
+   "origin": "Latin",
+   "examples": [
+    "readable",
+    "visible",
+    "soluble"
+   ]
+  },
+  {
+   "form": "ac",
+   "variants": [
+    "iac"
+   ],
+   "meaning_zh": "形容詞：與…相關的",
+   "pos": "adj.",
+   "meaning_en": "pertaining to",
+   "origin": "Greek",
+   "examples": [
+    "cardiac",
+    "maniac",
+    "insomniac"
+   ]
+  },
+  {
+   "form": "acy",
+   "variants": [
+    "cy"
+   ],
+   "meaning_zh": "名詞：性質、狀態",
+   "pos": "n.",
+   "meaning_en": "state or quality",
+   "origin": "Latin",
+   "examples": [
+    "accuracy",
+    "privacy",
+    "democracy"
+   ]
+  },
+  {
+   "form": "age",
+   "variants": [],
+   "meaning_zh": "名詞：行為、集合、場所",
+   "pos": "n.",
+   "meaning_en": "action, collection",
+   "origin": "French",
+   "examples": [
+    "package",
+    "marriage",
+    "baggage",
+    "orphanage"
+   ]
+  },
+  {
+   "form": "al",
+   "variants": [],
+   "meaning_zh": "形容詞：…的",
+   "pos": "adj.",
+   "meaning_en": "relating to",
+   "origin": "Latin",
+   "examples": [
+    "natural",
+    "musical",
+    "formal"
+   ]
+  },
+  {
+   "form": "al",
+   "variants": [],
+   "meaning_zh": "名詞：行為",
+   "pos": "n.",
+   "meaning_en": "act of",
+   "origin": "Latin",
+   "examples": [
+    "arrival",
+    "refusal",
+    "approval"
+   ]
+  },
+  {
+   "form": "an",
+   "variants": [
+    "ian",
+    "ean"
+   ],
+   "meaning_zh": "名詞/形容詞：…的人、屬於…",
+   "pos": "n./adj.",
+   "meaning_en": "one who, belonging to",
+   "origin": "Latin",
+   "examples": [
+    "American",
+    "musician",
+    "European"
+   ]
+  },
+  {
+   "form": "ance",
+   "variants": [
+    "ancy",
+    "ence",
+    "ency"
+   ],
+   "meaning_zh": "名詞：狀態、行為",
+   "pos": "n.",
+   "meaning_en": "state, action",
+   "origin": "Latin",
+   "examples": [
+    "performance",
+    "infancy",
+    "difference",
+    "emergency"
+   ]
+  },
+  {
+   "form": "ant",
+   "variants": [
+    "ent"
+   ],
+   "meaning_zh": "名詞/形容詞：做…的人、…的",
+   "pos": "n./adj.",
+   "meaning_en": "one who; being",
+   "origin": "Latin",
+   "examples": [
+    "servant",
+    "assistant",
+    "student",
+    "different"
+   ]
+  },
+  {
+   "form": "ar",
+   "variants": [],
+   "meaning_zh": "形容詞：…的；名詞：人",
+   "pos": "adj./n.",
+   "meaning_en": "relating to; one who",
+   "origin": "Latin",
+   "examples": [
+    "circular",
+    "popular",
+    "beggar"
+   ]
+  },
+  {
+   "form": "ard",
+   "variants": [
+    "art"
+   ],
+   "meaning_zh": "名詞：（貶）具某特性的人",
+   "pos": "n.",
+   "meaning_en": "one who (often negative)",
+   "origin": "French",
+   "examples": [
+    "coward",
+    "drunkard",
+    "braggart"
+   ]
+  },
+  {
+   "form": "ary",
+   "variants": [],
+   "meaning_zh": "名詞/形容詞：場所、相關",
+   "pos": "n./adj.",
+   "meaning_en": "place for; relating to",
+   "origin": "Latin",
+   "examples": [
+    "library",
+    "dictionary",
+    "military"
+   ]
+  },
+  {
+   "form": "ate",
+   "variants": [],
+   "meaning_zh": "動詞：使…；形容詞：具有",
+   "pos": "v./adj.",
+   "meaning_en": "make; having",
+   "origin": "Latin",
+   "examples": [
+    "activate",
+    "create",
+    "fortunate"
+   ]
+  },
+  {
+   "form": "ation",
+   "variants": [
+    "ition",
+    "tion"
+   ],
+   "meaning_zh": "名詞：行為、結果",
+   "pos": "n.",
+   "meaning_en": "act, process",
+   "origin": "Latin",
+   "examples": [
+    "creation",
+    "information",
+    "competition"
+   ]
+  },
+  {
+   "form": "cide",
+   "variants": [],
+   "meaning_zh": "名詞：殺",
+   "pos": "n.",
+   "meaning_en": "killing",
+   "origin": "Latin",
+   "examples": [
+    "suicide",
+    "pesticide",
+    "homicide"
+   ]
+  },
+  {
+   "form": "cracy",
+   "variants": [
+    "crat"
+   ],
+   "meaning_zh": "名詞：統治",
+   "pos": "n.",
+   "meaning_en": "rule",
+   "origin": "Greek",
+   "examples": [
+    "democracy",
+    "bureaucracy",
+    "autocrat"
+   ]
+  },
+  {
+   "form": "cy",
+   "variants": [],
+   "meaning_zh": "名詞：狀態、職位",
+   "pos": "n.",
+   "meaning_en": "state, office",
+   "origin": "Latin",
+   "examples": [
+    "fluency",
+    "presidency"
+   ]
+  },
+  {
+   "form": "dom",
+   "variants": [],
+   "meaning_zh": "名詞：領域、狀態",
+   "pos": "n.",
+   "meaning_en": "domain, state",
+   "origin": "Old English",
+   "examples": [
+    "kingdom",
+    "freedom",
+    "wisdom"
+   ]
+  },
+  {
+   "form": "ed",
+   "variants": [],
+   "meaning_zh": "形容詞/過去式",
+   "pos": "adj./v.",
+   "meaning_en": "having; past",
+   "origin": "Old English",
+   "examples": [
+    "talented",
+    "walked"
+   ]
+  },
+  {
+   "form": "ee",
+   "variants": [],
+   "meaning_zh": "名詞：受動者",
+   "pos": "n.",
+   "meaning_en": "one who receives",
+   "origin": "French",
+   "examples": [
+    "employee",
+    "trainee",
+    "refugee"
+   ]
+  },
+  {
+   "form": "eer",
+   "variants": [
+    "ier"
+   ],
+   "meaning_zh": "名詞：從事…的人",
+   "pos": "n.",
+   "meaning_en": "one engaged in",
+   "origin": "French",
+   "examples": [
+    "engineer",
+    "volunteer",
+    "cashier"
+   ]
+  },
+  {
+   "form": "en",
+   "variants": [],
+   "meaning_zh": "動詞：使成為；形容詞：…製的",
+   "pos": "v./adj.",
+   "meaning_en": "make; made of",
+   "origin": "Old English",
+   "examples": [
+    "widen",
+    "strengthen",
+    "wooden",
+    "golden"
+   ]
+  },
+  {
+   "form": "ence",
+   "variants": [
+    "ency"
+   ],
+   "meaning_zh": "名詞：狀態、性質",
+   "pos": "n.",
+   "meaning_en": "state, quality",
+   "origin": "Latin",
+   "examples": [
+    "existence",
+    "presence",
+    "frequency"
+   ]
+  },
+  {
+   "form": "er",
+   "variants": [],
+   "meaning_zh": "名詞：做…的人/物；比較級",
+   "pos": "n./adj.",
+   "meaning_en": "one who; more",
+   "origin": "Old English",
+   "examples": [
+    "teacher",
+    "computer",
+    "bigger"
+   ]
+  },
+  {
+   "form": "ery",
+   "variants": [
+    "ry"
+   ],
+   "meaning_zh": "名詞：場所、行業、性質",
+   "pos": "n.",
+   "meaning_en": "place, practice",
+   "origin": "French",
+   "examples": [
+    "bakery",
+    "bravery",
+    "machinery",
+    "poetry"
+   ]
+  },
+  {
+   "form": "ese",
+   "variants": [],
+   "meaning_zh": "名詞/形容詞：…國的、…語",
+   "pos": "n./adj.",
+   "meaning_en": "of a place, language",
+   "origin": "Latin",
+   "examples": [
+    "Chinese",
+    "Japanese",
+    "legalese"
+   ]
+  },
+  {
+   "form": "esque",
+   "variants": [],
+   "meaning_zh": "形容詞：…風格的",
+   "pos": "adj.",
+   "meaning_en": "in the style of",
+   "origin": "French",
+   "examples": [
+    "picturesque",
+    "grotesque",
+    "Kafkaesque"
+   ]
+  },
+  {
+   "form": "ess",
+   "variants": [],
+   "meaning_zh": "名詞：女性",
+   "pos": "n.",
+   "meaning_en": "female",
+   "origin": "French",
+   "examples": [
+    "actress",
+    "princess",
+    "waitress"
+   ]
+  },
+  {
+   "form": "est",
+   "variants": [],
+   "meaning_zh": "最高級",
+   "pos": "adj.",
+   "meaning_en": "most",
+   "origin": "Old English",
+   "examples": [
+    "biggest",
+    "fastest"
+   ]
+  },
+  {
+   "form": "ette",
+   "variants": [
+    "et"
+   ],
+   "meaning_zh": "名詞：小",
+   "pos": "n.",
+   "meaning_en": "small",
+   "origin": "French",
+   "examples": [
+    "cigarette",
+    "kitchenette",
+    "booklet"
+   ]
+  },
+  {
+   "form": "fold",
+   "variants": [],
+   "meaning_zh": "形容詞/副詞：倍",
+   "pos": "adj./adv.",
+   "meaning_en": "times",
+   "origin": "Old English",
+   "examples": [
+    "twofold",
+    "manifold"
+   ]
+  },
+  {
+   "form": "ful",
+   "variants": [],
+   "meaning_zh": "形容詞：充滿；名詞：一…的量",
+   "pos": "adj./n.",
+   "meaning_en": "full of; amount",
+   "origin": "Old English",
+   "examples": [
+    "beautiful",
+    "careful",
+    "handful"
+   ]
+  },
+  {
+   "form": "fy",
+   "variants": [
+    "ify",
+    "efy"
+   ],
+   "meaning_zh": "動詞：使成為",
+   "pos": "v.",
+   "meaning_en": "make, cause",
+   "origin": "Latin",
+   "examples": [
+    "simplify",
+    "beautify",
+    "liquefy"
+   ]
+  },
+  {
+   "form": "gon",
+   "variants": [],
+   "meaning_zh": "名詞：角形",
+   "pos": "n.",
+   "meaning_en": "angle",
+   "origin": "Greek",
+   "examples": [
+    "polygon",
+    "hexagon"
+   ]
+  },
+  {
+   "form": "gram",
+   "variants": [],
+   "meaning_zh": "名詞：寫下的東西",
+   "pos": "n.",
+   "meaning_en": "written, drawn",
+   "origin": "Greek",
+   "examples": [
+    "telegram",
+    "diagram",
+    "program"
+   ]
+  },
+  {
+   "form": "graph",
+   "variants": [
+    "graphy"
+   ],
+   "meaning_zh": "名詞：書寫、記錄",
+   "pos": "n.",
+   "meaning_en": "writing, record",
+   "origin": "Greek",
+   "examples": [
+    "autograph",
+    "photography",
+    "biography"
+   ]
+  },
+  {
+   "form": "hood",
+   "variants": [],
+   "meaning_zh": "名詞：身分、時期",
+   "pos": "n.",
+   "meaning_en": "state, condition",
+   "origin": "Old English",
+   "examples": [
+    "childhood",
+    "neighborhood"
+   ]
+  },
+  {
+   "form": "ia",
+   "variants": [],
+   "meaning_zh": "名詞：疾病、地名、類別",
+   "pos": "n.",
+   "meaning_en": "condition, place",
+   "origin": "Latin/Greek",
+   "examples": [
+    "insomnia",
+    "Asia",
+    "bacteria"
+   ]
+  },
+  {
+   "form": "ial",
+   "variants": [
+    "ual"
+   ],
+   "meaning_zh": "形容詞：…的",
+   "pos": "adj.",
+   "meaning_en": "relating to",
+   "origin": "Latin",
+   "examples": [
+    "official",
+    "facial",
+    "manual"
+   ]
+  },
+  {
+   "form": "ian",
+   "variants": [],
+   "meaning_zh": "名詞：專家、…的人",
+   "pos": "n.",
+   "meaning_en": "specialist, person",
+   "origin": "Latin",
+   "examples": [
+    "historian",
+    "librarian",
+    "musician"
+   ]
+  },
+  {
+   "form": "ic",
+   "variants": [
+    "ical"
+   ],
+   "meaning_zh": "形容詞：…的；名詞：學科",
+   "pos": "adj./n.",
+   "meaning_en": "relating to",
+   "origin": "Greek",
+   "examples": [
+    "historic",
+    "electric",
+    "logical",
+    "music"
+   ]
+  },
+  {
+   "form": "ics",
+   "variants": [],
+   "meaning_zh": "名詞：學科",
+   "pos": "n.",
+   "meaning_en": "science, study",
+   "origin": "Greek",
+   "examples": [
+    "physics",
+    "economics",
+    "politics"
+   ]
+  },
+  {
+   "form": "ide",
+   "variants": [],
+   "meaning_zh": "名詞：化合物",
+   "pos": "n.",
+   "meaning_en": "chemical compound",
+   "origin": "Greek",
+   "examples": [
+    "oxide",
+    "chloride"
+   ]
+  },
+  {
+   "form": "ile",
+   "variants": [],
+   "meaning_zh": "形容詞：能…的",
+   "pos": "adj.",
+   "meaning_en": "capable of",
+   "origin": "Latin",
+   "examples": [
+    "fragile",
+    "mobile",
+    "juvenile"
+   ]
+  },
+  {
+   "form": "ine",
+   "variants": [],
+   "meaning_zh": "形容詞：屬於…；名詞：物質",
+   "pos": "adj./n.",
+   "meaning_en": "relating to; substance",
+   "origin": "Latin",
+   "examples": [
+    "feline",
+    "marine",
+    "caffeine"
+   ]
+  },
+  {
+   "form": "ing",
+   "variants": [],
+   "meaning_zh": "名詞：行為；現在分詞",
+   "pos": "n./v.",
+   "meaning_en": "action; ongoing",
+   "origin": "Old English",
+   "examples": [
+    "swimming",
+    "building"
+   ]
+  },
+  {
+   "form": "ion",
+   "variants": [
+    "sion",
+    "tion"
+   ],
+   "meaning_zh": "名詞：行為、狀態",
+   "pos": "n.",
+   "meaning_en": "act, state",
+   "origin": "Latin",
+   "examples": [
+    "action",
+    "decision",
+    "union"
+   ]
+  },
+  {
+   "form": "ish",
+   "variants": [],
+   "meaning_zh": "形容詞：有點、像…的、…國的",
+   "pos": "adj.",
+   "meaning_en": "somewhat, like",
+   "origin": "Old English",
+   "examples": [
+    "childish",
+    "reddish",
+    "English"
+   ]
+  },
+  {
+   "form": "ism",
+   "variants": [],
+   "meaning_zh": "名詞：主義、行為",
+   "pos": "n.",
+   "meaning_en": "doctrine, practice",
+   "origin": "Greek",
+   "examples": [
+    "capitalism",
+    "heroism",
+    "racism"
+   ]
+  },
+  {
+   "form": "ist",
+   "variants": [],
+   "meaning_zh": "名詞：…者、專家",
+   "pos": "n.",
+   "meaning_en": "one who practices",
+   "origin": "Greek",
+   "examples": [
+    "artist",
+    "scientist",
+    "dentist"
+   ]
+  },
+  {
+   "form": "ite",
+   "variants": [],
+   "meaning_zh": "名詞：…人、礦物",
+   "pos": "n.",
+   "meaning_en": "member, mineral",
+   "origin": "Greek",
+   "examples": [
+    "Israelite",
+    "granite",
+    "favorite"
+   ]
+  },
+  {
+   "form": "itis",
+   "variants": [],
+   "meaning_zh": "名詞：炎症",
+   "pos": "n.",
+   "meaning_en": "inflammation",
+   "origin": "Greek",
+   "examples": [
+    "arthritis",
+    "bronchitis",
+    "tonsillitis"
+   ]
+  },
+  {
+   "form": "ity",
+   "variants": [
+    "ty"
+   ],
+   "meaning_zh": "名詞：性質",
+   "pos": "n.",
+   "meaning_en": "quality",
+   "origin": "Latin",
+   "examples": [
+    "ability",
+    "reality",
+    "safety"
+   ]
+  },
+  {
+   "form": "ive",
+   "variants": [
+    "ative",
+    "itive"
+   ],
+   "meaning_zh": "形容詞：有…傾向的",
+   "pos": "adj.",
+   "meaning_en": "tending to",
+   "origin": "Latin",
+   "examples": [
+    "active",
+    "creative",
+    "sensitive"
+   ]
+  },
+  {
+   "form": "ize",
+   "variants": [
+    "ise"
+   ],
+   "meaning_zh": "動詞：使…化",
+   "pos": "v.",
+   "meaning_en": "make, become",
+   "origin": "Greek",
+   "examples": [
+    "realize",
+    "modernize",
+    "apologize"
+   ]
+  },
+  {
+   "form": "kin",
+   "variants": [],
+   "meaning_zh": "名詞：小",
+   "pos": "n.",
+   "meaning_en": "small",
+   "origin": "Dutch",
+   "examples": [
+    "napkin",
+    "pumpkin"
+   ]
+  },
+  {
+   "form": "less",
+   "variants": [],
+   "meaning_zh": "形容詞：沒有",
+   "pos": "adj.",
+   "meaning_en": "without",
+   "origin": "Old English",
+   "examples": [
+    "homeless",
+    "careless"
+   ]
+  },
+  {
+   "form": "let",
+   "variants": [],
+   "meaning_zh": "名詞：小",
+   "pos": "n.",
+   "meaning_en": "small",
+   "origin": "French",
+   "examples": [
+    "booklet",
+    "piglet",
+    "droplet"
+   ]
+  },
+  {
+   "form": "like",
+   "variants": [],
+   "meaning_zh": "形容詞：像…的",
+   "pos": "adj.",
+   "meaning_en": "resembling",
+   "origin": "Old English",
+   "examples": [
+    "childlike",
+    "lifelike"
+   ]
+  },
+  {
+   "form": "ling",
+   "variants": [],
+   "meaning_zh": "名詞：小、幼",
+   "pos": "n.",
+   "meaning_en": "small, young",
+   "origin": "Old English",
+   "examples": [
+    "duckling",
+    "darling",
+    "seedling"
+   ]
+  },
+  {
+   "form": "logy",
+   "variants": [
+    "ology"
+   ],
+   "meaning_zh": "名詞：學科",
+   "pos": "n.",
+   "meaning_en": "study of",
+   "origin": "Greek",
+   "examples": [
+    "biology",
+    "psychology",
+    "geology"
+   ]
+  },
+  {
+   "form": "ly",
+   "variants": [],
+   "meaning_zh": "副詞：…地；形容詞：像…的",
+   "pos": "adv./adj.",
+   "meaning_en": "in a manner; like",
+   "origin": "Old English",
+   "examples": [
+    "quickly",
+    "friendly"
+   ]
+  },
+  {
+   "form": "ment",
+   "variants": [],
+   "meaning_zh": "名詞：行為、結果",
+   "pos": "n.",
+   "meaning_en": "action, result",
+   "origin": "Latin",
+   "examples": [
+    "movement",
+    "agreement",
+    "government"
+   ]
+  },
+  {
+   "form": "meter",
+   "variants": [
+    "metre"
+   ],
+   "meaning_zh": "名詞：測量器",
+   "pos": "n.",
+   "meaning_en": "measuring device",
+   "origin": "Greek",
+   "examples": [
+    "thermometer",
+    "speedometer"
+   ]
+  },
+  {
+   "form": "most",
+   "variants": [],
+   "meaning_zh": "形容詞：最",
+   "pos": "adj.",
+   "meaning_en": "most",
+   "origin": "Old English",
+   "examples": [
+    "utmost",
+    "topmost"
+   ]
+  },
+  {
+   "form": "ness",
+   "variants": [],
+   "meaning_zh": "名詞：性質、狀態",
+   "pos": "n.",
+   "meaning_en": "state, quality",
+   "origin": "Old English",
+   "examples": [
+    "happiness",
+    "kindness"
+   ]
+  },
+  {
+   "form": "oid",
+   "variants": [],
+   "meaning_zh": "形容詞/名詞：像…的",
+   "pos": "adj./n.",
+   "meaning_en": "resembling",
+   "origin": "Greek",
+   "examples": [
+    "android",
+    "asteroid",
+    "humanoid"
+   ]
+  },
+  {
+   "form": "or",
+   "variants": [
+    "our"
+   ],
+   "meaning_zh": "名詞：做…的人/物",
+   "pos": "n.",
+   "meaning_en": "one who",
+   "origin": "Latin",
+   "examples": [
+    "actor",
+    "doctor",
+    "editor"
+   ]
+  },
+  {
+   "form": "ory",
+   "variants": [
+    "atory"
+   ],
+   "meaning_zh": "名詞/形容詞：場所、…的",
+   "pos": "n./adj.",
+   "meaning_en": "place for; relating to",
+   "origin": "Latin",
+   "examples": [
+    "laboratory",
+    "factory",
+    "mandatory"
+   ]
+  },
+  {
+   "form": "ose",
+   "variants": [],
+   "meaning_zh": "形容詞：充滿；名詞：糖類",
+   "pos": "adj./n.",
+   "meaning_en": "full of; sugar",
+   "origin": "Latin",
+   "examples": [
+    "verbose",
+    "glucose",
+    "grandiose"
+   ]
+  },
+  {
+   "form": "osis",
+   "variants": [
+    "sis"
+   ],
+   "meaning_zh": "名詞：病症、過程",
+   "pos": "n.",
+   "meaning_en": "condition, process",
+   "origin": "Greek",
+   "examples": [
+    "diagnosis",
+    "neurosis",
+    "crisis"
+   ]
+  },
+  {
+   "form": "ous",
+   "variants": [
+    "ious",
+    "eous",
+    "uous"
+   ],
+   "meaning_zh": "形容詞：充滿…的",
+   "pos": "adj.",
+   "meaning_en": "full of",
+   "origin": "Latin",
+   "examples": [
+    "dangerous",
+    "famous",
+    "curious",
+    "courteous"
+   ]
+  },
+  {
+   "form": "phile",
+   "variants": [
+    "phil",
+    "philia"
+   ],
+   "meaning_zh": "名詞：愛好者",
+   "pos": "n.",
+   "meaning_en": "lover of",
+   "origin": "Greek",
+   "examples": [
+    "bibliophile",
+    "cinephile",
+    "hemophilia"
+   ]
+  },
+  {
+   "form": "phobia",
+   "variants": [
+    "phobe"
+   ],
+   "meaning_zh": "名詞：恐懼",
+   "pos": "n.",
+   "meaning_en": "fear of",
+   "origin": "Greek",
+   "examples": [
+    "claustrophobia",
+    "xenophobe"
+   ]
+  },
+  {
+   "form": "phone",
+   "variants": [],
+   "meaning_zh": "名詞：聲音",
+   "pos": "n.",
+   "meaning_en": "sound",
+   "origin": "Greek",
+   "examples": [
+    "telephone",
+    "microphone",
+    "saxophone"
+   ]
+  },
+  {
+   "form": "scope",
+   "variants": [],
+   "meaning_zh": "名詞：觀察工具",
+   "pos": "n.",
+   "meaning_en": "instrument for viewing",
+   "origin": "Greek",
+   "examples": [
+    "microscope",
+    "telescope"
+   ]
+  },
+  {
+   "form": "ship",
+   "variants": [],
+   "meaning_zh": "名詞：身分、技能、關係",
+   "pos": "n.",
+   "meaning_en": "state, skill",
+   "origin": "Old English",
+   "examples": [
+    "friendship",
+    "leadership",
+    "citizenship"
+   ]
+  },
+  {
+   "form": "some",
+   "variants": [],
+   "meaning_zh": "形容詞：易於…的；名詞：群組",
+   "pos": "adj./n.",
+   "meaning_en": "tending to; group",
+   "origin": "Old English",
+   "examples": [
+    "troublesome",
+    "handsome",
+    "twosome"
+   ]
+  },
+  {
+   "form": "ster",
+   "variants": [],
+   "meaning_zh": "名詞：（某類）人",
+   "pos": "n.",
+   "meaning_en": "person (often informal)",
+   "origin": "Old English",
+   "examples": [
+    "gangster",
+    "youngster",
+    "trickster"
+   ]
+  },
+  {
+   "form": "th",
+   "variants": [],
+   "meaning_zh": "名詞：狀態；序數",
+   "pos": "n./adj.",
+   "meaning_en": "state; ordinal",
+   "origin": "Old English",
+   "examples": [
+    "growth",
+    "warmth",
+    "fifth"
+   ]
+  },
+  {
+   "form": "tude",
+   "variants": [
+    "itude"
+   ],
+   "meaning_zh": "名詞：狀態、性質",
+   "pos": "n.",
+   "meaning_en": "state, quality",
+   "origin": "Latin",
+   "examples": [
+    "attitude",
+    "solitude",
+    "magnitude"
+   ]
+  },
+  {
+   "form": "ure",
+   "variants": [
+    "ture"
+   ],
+   "meaning_zh": "名詞：行為、結果",
+   "pos": "n.",
+   "meaning_en": "act, result",
+   "origin": "Latin",
+   "examples": [
+    "failure",
+    "pressure",
+    "culture"
+   ]
+  },
+  {
+   "form": "ward",
+   "variants": [
+    "wards"
+   ],
+   "meaning_zh": "副詞/形容詞：朝…方向",
+   "pos": "adv./adj.",
+   "meaning_en": "in the direction of",
+   "origin": "Old English",
+   "examples": [
+    "backward",
+    "forward",
+    "homeward"
+   ]
+  },
+  {
+   "form": "ways",
+   "variants": [],
+   "meaning_zh": "副詞：方式、方向",
+   "pos": "adv.",
+   "meaning_en": "manner, direction",
+   "origin": "Old English",
+   "examples": [
+    "always",
+    "sideways"
+   ]
+  },
+  {
+   "form": "wise",
+   "variants": [],
+   "meaning_zh": "副詞：在…方面",
+   "pos": "adv.",
+   "meaning_en": "in the manner of",
+   "origin": "Old English",
+   "examples": [
+    "clockwise",
+    "otherwise",
+    "likewise"
+   ]
+  },
+  {
+   "form": "y",
+   "variants": [
+    "ey"
+   ],
+   "meaning_zh": "形容詞：有…的；名詞：小",
+   "pos": "adj./n.",
+   "meaning_en": "having; diminutive",
+   "origin": "Old English",
+   "examples": [
+    "rainy",
+    "sunny",
+    "doggy"
+   ]
+  },
+  {
+   "form": "ance",
+   "variants": [],
+   "meaning_zh": "名詞：行為、狀態",
+   "pos": "n.",
+   "meaning_en": "action, state",
+   "origin": "Latin",
+   "examples": [
+    "assistance",
+    "tolerance"
+   ]
+  },
+  {
+   "form": "ency",
+   "variants": [],
+   "meaning_zh": "名詞：性質、狀態",
+   "pos": "n.",
+   "meaning_en": "quality, state",
+   "origin": "Latin",
+   "examples": [
+    "urgency",
+    "efficiency"
+   ]
+  },
+  {
+   "form": "ible",
+   "variants": [],
+   "meaning_zh": "形容詞：能被…的",
+   "pos": "adj.",
+   "meaning_en": "able to be",
+   "origin": "Latin",
+   "examples": [
+    "possible",
+    "flexible",
+    "edible"
+   ]
+  },
+  {
+   "form": "ify",
+   "variants": [],
+   "meaning_zh": "動詞：使成為",
+   "pos": "v.",
+   "meaning_en": "make",
+   "origin": "Latin",
+   "examples": [
+    "identify",
+    "clarify",
+    "justify"
+   ]
+  },
+  {
+   "form": "ian",
+   "variants": [],
+   "meaning_zh": "形容詞：屬於…的",
+   "pos": "adj.",
+   "meaning_en": "belonging to",
+   "origin": "Latin",
+   "examples": [
+    "Italian",
+    "Canadian"
+   ]
+  },
+  {
+   "form": "ism",
+   "variants": [],
+   "meaning_zh": "名詞：特徵、語言特色",
+   "pos": "n.",
+   "meaning_en": "characteristic",
+   "origin": "Greek",
+   "examples": [
+    "Americanism",
+    "witticism"
+   ]
+  },
+  {
+   "form": "ive",
+   "variants": [],
+   "meaning_zh": "名詞：…者",
+   "pos": "n.",
+   "meaning_en": "one that",
+   "origin": "Latin",
+   "examples": [
+    "detective",
+    "representative"
+   ]
+  },
+  {
+   "form": "ary",
+   "variants": [],
+   "meaning_zh": "名詞：人",
+   "pos": "n.",
+   "meaning_en": "person",
+   "origin": "Latin",
+   "examples": [
+    "secretary",
+    "missionary"
+   ]
+  },
+  {
+   "form": "cule",
+   "variants": [
+    "cle",
+    "ule"
+   ],
+   "meaning_zh": "名詞：小",
+   "pos": "n.",
+   "meaning_en": "small",
+   "origin": "Latin",
+   "examples": [
+    "molecule",
+    "particle",
+    "capsule"
+   ]
+  },
+  {
+   "form": "ulent",
+   "variants": [
+    "olent"
+   ],
+   "meaning_zh": "形容詞：充滿",
+   "pos": "adj.",
+   "meaning_en": "full of",
+   "origin": "Latin",
+   "examples": [
+    "fraudulent",
+    "turbulent",
+    "violent"
+   ]
+  },
+  {
+   "form": "escent",
+   "variants": [
+    "escence"
+   ],
+   "meaning_zh": "形容詞/名詞：開始成為",
+   "pos": "adj./n.",
+   "meaning_en": "becoming",
+   "origin": "Latin",
+   "examples": [
+    "adolescent",
+    "fluorescent",
+    "convalescence"
+   ]
+  },
+  {
+   "form": "ferous",
+   "variants": [],
+   "meaning_zh": "形容詞：帶有、產生",
+   "pos": "adj.",
+   "meaning_en": "bearing, producing",
+   "origin": "Latin",
+   "examples": [
+    "coniferous",
+    "carboniferous"
+   ]
+  },
+  {
+   "form": "fic",
+   "variants": [
+    "ific"
+   ],
+   "meaning_zh": "形容詞：使…、產生",
+   "pos": "adj.",
+   "meaning_en": "making, causing",
+   "origin": "Latin",
+   "examples": [
+    "terrific",
+    "scientific",
+    "horrific"
+   ]
+  },
+  {
+   "form": "form",
+   "variants": [
+    "iform"
+   ],
+   "meaning_zh": "形容詞：…形狀的",
+   "pos": "adj.",
+   "meaning_en": "having the form of",
+   "origin": "Latin",
+   "examples": [
+    "uniform",
+    "cruciform"
+   ]
+  },
+  {
+   "form": "ary",
+   "variants": [
+    "arium"
+   ],
+   "meaning_zh": "名詞：場所",
+   "pos": "n.",
+   "meaning_en": "place",
+   "origin": "Latin",
+   "examples": [
+    "aquarium",
+    "sanitarium"
+   ]
+  },
+  {
+   "form": "ium",
+   "variants": [
+    "um"
+   ],
+   "meaning_zh": "名詞：場所、元素",
+   "pos": "n.",
+   "meaning_en": "place, element",
+   "origin": "Latin",
+   "examples": [
+    "stadium",
+    "auditorium",
+    "sodium"
+   ]
+  },
+  {
+   "form": "ectomy",
+   "variants": [],
+   "meaning_zh": "名詞：切除術",
+   "pos": "n.",
+   "meaning_en": "surgical removal",
+   "origin": "Greek",
+   "examples": [
+    "appendectomy",
+    "tonsillectomy"
+   ]
+  },
+  {
+   "form": "emia",
+   "variants": [
+    "aemia"
+   ],
+   "meaning_zh": "名詞：血液病",
+   "pos": "n.",
+   "meaning_en": "blood condition",
+   "origin": "Greek",
+   "examples": [
+    "anemia",
+    "leukemia"
+   ]
+  },
+  {
+   "form": "genic",
+   "variants": [
+    "gen"
+   ],
+   "meaning_zh": "形容詞/名詞：產生",
+   "pos": "adj./n.",
+   "meaning_en": "producing",
+   "origin": "Greek",
+   "examples": [
+    "photogenic",
+    "oxygen",
+    "carcinogen"
+   ]
+  },
+  {
+   "form": "ism",
+   "variants": [],
+   "meaning_zh": "名詞：狀況",
+   "pos": "n.",
+   "meaning_en": "condition",
+   "origin": "Greek",
+   "examples": [
+    "alcoholism",
+    "autism"
+   ]
+  },
+  {
+   "form": "archy",
+   "variants": [
+    "arch"
+   ],
+   "meaning_zh": "名詞：統治",
+   "pos": "n.",
+   "meaning_en": "rule",
+   "origin": "Greek",
+   "examples": [
+    "monarchy",
+    "anarchy",
+    "patriarch"
+   ]
+  },
+  {
+   "form": "mania",
+   "variants": [
+    "maniac"
+   ],
+   "meaning_zh": "名詞：狂熱",
+   "pos": "n.",
+   "meaning_en": "madness, obsession",
+   "origin": "Greek",
+   "examples": [
+    "kleptomania",
+    "egomaniac"
+   ]
+  },
+  {
+   "form": "nomy",
+   "variants": [
+    "nomics"
+   ],
+   "meaning_zh": "名詞：法則、學科",
+   "pos": "n.",
+   "meaning_en": "law, field",
+   "origin": "Greek",
+   "examples": [
+    "astronomy",
+    "economy",
+    "autonomy"
+   ]
+  },
+  {
+   "form": "pathy",
+   "variants": [
+    "path"
+   ],
+   "meaning_zh": "名詞：感受、疾病",
+   "pos": "n.",
+   "meaning_en": "feeling, disease",
+   "origin": "Greek",
+   "examples": [
+    "sympathy",
+    "empathy",
+    "psychopath"
+   ]
+  },
+  {
+   "form": "phyte",
+   "variants": [],
+   "meaning_zh": "名詞：植物",
+   "pos": "n.",
+   "meaning_en": "plant",
+   "origin": "Greek",
+   "examples": [
+    "neophyte",
+    "epiphyte"
+   ]
+  },
+  {
+   "form": "cratic",
+   "variants": [],
+   "meaning_zh": "形容詞：統治的",
+   "pos": "adj.",
+   "meaning_en": "of rule",
+   "origin": "Greek",
+   "examples": [
+    "democratic",
+    "aristocratic"
+   ]
+  }
+ ]
+}

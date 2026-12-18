@@ -1,0 +1,7955 @@
+[
+ {
+  "forms": [
+   "duc",
+   "duct"
+  ],
+  "meaning_zh": "引導、帶領",
+  "meaning_en": "to lead",
+  "origin": "Latin ducere",
+  "image_zh": "公爵(duke)帶隊前進",
+  "examples": [
+   "conduct",
+   "produce",
+   "educate",
+   "deduce",
+   "induce"
+  ]
+ },
+ {
+  "forms": [
+   "mit",
+   "miss"
+  ],
+  "meaning_zh": "送、投出",
+  "meaning_en": "to send",
+  "origin": "Latin mittere",
+  "image_zh": "飛彈(missile)被發射出去",
+  "examples": [
+   "transmit",
+   "mission",
+   "dismiss",
+   "submit",
+   "emit"
+  ]
+ },
+ {
+  "forms": [
+   "ced",
+   "cede",
+   "ceed",
+   "cess"
+  ],
+  "meaning_zh": "走、讓步",
+  "meaning_en": "to go, yield",
+  "origin": "Latin cedere",
+  "image_zh": "一列隊伍往前走(proceed)",
+  "examples": [
+   "proceed",
+   "exceed",
+   "recede",
+   "access",
+   "process"
+  ]
+ },
+ {
+  "forms": [
+   "spec",
+   "spic",
+   "spect"
+  ],
+  "meaning_zh": "看",
+  "meaning_en": "to look",
+  "origin": "Latin specere",
+  "image_zh": "戴眼鏡(spectacles)仔細看",
+  "examples": [
+   "inspect",
+   "spectator",
+   "conspicuous",
+   "respect",
+   "specimen"
+  ]
+ },
+ {
+  "forms": [
+   "fer",
+   "lat"
+  ],
+  "meaning_zh": "攜帶、承載",
+  "meaning_en": "to carry",
+  "origin": "Latin ferre/latus",
+  "image_zh": "渡輪(ferry)載著貨物過河",
+  "examples": [
+   "transfer",
+   "refer",
+   "infer",
+   "translate",
+   "relate"
+  ]
+ },
+ {
+  "forms": [
+   "pon",
+   "pos",
+   "posit"
+  ],
+  "meaning_zh": "放置",
+  "meaning_en": "to put, place",
+  "origin": "Latin ponere",
+  "image_zh": "把東西擺好姿勢(pose)放在定位",
+  "examples": [
+   "postpone",
+   "deposit",
+   "compose",
+   "position",
+   "component"
+  ]
+ },
+ {
+  "forms": [
+   "cap",
+   "cip",
+   "cept",
+   "ceive"
+  ],
+  "meaning_zh": "拿、抓",
+  "meaning_en": "to take, seize",
+  "origin": "Latin capere",
+  "image_zh": "船長(captain)一把抓住",
+  "examples": [
+   "capture",
+   "receive",
+   "accept",
+   "participate",
+   "capable"
+  ]
+ },
+ {
+  "forms": [
+   "vid",
+   "vis"
+  ],
+  "meaning_zh": "看",
+  "meaning_en": "to see",
+  "origin": "Latin videre",
+  "image_zh": "看影片(video)",
+  "examples": [
+   "vision",
+   "evident",
+   "provide",
+   "visible",
+   "revise"
+  ]
+ },
+ {
+  "forms": [
+   "graph",
+   "gram"
+  ],
+  "meaning_zh": "寫、畫",
+  "meaning_en": "to write, draw",
+  "origin": "Greek graphein",
+  "image_zh": "用筆在紙上畫圖表(graph)",
+  "examples": [
+   "autograph",
+   "biography",
+   "telegram",
+   "diagram",
+   "paragraph"
+  ]
+ },
+ {
+  "forms": [
+   "log",
+   "logy",
+   "logue"
+  ],
+  "meaning_zh": "話語、學科",
+  "meaning_en": "word, study",
+  "origin": "Greek logos",
+  "image_zh": "一群學者對話(dialogue)",
+  "examples": [
+   "biology",
+   "logic",
+   "dialogue",
+   "catalog",
+   "apology"
+  ]
+ },
+ {
+  "forms": [
+   "tract"
+  ],
+  "meaning_zh": "拉、拖",
+  "meaning_en": "to pull, draw",
+  "origin": "Latin trahere",
+  "image_zh": "拖拉機(tractor)拉著車",
+  "examples": [
+   "attract",
+   "distract",
+   "extract",
+   "contract",
+   "subtract"
+  ]
+ },
+ {
+  "forms": [
+   "port"
+  ],
+  "meaning_zh": "搬運",
+  "meaning_en": "to carry",
+  "origin": "Latin portare",
+  "image_zh": "港口(port)工人搬貨",
+  "examples": [
+   "transport",
+   "export",
+   "import",
+   "portable",
+   "support"
+  ]
+ },
+ {
+  "forms": [
+   "struct"
+  ],
+  "meaning_zh": "建造",
+  "meaning_en": "to build",
+  "origin": "Latin struere",
+  "image_zh": "工地蓋結構(structure)",
+  "examples": [
+   "construct",
+   "destroy",
+   "instruct",
+   "obstruct",
+   "infrastructure"
+  ]
+ },
+ {
+  "forms": [
+   "scrib",
+   "script"
+  ],
+  "meaning_zh": "寫",
+  "meaning_en": "to write",
+  "origin": "Latin scribere",
+  "image_zh": "抄寫員(scribe)振筆疾書",
+  "examples": [
+   "describe",
+   "prescribe",
+   "manuscript",
+   "subscribe",
+   "inscription"
+  ]
+ },
+ {
+  "forms": [
+   "ten",
+   "tain",
+   "tent"
+  ],
+  "meaning_zh": "握住、保持",
+  "meaning_en": "to hold",
+  "origin": "Latin tenere",
+  "image_zh": "雙手緊握網球拍(tennis)不放",
+  "examples": [
+   "contain",
+   "retain",
+   "tenant",
+   "content",
+   "maintain"
+  ]
+ },
+ {
+  "forms": [
+   "vert",
+   "vers"
+  ],
+  "meaning_zh": "轉",
+  "meaning_en": "to turn",
+  "origin": "Latin vertere",
+  "image_zh": "車子 U 型迴轉(reverse)",
+  "examples": [
+   "convert",
+   "reverse",
+   "divert",
+   "version",
+   "universe"
+  ]
+ },
+ {
+  "forms": [
+   "pend",
+   "pens"
+  ],
+  "meaning_zh": "懸掛、秤重、付錢",
+  "meaning_en": "to hang, weigh, pay",
+  "origin": "Latin pendere",
+  "image_zh": "鐘擺(pendulum)懸著晃",
+  "examples": [
+   "depend",
+   "suspend",
+   "pendant",
+   "expensive",
+   "compensate"
+  ]
+ },
+ {
+  "forms": [
+   "jac",
+   "ject"
+  ],
+  "meaning_zh": "投擲",
+  "meaning_en": "to throw",
+  "origin": "Latin iacere",
+  "image_zh": "把東西往外丟出去(eject)",
+  "examples": [
+   "project",
+   "reject",
+   "inject",
+   "eject",
+   "subject"
+  ]
+ },
+ {
+  "forms": [
+   "dic",
+   "dict"
+  ],
+  "meaning_zh": "說",
+  "meaning_en": "to say",
+  "origin": "Latin dicere",
+  "image_zh": "字典(dictionary)開口說話",
+  "examples": [
+   "predict",
+   "contradict",
+   "dictate",
+   "verdict",
+   "indicate"
+  ]
+ },
+ {
+  "forms": [
+   "fac",
+   "fic",
+   "fect",
+   "fy"
+  ],
+  "meaning_zh": "做、製造",
+  "meaning_en": "to make, do",
+  "origin": "Latin facere",
+  "image_zh": "工廠(factory)不停製造",
+  "examples": [
+   "factory",
+   "effect",
+   "sufficient",
+   "magnify",
+   "manufacture"
+  ]
+ },
+ {
+  "forms": [
+   "voc",
+   "vok"
+  ],
+  "meaning_zh": "聲音、呼喊",
+  "meaning_en": "voice, to call",
+  "origin": "Latin vocare",
+  "image_zh": "歌手放聲高喊(vocal)",
+  "examples": [
+   "vocal",
+   "advocate",
+   "provoke",
+   "evoke",
+   "vocabulary"
+  ]
+ },
+ {
+  "forms": [
+   "aud",
+   "audi"
+  ],
+  "meaning_zh": "聽",
+  "meaning_en": "to hear",
+  "origin": "Latin audire",
+  "image_zh": "觀眾(audience)豎耳傾聽",
+  "examples": [
+   "audio",
+   "audience",
+   "audible",
+   "auditorium",
+   "audition"
+  ]
+ },
+ {
+  "forms": [
+   "dur"
+  ],
+  "meaning_zh": "持久、堅硬",
+  "meaning_en": "hard, lasting",
+  "origin": "Latin durare",
+  "image_zh": "耐用(durable)的鋼鐵",
+  "examples": [
+   "durable",
+   "duration",
+   "endure",
+   "during",
+   "duress"
+  ]
+ },
+ {
+  "forms": [
+   "gen",
+   "gener"
+  ],
+  "meaning_zh": "出生、種類",
+  "meaning_en": "birth, kind",
+  "origin": "Latin genus/Greek genos",
+  "image_zh": "基因(gene)代代相傳",
+  "examples": [
+   "generate",
+   "genetic",
+   "genius",
+   "genre",
+   "gender"
+  ]
+ },
+ {
+  "forms": [
+   "nat",
+   "nasc"
+  ],
+  "meaning_zh": "出生",
+  "meaning_en": "to be born",
+  "origin": "Latin nasci",
+  "image_zh": "嬰兒出生於故鄉(native)",
+  "examples": [
+   "native",
+   "nation",
+   "nature",
+   "innate",
+   "prenatal"
+  ]
+ },
+ {
+  "forms": [
+   "viv",
+   "vit"
+  ],
+  "meaning_zh": "活、生命",
+  "meaning_en": "to live, life",
+  "origin": "Latin vivere/vita",
+  "image_zh": "維他命(vitamin)讓人活力滿滿",
+  "examples": [
+   "vivid",
+   "survive",
+   "revive",
+   "vital",
+   "vitamin"
+  ]
+ },
+ {
+  "forms": [
+   "bio"
+  ],
+  "meaning_zh": "生命",
+  "meaning_en": "life",
+  "origin": "Greek bios",
+  "image_zh": "顯微鏡下的生物(biology)",
+  "examples": [
+   "biology",
+   "biography",
+   "antibiotic",
+   "biome",
+   "symbiosis"
+  ]
+ },
+ {
+  "forms": [
+   "mort"
+  ],
+  "meaning_zh": "死",
+  "meaning_en": "death",
+  "origin": "Latin mors",
+  "image_zh": "墓碑上刻著死亡(mortal)",
+  "examples": [
+   "mortal",
+   "immortal",
+   "mortgage",
+   "mortuary",
+   "mortify"
+  ]
+ },
+ {
+  "forms": [
+   "cred"
+  ],
+  "meaning_zh": "相信",
+  "meaning_en": "to believe",
+  "origin": "Latin credere",
+  "image_zh": "信用卡(credit card)靠信任",
+  "examples": [
+   "credit",
+   "incredible",
+   "credible",
+   "credential",
+   "creed"
+  ]
+ },
+ {
+  "forms": [
+   "fid"
+  ],
+  "meaning_zh": "信任、信念",
+  "meaning_en": "faith, trust",
+  "origin": "Latin fides",
+  "image_zh": "忠犬Fido 永遠信任主人",
+  "examples": [
+   "confident",
+   "fidelity",
+   "confide",
+   "infidel",
+   "bona fide"
+  ]
+ },
+ {
+  "forms": [
+   "ject"
+  ],
+  "meaning_zh": "投擲",
+  "meaning_en": "to throw",
+  "origin": "Latin iacere",
+  "image_zh": "投手把球丟出去",
+  "examples": [
+   "projectile",
+   "objection",
+   "interject",
+   "dejected",
+   "trajectory"
+  ]
+ },
+ {
+  "forms": [
+   "rupt"
+  ],
+  "meaning_zh": "破裂",
+  "meaning_en": "to break",
+  "origin": "Latin rumpere",
+  "image_zh": "火山爆發(erupt)裂開",
+  "examples": [
+   "erupt",
+   "interrupt",
+   "bankrupt",
+   "corrupt",
+   "disrupt"
+  ]
+ },
+ {
+  "forms": [
+   "flu",
+   "flux"
+  ],
+  "meaning_zh": "流動",
+  "meaning_en": "to flow",
+  "origin": "Latin fluere",
+  "image_zh": "河水流動(fluid)",
+  "examples": [
+   "fluid",
+   "influence",
+   "fluent",
+   "influx",
+   "affluent"
+  ]
+ },
+ {
+  "forms": [
+   "flect",
+   "flex"
+  ],
+  "meaning_zh": "彎曲",
+  "meaning_en": "to bend",
+  "origin": "Latin flectere",
+  "image_zh": "做瑜伽身體很柔軟(flexible)",
+  "examples": [
+   "flexible",
+   "reflect",
+   "deflect",
+   "reflex",
+   "inflection"
+  ]
+ },
+ {
+  "forms": [
+   "frag",
+   "fract"
+  ],
+  "meaning_zh": "破碎",
+  "meaning_en": "to break",
+  "origin": "Latin frangere",
+  "image_zh": "玻璃碎片(fragment)散落",
+  "examples": [
+   "fragile",
+   "fraction",
+   "fracture",
+   "fragment",
+   "infraction"
+  ]
+ },
+ {
+  "forms": [
+   "form"
+  ],
+  "meaning_zh": "形狀",
+  "meaning_en": "shape",
+  "origin": "Latin forma",
+  "image_zh": "用模具壓出形狀",
+  "examples": [
+   "transform",
+   "formula",
+   "uniform",
+   "reform",
+   "conform"
+  ]
+ },
+ {
+  "forms": [
+   "mov",
+   "mot",
+   "mob"
+  ],
+  "meaning_zh": "移動",
+  "meaning_en": "to move",
+  "origin": "Latin movere",
+  "image_zh": "汽車馬達(motor)轉動",
+  "examples": [
+   "motion",
+   "mobile",
+   "remove",
+   "promote",
+   "emotion"
+  ]
+ },
+ {
+  "forms": [
+   "ped",
+   "pod"
+  ],
+  "meaning_zh": "腳",
+  "meaning_en": "foot",
+  "origin": "Latin pes/Greek pous",
+  "image_zh": "行人(pedestrian)用腳走路",
+  "examples": [
+   "pedal",
+   "pedestrian",
+   "tripod",
+   "expedition",
+   "podium"
+  ]
+ },
+ {
+  "forms": [
+   "man",
+   "manu"
+  ],
+  "meaning_zh": "手",
+  "meaning_en": "hand",
+  "origin": "Latin manus",
+  "image_zh": "手工製作(manual)",
+  "examples": [
+   "manual",
+   "manufacture",
+   "manuscript",
+   "manicure",
+   "manipulate"
+  ]
+ },
+ {
+  "forms": [
+   "cord",
+   "cor",
+   "cardi"
+  ],
+  "meaning_zh": "心",
+  "meaning_en": "heart",
+  "origin": "Latin cor/Greek kardia",
+  "image_zh": "手比愛心",
+  "examples": [
+   "cordial",
+   "accord",
+   "record",
+   "courage",
+   "cardiac"
+  ]
+ },
+ {
+  "forms": [
+   "corp",
+   "corpor"
+  ],
+  "meaning_zh": "身體",
+  "meaning_en": "body",
+  "origin": "Latin corpus",
+  "image_zh": "一具屍體(corpse)",
+  "examples": [
+   "corpse",
+   "corporation",
+   "incorporate",
+   "corporal",
+   "corps"
+  ]
+ },
+ {
+  "forms": [
+   "cap",
+   "capit"
+  ],
+  "meaning_zh": "頭",
+  "meaning_en": "head",
+  "origin": "Latin caput",
+  "image_zh": "首都(capital)是國家的頭",
+  "examples": [
+   "capital",
+   "captain",
+   "decapitate",
+   "per capita",
+   "capitalize"
+  ]
+ },
+ {
+  "forms": [
+   "cid",
+   "cis"
+  ],
+  "meaning_zh": "切、殺",
+  "meaning_en": "to cut, kill",
+  "origin": "Latin caedere",
+  "image_zh": "剪刀(scissors)一刀剪下",
+  "examples": [
+   "decide",
+   "precise",
+   "suicide",
+   "incision",
+   "concise"
+  ]
+ },
+ {
+  "forms": [
+   "clud",
+   "clus",
+   "clos"
+  ],
+  "meaning_zh": "關閉",
+  "meaning_en": "to shut",
+  "origin": "Latin claudere",
+  "image_zh": "關上門(close)",
+  "examples": [
+   "include",
+   "exclude",
+   "conclude",
+   "seclude",
+   "closet"
+  ]
+ },
+ {
+  "forms": [
+   "cur",
+   "curs",
+   "cours"
+  ],
+  "meaning_zh": "跑",
+  "meaning_en": "to run",
+  "origin": "Latin currere",
+  "image_zh": "水流(current)奔跑",
+  "examples": [
+   "current",
+   "occur",
+   "excursion",
+   "course",
+   "precursor"
+  ]
+ },
+ {
+  "forms": [
+   "cur"
+  ],
+  "meaning_zh": "關心、照顧",
+  "meaning_en": "care",
+  "origin": "Latin cura",
+  "image_zh": "醫生治療(cure)病人",
+  "examples": [
+   "cure",
+   "secure",
+   "accurate",
+   "curious",
+   "manicure"
+  ]
+ },
+ {
+  "forms": [
+   "dom"
+  ],
+  "meaning_zh": "家、統治",
+  "meaning_en": "house, rule",
+  "origin": "Latin domus/dominus",
+  "image_zh": "國王在城堡(dome)統治",
+  "examples": [
+   "dominate",
+   "domestic",
+   "domain",
+   "kingdom",
+   "dominion"
+  ]
+ },
+ {
+  "forms": [
+   "domin"
+  ],
+  "meaning_zh": "主人、統治",
+  "meaning_en": "master",
+  "origin": "Latin dominus",
+  "image_zh": "骨牌(domino)由主人推倒",
+  "examples": [
+   "dominant",
+   "predominant",
+   "dominion",
+   "domineering",
+   "condominium"
+  ]
+ },
+ {
+  "forms": [
+   "equ"
+  ],
+  "meaning_zh": "相等",
+  "meaning_en": "equal",
+  "origin": "Latin aequus",
+  "image_zh": "天平兩邊平衡",
+  "examples": [
+   "equal",
+   "equation",
+   "equator",
+   "equivalent",
+   "adequate"
+  ]
+ },
+ {
+  "forms": [
+   "fin"
+  ],
+  "meaning_zh": "結束、界限",
+  "meaning_en": "end, limit",
+  "origin": "Latin finis",
+  "image_zh": "賽跑終點線(finish)",
+  "examples": [
+   "finish",
+   "final",
+   "infinite",
+   "define",
+   "confine"
+  ]
+ },
+ {
+  "forms": [
+   "firm"
+  ],
+  "meaning_zh": "堅固",
+  "meaning_en": "strong",
+  "origin": "Latin firmus",
+  "image_zh": "地基堅固(firm)",
+  "examples": [
+   "confirm",
+   "affirm",
+   "firmament",
+   "infirm",
+   "infirmary"
+  ]
+ },
+ {
+  "forms": [
+   "fort"
+  ],
+  "meaning_zh": "強",
+  "meaning_en": "strong",
+  "origin": "Latin fortis",
+  "image_zh": "堅固的堡壘(fort)",
+  "examples": [
+   "fortress",
+   "comfort",
+   "effort",
+   "fortify",
+   "fortitude"
+  ]
+ },
+ {
+  "forms": [
+   "grad",
+   "gress"
+  ],
+  "meaning_zh": "步、走",
+  "meaning_en": "step, go",
+  "origin": "Latin gradi",
+  "image_zh": "一步一步爬上階梯(grade)",
+  "examples": [
+   "progress",
+   "graduate",
+   "gradual",
+   "aggressive",
+   "congress"
+  ]
+ },
+ {
+  "forms": [
+   "grat"
+  ],
+  "meaning_zh": "感謝、高興",
+  "meaning_en": "pleasing, thanks",
+  "origin": "Latin gratus",
+  "image_zh": "收到禮物感激(grateful)",
+  "examples": [
+   "grateful",
+   "gratitude",
+   "congratulate",
+   "gratify",
+   "gratuity"
+  ]
+ },
+ {
+  "forms": [
+   "grav"
+  ],
+  "meaning_zh": "重",
+  "meaning_en": "heavy",
+  "origin": "Latin gravis",
+  "image_zh": "地心引力(gravity)往下拉",
+  "examples": [
+   "gravity",
+   "grave",
+   "aggravate",
+   "gravitate",
+   "gravel"
+  ]
+ },
+ {
+  "forms": [
+   "hab",
+   "hib"
+  ],
+  "meaning_zh": "擁有、居住",
+  "meaning_en": "to have, hold",
+  "origin": "Latin habere",
+  "image_zh": "習慣(habit)住在同一處",
+  "examples": [
+   "habit",
+   "inhabit",
+   "exhibit",
+   "prohibit",
+   "habitat"
+  ]
+ },
+ {
+  "forms": [
+   "jud",
+   "jur",
+   "jus"
+  ],
+  "meaning_zh": "法律、判斷",
+  "meaning_en": "law, judge",
+  "origin": "Latin ius/iudex",
+  "image_zh": "法官(judge)敲法槌",
+  "examples": [
+   "judge",
+   "justice",
+   "jury",
+   "prejudice",
+   "injure"
+  ]
+ },
+ {
+  "forms": [
+   "junct",
+   "join"
+  ],
+  "meaning_zh": "連接",
+  "meaning_en": "to join",
+  "origin": "Latin iungere",
+  "image_zh": "十字路口(junction)交會",
+  "examples": [
+   "junction",
+   "conjunction",
+   "adjunct",
+   "joint",
+   "juncture"
+  ]
+ },
+ {
+  "forms": [
+   "lect",
+   "leg",
+   "lig"
+  ],
+  "meaning_zh": "選擇、讀、收集",
+  "meaning_en": "to choose, read",
+  "origin": "Latin legere",
+  "image_zh": "在選舉(election)中挑人",
+  "examples": [
+   "select",
+   "collect",
+   "elect",
+   "legible",
+   "intelligent"
+  ]
+ },
+ {
+  "forms": [
+   "leg"
+  ],
+  "meaning_zh": "法律",
+  "meaning_en": "law",
+  "origin": "Latin lex",
+  "image_zh": "合法(legal)的文件蓋章",
+  "examples": [
+   "legal",
+   "legislate",
+   "legitimate",
+   "privilege",
+   "illegal"
+  ]
+ },
+ {
+  "forms": [
+   "lev"
+  ],
+  "meaning_zh": "舉起、輕",
+  "meaning_en": "to lift, light",
+  "origin": "Latin levare",
+  "image_zh": "電梯(elevator)往上升",
+  "examples": [
+   "elevate",
+   "lever",
+   "relieve",
+   "levitate",
+   "alleviate"
+  ]
+ },
+ {
+  "forms": [
+   "liber"
+  ],
+  "meaning_zh": "自由",
+  "meaning_en": "free",
+  "origin": "Latin liber",
+  "image_zh": "自由女神舉火把(liberty)",
+  "examples": [
+   "liberty",
+   "liberal",
+   "liberate",
+   "deliberate",
+   "libertine"
+  ]
+ },
+ {
+  "forms": [
+   "loc"
+  ],
+  "meaning_zh": "地方",
+  "meaning_en": "place",
+  "origin": "Latin locus",
+  "image_zh": "地圖上的定位點(location)",
+  "examples": [
+   "location",
+   "local",
+   "allocate",
+   "locomotive",
+   "dislocate"
+  ]
+ },
+ {
+  "forms": [
+   "loqu",
+   "locut"
+  ],
+  "meaning_zh": "說話",
+  "meaning_en": "to speak",
+  "origin": "Latin loqui",
+  "image_zh": "腹語師(ventriloquist)講話",
+  "examples": [
+   "eloquent",
+   "colloquial",
+   "loquacious",
+   "soliloquy",
+   "elocution"
+  ]
+ },
+ {
+  "forms": [
+   "lumin",
+   "luc",
+   "lux"
+  ],
+  "meaning_zh": "光",
+  "meaning_en": "light",
+  "origin": "Latin lux/lumen",
+  "image_zh": "手電筒照亮(illuminate)",
+  "examples": [
+   "illuminate",
+   "luminous",
+   "lucid",
+   "translucent",
+   "elucidate"
+  ]
+ },
+ {
+  "forms": [
+   "magn",
+   "maj",
+   "max"
+  ],
+  "meaning_zh": "大",
+  "meaning_en": "great",
+  "origin": "Latin magnus",
+  "image_zh": "放大鏡(magnify)放大",
+  "examples": [
+   "magnify",
+   "magnificent",
+   "majority",
+   "maximum",
+   "magnitude"
+  ]
+ },
+ {
+  "forms": [
+   "mal",
+   "male"
+  ],
+  "meaning_zh": "壞",
+  "meaning_en": "bad",
+  "origin": "Latin malus",
+  "image_zh": "惡意軟體(malware)",
+  "examples": [
+   "malfunction",
+   "malicious",
+   "malnutrition",
+   "malaria",
+   "malevolent"
+  ]
+ },
+ {
+  "forms": [
+   "mand",
+   "mend"
+  ],
+  "meaning_zh": "命令、委託",
+  "meaning_en": "to order",
+  "origin": "Latin mandare",
+  "image_zh": "將軍下命令(command)",
+  "examples": [
+   "command",
+   "demand",
+   "mandate",
+   "recommend",
+   "mandatory"
+  ]
+ },
+ {
+  "forms": [
+   "medi"
+  ],
+  "meaning_zh": "中間",
+  "meaning_en": "middle",
+  "origin": "Latin medius",
+  "image_zh": "站在正中間調解(mediate)",
+  "examples": [
+   "medium",
+   "mediate",
+   "medieval",
+   "intermediate",
+   "immediate"
+  ]
+ },
+ {
+  "forms": [
+   "memor",
+   "mem"
+  ],
+  "meaning_zh": "記憶",
+  "meaning_en": "memory",
+  "origin": "Latin memor",
+  "image_zh": "記憶卡(memory)存回憶",
+  "examples": [
+   "memory",
+   "remember",
+   "memorial",
+   "commemorate",
+   "memo"
+  ]
+ },
+ {
+  "forms": [
+   "ment"
+  ],
+  "meaning_zh": "心智",
+  "meaning_en": "mind",
+  "origin": "Latin mens",
+  "image_zh": "頭腦裡的想法(mental)",
+  "examples": [
+   "mental",
+   "mention",
+   "dementia",
+   "mentality",
+   "comment"
+  ]
+ },
+ {
+  "forms": [
+   "merg",
+   "mers"
+  ],
+  "meaning_zh": "沉、浸",
+  "meaning_en": "to dip, sink",
+  "origin": "Latin mergere",
+  "image_zh": "潛水艇沉入水中(submerge)",
+  "examples": [
+   "merge",
+   "emerge",
+   "submerge",
+   "immerse",
+   "emergency"
+  ]
+ },
+ {
+  "forms": [
+   "meter",
+   "metr"
+  ],
+  "meaning_zh": "測量",
+  "meaning_en": "measure",
+  "origin": "Greek metron",
+  "image_zh": "捲尺量長度(meter)",
+  "examples": [
+   "thermometer",
+   "diameter",
+   "symmetry",
+   "metric",
+   "geometry"
+  ]
+ },
+ {
+  "forms": [
+   "migr"
+  ],
+  "meaning_zh": "遷移",
+  "meaning_en": "to move, wander",
+  "origin": "Latin migrare",
+  "image_zh": "候鳥遷徙(migrate)",
+  "examples": [
+   "migrate",
+   "immigrant",
+   "emigrate",
+   "migratory",
+   "transmigration"
+  ]
+ },
+ {
+  "forms": [
+   "min"
+  ],
+  "meaning_zh": "小",
+  "meaning_en": "small",
+  "origin": "Latin minor",
+  "image_zh": "迷你(mini)小車",
+  "examples": [
+   "minimum",
+   "minor",
+   "diminish",
+   "minute",
+   "miniature"
+  ]
+ },
+ {
+  "forms": [
+   "mir",
+   "mira"
+  ],
+  "meaning_zh": "驚奇、看",
+  "meaning_en": "to wonder",
+  "origin": "Latin mirari",
+  "image_zh": "照鏡子(mirror)驚呼",
+  "examples": [
+   "admire",
+   "miracle",
+   "mirror",
+   "mirage",
+   "marvel"
+  ]
+ },
+ {
+  "forms": [
+   "misc",
+   "mix"
+  ],
+  "meaning_zh": "混合",
+  "meaning_en": "to mix",
+  "origin": "Latin miscere",
+  "image_zh": "果汁機混合(mix)",
+  "examples": [
+   "mixture",
+   "miscellaneous",
+   "promiscuous",
+   "mixer",
+   "admixture"
+  ]
+ },
+ {
+  "forms": [
+   "mon",
+   "monit"
+  ],
+  "meaning_zh": "警告、提醒",
+  "meaning_en": "to warn",
+  "origin": "Latin monere",
+  "image_zh": "監視器(monitor)提醒你",
+  "examples": [
+   "monitor",
+   "admonish",
+   "monument",
+   "premonition",
+   "summon"
+  ]
+ },
+ {
+  "forms": [
+   "monstr"
+  ],
+  "meaning_zh": "顯示",
+  "meaning_en": "to show",
+  "origin": "Latin monstrare",
+  "image_zh": "示範(demonstrate)給大家看",
+  "examples": [
+   "demonstrate",
+   "monster",
+   "remonstrate",
+   "monstrous",
+   "demonstrable"
+  ]
+ },
+ {
+  "forms": [
+   "mun",
+   "muni"
+  ],
+  "meaning_zh": "公共、義務",
+  "meaning_en": "common, duty",
+  "origin": "Latin munus",
+  "image_zh": "社區(community)大家共享",
+  "examples": [
+   "community",
+   "communicate",
+   "municipal",
+   "immune",
+   "common"
+  ]
+ },
+ {
+  "forms": [
+   "mut"
+  ],
+  "meaning_zh": "改變",
+  "meaning_en": "to change",
+  "origin": "Latin mutare",
+  "image_zh": "變種人(mutant)突變",
+  "examples": [
+   "mutate",
+   "mutual",
+   "commute",
+   "mutation",
+   "immutable"
+  ]
+ },
+ {
+  "forms": [
+   "nav"
+  ],
+  "meaning_zh": "船",
+  "meaning_en": "ship",
+  "origin": "Latin navis",
+  "image_zh": "海軍(navy)開船",
+  "examples": [
+   "navy",
+   "navigate",
+   "naval",
+   "navigation",
+   "circumnavigate"
+  ]
+ },
+ {
+  "forms": [
+   "neg"
+  ],
+  "meaning_zh": "否定",
+  "meaning_en": "to deny",
+  "origin": "Latin negare",
+  "image_zh": "搖頭說不(negative)",
+  "examples": [
+   "negative",
+   "neglect",
+   "negate",
+   "renegade",
+   "negotiate"
+  ]
+ },
+ {
+  "forms": [
+   "nov"
+  ],
+  "meaning_zh": "新",
+  "meaning_en": "new",
+  "origin": "Latin novus",
+  "image_zh": "新小說(novel)上市",
+  "examples": [
+   "novel",
+   "innovate",
+   "renovate",
+   "novice",
+   "nova"
+  ]
+ },
+ {
+  "forms": [
+   "nom",
+   "nomin"
+  ],
+  "meaning_zh": "名字",
+  "meaning_en": "name",
+  "origin": "Latin nomen",
+  "image_zh": "提名(nominate)時喊名字",
+  "examples": [
+   "nominate",
+   "nominal",
+   "denomination",
+   "nominee",
+   "ignominy"
+  ]
+ },
+ {
+  "forms": [
+   "noun",
+   "nunc"
+  ],
+  "meaning_zh": "宣告",
+  "meaning_en": "to announce",
+  "origin": "Latin nuntiare",
+  "image_zh": "廣播宣布(announce)",
+  "examples": [
+   "announce",
+   "pronounce",
+   "denounce",
+   "renounce",
+   "enunciate"
+  ]
+ },
+ {
+  "forms": [
+   "numer"
+  ],
+  "meaning_zh": "數",
+  "meaning_en": "number",
+  "origin": "Latin numerus",
+  "image_zh": "一堆數字(numeral)",
+  "examples": [
+   "numerous",
+   "numeral",
+   "enumerate",
+   "innumerable",
+   "numerical"
+  ]
+ },
+ {
+  "forms": [
+   "oper"
+  ],
+  "meaning_zh": "工作",
+  "meaning_en": "work",
+  "origin": "Latin opus",
+  "image_zh": "機器操作(operate)",
+  "examples": [
+   "operate",
+   "cooperate",
+   "opera",
+   "operation",
+   "operative"
+  ]
+ },
+ {
+  "forms": [
+   "pac",
+   "pea"
+  ],
+  "meaning_zh": "和平",
+  "meaning_en": "peace",
+  "origin": "Latin pax",
+  "image_zh": "和平鴿啣橄欖枝",
+  "examples": [
+   "pacify",
+   "pacific",
+   "peace",
+   "appease",
+   "pact"
+  ]
+ },
+ {
+  "forms": [
+   "par"
+  ],
+  "meaning_zh": "準備、相等",
+  "meaning_en": "to prepare, equal",
+  "origin": "Latin parare/par",
+  "image_zh": "準備(prepare)行李",
+  "examples": [
+   "prepare",
+   "repair",
+   "separate",
+   "compare",
+   "parity"
+  ]
+ },
+ {
+  "forms": [
+   "part"
+  ],
+  "meaning_zh": "部分",
+  "meaning_en": "part",
+  "origin": "Latin pars",
+  "image_zh": "一塊披薩切成幾份",
+  "examples": [
+   "particle",
+   "partial",
+   "depart",
+   "partition",
+   "participate"
+  ]
+ },
+ {
+  "forms": [
+   "pass",
+   "pat"
+  ],
+  "meaning_zh": "感受、忍受",
+  "meaning_en": "to feel, suffer",
+  "origin": "Latin pati",
+  "image_zh": "病人(patient)默默忍受",
+  "examples": [
+   "passion",
+   "patient",
+   "compassion",
+   "passive",
+   "sympathy"
+  ]
+ },
+ {
+  "forms": [
+   "path",
+   "pathy"
+  ],
+  "meaning_zh": "感受、疾病",
+  "meaning_en": "feeling, disease",
+  "origin": "Greek pathos",
+  "image_zh": "同情(sympathy)的眼淚",
+  "examples": [
+   "sympathy",
+   "empathy",
+   "pathology",
+   "apathy",
+   "telepathy"
+  ]
+ },
+ {
+  "forms": [
+   "patr",
+   "pater"
+  ],
+  "meaning_zh": "父親",
+  "meaning_en": "father",
+  "origin": "Latin pater",
+  "image_zh": "爸爸是一家之主(paternal)",
+  "examples": [
+   "paternal",
+   "patriot",
+   "patron",
+   "patriarch",
+   "expatriate"
+  ]
+ },
+ {
+  "forms": [
+   "matr",
+   "mater"
+  ],
+  "meaning_zh": "母親",
+  "meaning_en": "mother",
+  "origin": "Latin mater",
+  "image_zh": "媽媽抱著寶寶(maternal)",
+  "examples": [
+   "maternal",
+   "matrix",
+   "matriarch",
+   "matron",
+   "alma mater"
+  ]
+ },
+ {
+  "forms": [
+   "pel",
+   "puls"
+  ],
+  "meaning_zh": "推、驅動",
+  "meaning_en": "to drive, push",
+  "origin": "Latin pellere",
+  "image_zh": "螺旋槳(propeller)推船前進",
+  "examples": [
+   "propel",
+   "expel",
+   "compel",
+   "repel",
+   "impulse"
+  ]
+ },
+ {
+  "forms": [
+   "pet",
+   "peti"
+  ],
+  "meaning_zh": "尋求、追求",
+  "meaning_en": "to seek",
+  "origin": "Latin petere",
+  "image_zh": "寵物(pet)追著球跑",
+  "examples": [
+   "compete",
+   "petition",
+   "appetite",
+   "repetition",
+   "competent"
+  ]
+ },
+ {
+  "forms": [
+   "plic",
+   "plex",
+   "ply"
+  ],
+  "meaning_zh": "摺疊",
+  "meaning_en": "to fold",
+  "origin": "Latin plicare",
+  "image_zh": "把紙摺好幾層",
+  "examples": [
+   "complicated",
+   "duplicate",
+   "explicit",
+   "complex",
+   "apply"
+  ]
+ },
+ {
+  "forms": [
+   "plen",
+   "plet"
+  ],
+  "meaning_zh": "充滿",
+  "meaning_en": "to fill",
+  "origin": "Latin plere",
+  "image_zh": "杯子裝滿(complete)",
+  "examples": [
+   "complete",
+   "plenty",
+   "deplete",
+   "replenish",
+   "supplement"
+  ]
+ },
+ {
+  "forms": [
+   "popul",
+   "publ"
+  ],
+  "meaning_zh": "人民",
+  "meaning_en": "people",
+  "origin": "Latin populus",
+  "image_zh": "人口(population)擁擠",
+  "examples": [
+   "population",
+   "popular",
+   "public",
+   "publish",
+   "republic"
+  ]
+ },
+ {
+  "forms": [
+   "press"
+  ],
+  "meaning_zh": "壓",
+  "meaning_en": "to press",
+  "origin": "Latin premere",
+  "image_zh": "用力按壓按鈕",
+  "examples": [
+   "pressure",
+   "express",
+   "impress",
+   "depress",
+   "suppress"
+  ]
+ },
+ {
+  "forms": [
+   "prim",
+   "prin"
+  ],
+  "meaning_zh": "第一",
+  "meaning_en": "first",
+  "origin": "Latin primus",
+  "image_zh": "小學(primary school)第一步",
+  "examples": [
+   "primary",
+   "prime",
+   "primitive",
+   "principal",
+   "principle"
+  ]
+ },
+ {
+  "forms": [
+   "prob",
+   "prov"
+  ],
+  "meaning_zh": "測試、證明",
+  "meaning_en": "to test, prove",
+  "origin": "Latin probare",
+  "image_zh": "用探針(probe)測試",
+  "examples": [
+   "prove",
+   "probe",
+   "approve",
+   "probable",
+   "improve"
+  ]
+ },
+ {
+  "forms": [
+   "quer",
+   "quir",
+   "quest",
+   "quis"
+  ],
+  "meaning_zh": "詢問、尋求",
+  "meaning_en": "to ask, seek",
+  "origin": "Latin quaerere",
+  "image_zh": "勇者展開任務(quest)",
+  "examples": [
+   "question",
+   "inquire",
+   "request",
+   "conquer",
+   "acquire"
+  ]
+ },
+ {
+  "forms": [
+   "rect",
+   "reg"
+  ],
+  "meaning_zh": "直、統治",
+  "meaning_en": "straight, rule",
+  "origin": "Latin regere",
+  "image_zh": "用直尺(ruler)畫直線",
+  "examples": [
+   "correct",
+   "direct",
+   "erect",
+   "regulate",
+   "region"
+  ]
+ },
+ {
+  "forms": [
+   "sci"
+  ],
+  "meaning_zh": "知道",
+  "meaning_en": "to know",
+  "origin": "Latin scire",
+  "image_zh": "科學家(scientist)做實驗",
+  "examples": [
+   "science",
+   "conscious",
+   "conscience",
+   "omniscient",
+   "prescient"
+  ]
+ },
+ {
+  "forms": [
+   "sec",
+   "sect",
+   "seg"
+  ],
+  "meaning_zh": "切",
+  "meaning_en": "to cut",
+  "origin": "Latin secare",
+  "image_zh": "切開成幾區(section)",
+  "examples": [
+   "section",
+   "insect",
+   "dissect",
+   "segment",
+   "intersect"
+  ]
+ },
+ {
+  "forms": [
+   "sed",
+   "sid",
+   "sess"
+  ],
+  "meaning_zh": "坐",
+  "meaning_en": "to sit",
+  "origin": "Latin sedere",
+  "image_zh": "坐在會議(session)椅子上",
+  "examples": [
+   "reside",
+   "preside",
+   "session",
+   "sediment",
+   "subsidy"
+  ]
+ },
+ {
+  "forms": [
+   "sens",
+   "sent"
+  ],
+  "meaning_zh": "感覺",
+  "meaning_en": "to feel",
+  "origin": "Latin sentire",
+  "image_zh": "感應器(sensor)偵測",
+  "examples": [
+   "sense",
+   "sensitive",
+   "sentiment",
+   "consent",
+   "resent"
+  ]
+ },
+ {
+  "forms": [
+   "sequ",
+   "secu"
+  ],
+  "meaning_zh": "跟隨",
+  "meaning_en": "to follow",
+  "origin": "Latin sequi",
+  "image_zh": "續集(sequel)跟在後面",
+  "examples": [
+   "sequence",
+   "consequence",
+   "sequel",
+   "subsequent",
+   "persecute"
+  ]
+ },
+ {
+  "forms": [
+   "serv"
+  ],
+  "meaning_zh": "服務、保存",
+  "meaning_en": "to serve, keep",
+  "origin": "Latin servare/servire",
+  "image_zh": "服務生(server)端盤子",
+  "examples": [
+   "service",
+   "conserve",
+   "preserve",
+   "observe",
+   "reserve"
+  ]
+ },
+ {
+  "forms": [
+   "sign"
+  ],
+  "meaning_zh": "記號",
+  "meaning_en": "mark",
+  "origin": "Latin signum",
+  "image_zh": "交通號誌(sign)",
+  "examples": [
+   "signal",
+   "signature",
+   "design",
+   "assign",
+   "significant"
+  ]
+ },
+ {
+  "forms": [
+   "simil",
+   "simul",
+   "sembl"
+  ],
+  "meaning_zh": "相似、同時",
+  "meaning_en": "like, same",
+  "origin": "Latin similis",
+  "image_zh": "兩隻長得像的雙胞胎",
+  "examples": [
+   "similar",
+   "simulate",
+   "assemble",
+   "resemble",
+   "simultaneous"
+  ]
+ },
+ {
+  "forms": [
+   "sist",
+   "sta",
+   "stat",
+   "stit"
+  ],
+  "meaning_zh": "站立",
+  "meaning_en": "to stand",
+  "origin": "Latin stare/sistere",
+  "image_zh": "雕像(statue)站著不動",
+  "examples": [
+   "insist",
+   "resist",
+   "consist",
+   "stable",
+   "institute"
+  ]
+ },
+ {
+  "forms": [
+   "solv",
+   "solu"
+  ],
+  "meaning_zh": "鬆開、解決",
+  "meaning_en": "to loosen",
+  "origin": "Latin solvere",
+  "image_zh": "鹽溶解(dissolve)在水中",
+  "examples": [
+   "solve",
+   "dissolve",
+   "solution",
+   "resolve",
+   "absolute"
+  ]
+ },
+ {
+  "forms": [
+   "son"
+  ],
+  "meaning_zh": "聲音",
+  "meaning_en": "sound",
+  "origin": "Latin sonus",
+  "image_zh": "音波(sonar)嗶嗶響",
+  "examples": [
+   "sonic",
+   "sonar",
+   "resonate",
+   "unison",
+   "sonnet"
+  ]
+ },
+ {
+  "forms": [
+   "spir"
+  ],
+  "meaning_zh": "呼吸",
+  "meaning_en": "to breathe",
+  "origin": "Latin spirare",
+  "image_zh": "深呼吸吸入靈感(inspire)",
+  "examples": [
+   "inspire",
+   "respiration",
+   "expire",
+   "conspire",
+   "spirit"
+  ]
+ },
+ {
+  "forms": [
+   "string",
+   "strict"
+  ],
+  "meaning_zh": "拉緊",
+  "meaning_en": "to draw tight",
+  "origin": "Latin stringere",
+  "image_zh": "把繩子拉緊(strict)",
+  "examples": [
+   "strict",
+   "restrict",
+   "constrict",
+   "stringent",
+   "district"
+  ]
+ },
+ {
+  "forms": [
+   "sum",
+   "sumpt"
+  ],
+  "meaning_zh": "拿、用",
+  "meaning_en": "to take",
+  "origin": "Latin sumere",
+  "image_zh": "消費者(consumer)拿東西",
+  "examples": [
+   "consume",
+   "assume",
+   "presume",
+   "resume",
+   "consumption"
+  ]
+ },
+ {
+  "forms": [
+   "tang",
+   "tact",
+   "tig"
+  ],
+  "meaning_zh": "接觸",
+  "meaning_en": "to touch",
+  "origin": "Latin tangere",
+  "image_zh": "用手觸碰(contact)",
+  "examples": [
+   "contact",
+   "tangible",
+   "intact",
+   "tactile",
+   "contagious"
+  ]
+ },
+ {
+  "forms": [
+   "tempor"
+  ],
+  "meaning_zh": "時間",
+  "meaning_en": "time",
+  "origin": "Latin tempus",
+  "image_zh": "時鐘滴答(temporary)",
+  "examples": [
+   "temporary",
+   "contemporary",
+   "tempo",
+   "temporal",
+   "extemporaneous"
+  ]
+ },
+ {
+  "forms": [
+   "tend",
+   "tens",
+   "tent"
+  ],
+  "meaning_zh": "伸展",
+  "meaning_en": "to stretch",
+  "origin": "Latin tendere",
+  "image_zh": "撐開帳篷(tent)",
+  "examples": [
+   "extend",
+   "tension",
+   "attend",
+   "intend",
+   "pretend"
+  ]
+ },
+ {
+  "forms": [
+   "terr"
+  ],
+  "meaning_zh": "土地",
+  "meaning_en": "earth",
+  "origin": "Latin terra",
+  "image_zh": "領土(territory)地圖",
+  "examples": [
+   "territory",
+   "terrain",
+   "terrestrial",
+   "Mediterranean",
+   "subterranean"
+  ]
+ },
+ {
+  "forms": [
+   "tort"
+  ],
+  "meaning_zh": "扭曲",
+  "meaning_en": "to twist",
+  "origin": "Latin torquere",
+  "image_zh": "扭曲的麻花捲",
+  "examples": [
+   "distort",
+   "torture",
+   "tortoise",
+   "contort",
+   "retort"
+  ]
+ },
+ {
+  "forms": [
+   "tox"
+  ],
+  "meaning_zh": "毒",
+  "meaning_en": "poison",
+  "origin": "Greek toxikon",
+  "image_zh": "骷髏頭毒瓶(toxic)",
+  "examples": [
+   "toxic",
+   "toxin",
+   "intoxicate",
+   "detox",
+   "antitoxin"
+  ]
+ },
+ {
+  "forms": [
+   "trib"
+  ],
+  "meaning_zh": "給予、分配",
+  "meaning_en": "to give",
+  "origin": "Latin tribuere",
+  "image_zh": "部落(tribe)分配食物",
+  "examples": [
+   "contribute",
+   "distribute",
+   "attribute",
+   "tribute",
+   "tributary"
+  ]
+ },
+ {
+  "forms": [
+   "trud",
+   "trus"
+  ],
+  "meaning_zh": "推",
+  "meaning_en": "to thrust",
+  "origin": "Latin trudere",
+  "image_zh": "侵入者(intruder)硬擠進門",
+  "examples": [
+   "intrude",
+   "protrude",
+   "extrude",
+   "obtrusive",
+   "abstruse"
+  ]
+ },
+ {
+  "forms": [
+   "turb"
+  ],
+  "meaning_zh": "攪亂",
+  "meaning_en": "to disturb",
+  "origin": "Latin turbare",
+  "image_zh": "亂流(turbulence)讓飛機搖晃",
+  "examples": [
+   "disturb",
+   "turbulent",
+   "perturb",
+   "turbine",
+   "turbid"
+  ]
+ },
+ {
+  "forms": [
+   "umbr"
+  ],
+  "meaning_zh": "影子",
+  "meaning_en": "shade",
+  "origin": "Latin umbra",
+  "image_zh": "撐雨傘(umbrella)遮陽",
+  "examples": [
+   "umbrella",
+   "umbrage",
+   "penumbra",
+   "adumbrate",
+   "somber"
+  ]
+ },
+ {
+  "forms": [
+   "uni"
+  ],
+  "meaning_zh": "一",
+  "meaning_en": "one",
+  "origin": "Latin unus",
+  "image_zh": "獨角獸(unicorn)只有一隻角",
+  "examples": [
+   "unique",
+   "unite",
+   "uniform",
+   "universe",
+   "unanimous"
+  ]
+ },
+ {
+  "forms": [
+   "vac",
+   "van"
+  ],
+  "meaning_zh": "空",
+  "meaning_en": "empty",
+  "origin": "Latin vacare",
+  "image_zh": "吸塵器(vacuum)把灰塵吸空",
+  "examples": [
+   "vacant",
+   "vacuum",
+   "vacation",
+   "evacuate",
+   "vanish"
+  ]
+ },
+ {
+  "forms": [
+   "val",
+   "vail"
+  ],
+  "meaning_zh": "價值、強壯",
+  "meaning_en": "worth, strong",
+  "origin": "Latin valere",
+  "image_zh": "珍貴的寶物(valuable)",
+  "examples": [
+   "value",
+   "valid",
+   "evaluate",
+   "prevail",
+   "available"
+  ]
+ },
+ {
+  "forms": [
+   "ven",
+   "vent"
+  ],
+  "meaning_zh": "來",
+  "meaning_en": "to come",
+  "origin": "Latin venire",
+  "image_zh": "大家一起來參加活動(event)",
+  "examples": [
+   "event",
+   "convene",
+   "prevent",
+   "invent",
+   "adventure"
+  ]
+ },
+ {
+  "forms": [
+   "ver"
+  ],
+  "meaning_zh": "真實",
+  "meaning_en": "true",
+  "origin": "Latin verus",
+  "image_zh": "法官的判決(verdict)為真",
+  "examples": [
+   "verify",
+   "verdict",
+   "very",
+   "veracity",
+   "aver"
+  ]
+ },
+ {
+  "forms": [
+   "via",
+   "vey",
+   "voy"
+  ],
+  "meaning_zh": "路",
+  "meaning_en": "way",
+  "origin": "Latin via",
+  "image_zh": "走高架橋(viaduct)",
+  "examples": [
+   "via",
+   "convey",
+   "voyage",
+   "deviate",
+   "obvious"
+  ]
+ },
+ {
+  "forms": [
+   "vinc",
+   "vict"
+  ],
+  "meaning_zh": "征服",
+  "meaning_en": "to conquer",
+  "origin": "Latin vincere",
+  "image_zh": "勝利(victory)手勢",
+  "examples": [
+   "victory",
+   "convince",
+   "invincible",
+   "evict",
+   "province"
+  ]
+ },
+ {
+  "forms": [
+   "volv",
+   "volu"
+  ],
+  "meaning_zh": "捲、轉",
+  "meaning_en": "to roll",
+  "origin": "Latin volvere",
+  "image_zh": "左輪手槍(revolver)轉動",
+  "examples": [
+   "revolve",
+   "evolve",
+   "involve",
+   "volume",
+   "revolution"
+  ]
+ },
+ {
+  "forms": [
+   "vol"
+  ],
+  "meaning_zh": "意願",
+  "meaning_en": "will, wish",
+  "origin": "Latin volo",
+  "image_zh": "志工(volunteer)自願幫忙",
+  "examples": [
+   "volunteer",
+   "voluntary",
+   "benevolent",
+   "malevolent",
+   "volition"
+  ]
+ },
+ {
+  "forms": [
+   "vor"
+  ],
+  "meaning_zh": "吞食",
+  "meaning_en": "to eat",
+  "origin": "Latin vorare",
+  "image_zh": "大胃王狼吞虎嚥(devour)",
+  "examples": [
+   "devour",
+   "carnivore",
+   "herbivore",
+   "omnivore",
+   "voracious"
+  ]
+ },
+ {
+  "forms": [
+   "ag",
+   "act"
+  ],
+  "meaning_zh": "做、驅動",
+  "meaning_en": "to do, drive",
+  "origin": "Latin agere",
+  "image_zh": "演員(actor)上台演",
+  "examples": [
+   "act",
+   "agent",
+   "agenda",
+   "react",
+   "agile"
+  ]
+ },
+ {
+  "forms": [
+   "alter",
+   "alt"
+  ],
+  "meaning_zh": "其他",
+  "meaning_en": "other",
+  "origin": "Latin alter",
+  "image_zh": "換另一條路(alternative)",
+  "examples": [
+   "alter",
+   "alternative",
+   "altruism",
+   "alien",
+   "alternate"
+  ]
+ },
+ {
+  "forms": [
+   "alt"
+  ],
+  "meaning_zh": "高",
+  "meaning_en": "high",
+  "origin": "Latin altus",
+  "image_zh": "飛機高度(altitude)",
+  "examples": [
+   "altitude",
+   "exalt",
+   "altar",
+   "alto",
+   "altimeter"
+  ]
+ },
+ {
+  "forms": [
+   "am",
+   "amor"
+  ],
+  "meaning_zh": "愛",
+  "meaning_en": "love",
+  "origin": "Latin amare",
+  "image_zh": "邱比特射箭(amorous)",
+  "examples": [
+   "amiable",
+   "amateur",
+   "amorous",
+   "enamored",
+   "amity"
+  ]
+ },
+ {
+  "forms": [
+   "anim"
+  ],
+  "meaning_zh": "生命、心靈",
+  "meaning_en": "life, mind",
+  "origin": "Latin anima",
+  "image_zh": "動畫(animation)讓角色活起來",
+  "examples": [
+   "animal",
+   "animate",
+   "unanimous",
+   "animosity",
+   "inanimate"
+  ]
+ },
+ {
+  "forms": [
+   "ann",
+   "enn"
+  ],
+  "meaning_zh": "年",
+  "meaning_en": "year",
+  "origin": "Latin annus",
+  "image_zh": "週年(anniversary)蛋糕",
+  "examples": [
+   "annual",
+   "anniversary",
+   "annals",
+   "perennial",
+   "millennium"
+  ]
+ },
+ {
+  "forms": [
+   "anthrop"
+  ],
+  "meaning_zh": "人類",
+  "meaning_en": "human",
+  "origin": "Greek anthropos",
+  "image_zh": "人類學家研究原始人",
+  "examples": [
+   "anthropology",
+   "philanthropy",
+   "misanthrope",
+   "anthropoid",
+   "anthropomorphic"
+  ]
+ },
+ {
+  "forms": [
+   "aqu"
+  ],
+  "meaning_zh": "水",
+  "meaning_en": "water",
+  "origin": "Latin aqua",
+  "image_zh": "水族館(aquarium)的魚",
+  "examples": [
+   "aquarium",
+   "aquatic",
+   "aqueduct",
+   "aquamarine",
+   "aqueous"
+  ]
+ },
+ {
+  "forms": [
+   "arch"
+  ],
+  "meaning_zh": "統治、首要",
+  "meaning_en": "chief, rule",
+  "origin": "Greek arkhein",
+  "image_zh": "國王頭戴皇冠(monarch)",
+  "examples": [
+   "monarch",
+   "anarchy",
+   "archbishop",
+   "hierarchy",
+   "archetype"
+  ]
+ },
+ {
+  "forms": [
+   "arch",
+   "archae"
+  ],
+  "meaning_zh": "古老",
+  "meaning_en": "ancient",
+  "origin": "Greek arkhaios",
+  "image_zh": "考古學家挖古物(archaeology)",
+  "examples": [
+   "archaeology",
+   "archaic",
+   "archive",
+   "archaism",
+   "archaeologist"
+  ]
+ },
+ {
+  "forms": [
+   "art"
+  ],
+  "meaning_zh": "技巧",
+  "meaning_en": "skill",
+  "origin": "Latin ars",
+  "image_zh": "藝術家(artist)作畫",
+  "examples": [
+   "art",
+   "artifact",
+   "artificial",
+   "artisan",
+   "artist"
+  ]
+ },
+ {
+  "forms": [
+   "aster",
+   "astr"
+  ],
+  "meaning_zh": "星星",
+  "meaning_en": "star",
+  "origin": "Greek aster",
+  "image_zh": "太空人(astronaut)飛向星星",
+  "examples": [
+   "astronomy",
+   "astronaut",
+   "disaster",
+   "asterisk",
+   "astrology"
+  ]
+ },
+ {
+  "forms": [
+   "aud"
+  ],
+  "meaning_zh": "勇敢",
+  "meaning_en": "bold",
+  "origin": "Latin audere",
+  "image_zh": "勇者大膽(audacious)衝出",
+  "examples": [
+   "audacious",
+   "audacity",
+   "daring",
+   "audaciously",
+   "inaudacious"
+  ]
+ },
+ {
+  "forms": [
+   "auto"
+  ],
+  "meaning_zh": "自己",
+  "meaning_en": "self",
+  "origin": "Greek autos",
+  "image_zh": "自動車(automobile)自己跑",
+  "examples": [
+   "automatic",
+   "autograph",
+   "autonomy",
+   "autobiography",
+   "automobile"
+  ]
+ },
+ {
+  "forms": [
+   "bell"
+  ],
+  "meaning_zh": "戰爭",
+  "meaning_en": "war",
+  "origin": "Latin bellum",
+  "image_zh": "好戰(belligerent)的戰士",
+  "examples": [
+   "belligerent",
+   "rebel",
+   "bellicose",
+   "antebellum",
+   "rebellion"
+  ]
+ },
+ {
+  "forms": [
+   "bene",
+   "bon"
+  ],
+  "meaning_zh": "好",
+  "meaning_en": "good",
+  "origin": "Latin bene/bonus",
+  "image_zh": "老闆發獎金(bonus)",
+  "examples": [
+   "benefit",
+   "benevolent",
+   "bonus",
+   "benign",
+   "beneficial"
+  ]
+ },
+ {
+  "forms": [
+   "bibl",
+   "biblio"
+  ],
+  "meaning_zh": "書",
+  "meaning_en": "book",
+  "origin": "Greek biblion",
+  "image_zh": "聖經(Bible)是一本書",
+  "examples": [
+   "bibliography",
+   "bible",
+   "bibliophile",
+   "bibliotheca",
+   "biblical"
+  ]
+ },
+ {
+  "forms": [
+   "brev"
+  ],
+  "meaning_zh": "短",
+  "meaning_en": "short",
+  "origin": "Latin brevis",
+  "image_zh": "簡短(brief)的備忘錄",
+  "examples": [
+   "brief",
+   "brevity",
+   "abbreviate",
+   "abridge",
+   "breviary"
+  ]
+ },
+ {
+  "forms": [
+   "cad",
+   "cas",
+   "cid"
+  ],
+  "meaning_zh": "落下",
+  "meaning_en": "to fall",
+  "origin": "Latin cadere",
+  "image_zh": "瀑布(cascade)落下",
+  "examples": [
+   "cascade",
+   "accident",
+   "decadent",
+   "coincide",
+   "occasion"
+  ]
+ },
+ {
+  "forms": [
+   "calc"
+  ],
+  "meaning_zh": "石頭、計算",
+  "meaning_en": "stone, count",
+  "origin": "Latin calx",
+  "image_zh": "用小石子計算(calculate)",
+  "examples": [
+   "calculate",
+   "calcium",
+   "calculus",
+   "calcify",
+   "incalculable"
+  ]
+ },
+ {
+  "forms": [
+   "can",
+   "chant"
+  ],
+  "meaning_zh": "唱",
+  "meaning_en": "to sing",
+  "origin": "Latin canere",
+  "image_zh": "小鳥吟唱(chant)",
+  "examples": [
+   "chant",
+   "enchant",
+   "incantation",
+   "cantor",
+   "accent"
+  ]
+ },
+ {
+  "forms": [
+   "cand"
+  ],
+  "meaning_zh": "發光、白",
+  "meaning_en": "to shine",
+  "origin": "Latin candere",
+  "image_zh": "蠟燭(candle)發白光",
+  "examples": [
+   "candle",
+   "candid",
+   "candidate",
+   "incandescent",
+   "candor"
+  ]
+ },
+ {
+  "forms": [
+   "cast",
+   "chast"
+  ],
+  "meaning_zh": "純潔",
+  "meaning_en": "pure",
+  "origin": "Latin castus",
+  "image_zh": "修女純潔(chaste)",
+  "examples": [
+   "chaste",
+   "chastity",
+   "castigate",
+   "chastise",
+   "caste"
+  ]
+ },
+ {
+  "forms": [
+   "caus",
+   "cus"
+  ],
+  "meaning_zh": "原因",
+  "meaning_en": "cause",
+  "origin": "Latin causa",
+  "image_zh": "骨牌倒下的原因",
+  "examples": [
+   "cause",
+   "accuse",
+   "excuse",
+   "causal",
+   "because"
+  ]
+ },
+ {
+  "forms": [
+   "cav"
+  ],
+  "meaning_zh": "空洞",
+  "meaning_en": "hollow",
+  "origin": "Latin cavus",
+  "image_zh": "洞穴(cave)黑漆漆",
+  "examples": [
+   "cave",
+   "cavity",
+   "excavate",
+   "cavern",
+   "concave"
+  ]
+ },
+ {
+  "forms": [
+   "centr"
+  ],
+  "meaning_zh": "中心",
+  "meaning_en": "center",
+  "origin": "Latin centrum",
+  "image_zh": "靶心(center)正中央",
+  "examples": [
+   "central",
+   "concentrate",
+   "eccentric",
+   "centrifugal",
+   "egocentric"
+  ]
+ },
+ {
+  "forms": [
+   "cent"
+  ],
+  "meaning_zh": "百",
+  "meaning_en": "hundred",
+  "origin": "Latin centum",
+  "image_zh": "一百分錢(cent)",
+  "examples": [
+   "century",
+   "percent",
+   "centipede",
+   "centennial",
+   "centimeter"
+  ]
+ },
+ {
+  "forms": [
+   "cern",
+   "cert",
+   "cret"
+  ],
+  "meaning_zh": "區分、確定",
+  "meaning_en": "to sift, decide",
+  "origin": "Latin cernere",
+  "image_zh": "篩子篩出好米(discern)",
+  "examples": [
+   "concern",
+   "discern",
+   "certain",
+   "certify",
+   "discrete"
+  ]
+ },
+ {
+  "forms": [
+   "chron"
+  ],
+  "meaning_zh": "時間",
+  "meaning_en": "time",
+  "origin": "Greek khronos",
+  "image_zh": "計時器(chronometer)",
+  "examples": [
+   "chronic",
+   "chronology",
+   "synchronize",
+   "chronicle",
+   "anachronism"
+  ]
+ },
+ {
+  "forms": [
+   "cide"
+  ],
+  "meaning_zh": "殺",
+  "meaning_en": "to kill",
+  "origin": "Latin caedere",
+  "image_zh": "殺蟲劑(pesticide)噴灑",
+  "examples": [
+   "pesticide",
+   "homicide",
+   "genocide",
+   "insecticide",
+   "suicide"
+  ]
+ },
+ {
+  "forms": [
+   "circ",
+   "circum"
+  ],
+  "meaning_zh": "圓、周圍",
+  "meaning_en": "around",
+  "origin": "Latin circus",
+  "image_zh": "馬戲團(circus)繞圈圈",
+  "examples": [
+   "circle",
+   "circus",
+   "circumference",
+   "circumstance",
+   "circulate"
+  ]
+ },
+ {
+  "forms": [
+   "cit"
+  ],
+  "meaning_zh": "呼喚、使動",
+  "meaning_en": "to call, rouse",
+  "origin": "Latin citare",
+  "image_zh": "引用(cite)名言喊出來",
+  "examples": [
+   "cite",
+   "excite",
+   "recite",
+   "incite",
+   "solicit"
+  ]
+ },
+ {
+  "forms": [
+   "civ"
+  ],
+  "meaning_zh": "公民",
+  "meaning_en": "citizen",
+  "origin": "Latin civis",
+  "image_zh": "城市(city)居民",
+  "examples": [
+   "civil",
+   "civilian",
+   "civilization",
+   "civic",
+   "civility"
+  ]
+ },
+ {
+  "forms": [
+   "clam",
+   "claim"
+  ],
+  "meaning_zh": "大叫",
+  "meaning_en": "to cry out",
+  "origin": "Latin clamare",
+  "image_zh": "擴音器大喊宣布(proclaim)",
+  "examples": [
+   "proclaim",
+   "exclaim",
+   "clamor",
+   "acclaim",
+   "reclaim"
+  ]
+ },
+ {
+  "forms": [
+   "clar"
+  ],
+  "meaning_zh": "清楚",
+  "meaning_en": "clear",
+  "origin": "Latin clarus",
+  "image_zh": "擦亮玻璃變清楚(clarify)",
+  "examples": [
+   "clarify",
+   "declare",
+   "clarity",
+   "clarion",
+   "clear"
+  ]
+ },
+ {
+  "forms": [
+   "cline",
+   "clin"
+  ],
+  "meaning_zh": "傾斜",
+  "meaning_en": "to lean",
+  "origin": "Latin clinare",
+  "image_zh": "斜坡(incline)往下滑",
+  "examples": [
+   "incline",
+   "decline",
+   "recline",
+   "clinic",
+   "inclination"
+  ]
+ },
+ {
+  "forms": [
+   "cogn",
+   "gnos"
+  ],
+  "meaning_zh": "知道",
+  "meaning_en": "to know",
+  "origin": "Latin cognoscere/Greek gnosis",
+  "image_zh": "認出熟人(recognize)",
+  "examples": [
+   "recognize",
+   "cognitive",
+   "diagnose",
+   "agnostic",
+   "incognito"
+  ]
+ },
+ {
+  "forms": [
+   "cosm"
+  ],
+  "meaning_zh": "宇宙、秩序",
+  "meaning_en": "universe, order",
+  "origin": "Greek kosmos",
+  "image_zh": "宇宙(cosmos)星光閃閃",
+  "examples": [
+   "cosmos",
+   "cosmic",
+   "cosmopolitan",
+   "cosmetic",
+   "microcosm"
+  ]
+ },
+ {
+  "forms": [
+   "crat",
+   "cracy"
+  ],
+  "meaning_zh": "統治",
+  "meaning_en": "rule",
+  "origin": "Greek kratos",
+  "image_zh": "民主(democracy)投票",
+  "examples": [
+   "democracy",
+   "bureaucracy",
+   "aristocrat",
+   "autocrat",
+   "theocracy"
+  ]
+ },
+ {
+  "forms": [
+   "cre",
+   "cresc",
+   "cret"
+  ],
+  "meaning_zh": "生長",
+  "meaning_en": "to grow",
+  "origin": "Latin crescere",
+  "image_zh": "月亮漸盈(crescent)",
+  "examples": [
+   "increase",
+   "create",
+   "crescent",
+   "concrete",
+   "recruit"
+  ]
+ },
+ {
+  "forms": [
+   "crimin"
+  ],
+  "meaning_zh": "罪",
+  "meaning_en": "crime",
+  "origin": "Latin crimen",
+  "image_zh": "罪犯(criminal)戴手銬",
+  "examples": [
+   "crime",
+   "criminal",
+   "discriminate",
+   "incriminate",
+   "recrimination"
+  ]
+ },
+ {
+  "forms": [
+   "crit",
+   "cris"
+  ],
+  "meaning_zh": "判斷",
+  "meaning_en": "to judge",
+  "origin": "Greek krinein",
+  "image_zh": "影評(critic)打分",
+  "examples": [
+   "critic",
+   "criticize",
+   "criterion",
+   "crisis",
+   "hypocrite"
+  ]
+ },
+ {
+  "forms": [
+   "crypt"
+  ],
+  "meaning_zh": "隱藏",
+  "meaning_en": "hidden",
+  "origin": "Greek kryptos",
+  "image_zh": "密碼(cryptography)鎖起來",
+  "examples": [
+   "cryptic",
+   "encrypt",
+   "crypt",
+   "cryptocurrency",
+   "cryptography"
+  ]
+ },
+ {
+  "forms": [
+   "culp"
+  ],
+  "meaning_zh": "過錯",
+  "meaning_en": "blame",
+  "origin": "Latin culpa",
+  "image_zh": "嫌犯(culprit)被指認",
+  "examples": [
+   "culprit",
+   "culpable",
+   "exculpate",
+   "inculpate",
+   "mea culpa"
+  ]
+ },
+ {
+  "forms": [
+   "cult",
+   "col"
+  ],
+  "meaning_zh": "耕種",
+  "meaning_en": "to till",
+  "origin": "Latin colere",
+  "image_zh": "農夫耕田(cultivate)",
+  "examples": [
+   "cultivate",
+   "culture",
+   "agriculture",
+   "colony",
+   "cult"
+  ]
+ },
+ {
+  "forms": [
+   "cumb",
+   "cub"
+  ],
+  "meaning_zh": "躺",
+  "meaning_en": "to lie down",
+  "origin": "Latin cubare",
+  "image_zh": "小雞孵蛋(incubate)躺著",
+  "examples": [
+   "incubate",
+   "succumb",
+   "recumbent",
+   "incumbent",
+   "cubicle"
+  ]
+ },
+ {
+  "forms": [
+   "dem",
+   "demo"
+  ],
+  "meaning_zh": "人民",
+  "meaning_en": "people",
+  "origin": "Greek demos",
+  "image_zh": "民主(democracy)人民投票",
+  "examples": [
+   "democracy",
+   "epidemic",
+   "demographic",
+   "pandemic",
+   "demagogue"
+  ]
+ },
+ {
+  "forms": [
+   "dent",
+   "dont"
+  ],
+  "meaning_zh": "牙齒",
+  "meaning_en": "tooth",
+  "origin": "Latin dens/Greek odous",
+  "image_zh": "牙醫(dentist)看牙",
+  "examples": [
+   "dentist",
+   "dental",
+   "orthodontist",
+   "indent",
+   "dentures"
+  ]
+ },
+ {
+  "forms": [
+   "derm"
+  ],
+  "meaning_zh": "皮膚",
+  "meaning_en": "skin",
+  "origin": "Greek derma",
+  "image_zh": "皮膚科(dermatology)",
+  "examples": [
+   "dermatology",
+   "epidermis",
+   "hypodermic",
+   "pachyderm",
+   "dermatitis"
+  ]
+ },
+ {
+  "forms": [
+   "di",
+   "dia"
+  ],
+  "meaning_zh": "日",
+  "meaning_en": "day",
+  "origin": "Latin dies",
+  "image_zh": "日記(diary)每天寫",
+  "examples": [
+   "diary",
+   "daily",
+   "diurnal",
+   "meridian",
+   "dial"
+  ]
+ },
+ {
+  "forms": [
+   "dign"
+  ],
+  "meaning_zh": "價值、尊貴",
+  "meaning_en": "worthy",
+  "origin": "Latin dignus",
+  "image_zh": "尊嚴(dignity)抬頭挺胸",
+  "examples": [
+   "dignity",
+   "dignify",
+   "indignant",
+   "dignitary",
+   "deign"
+  ]
+ },
+ {
+  "forms": [
+   "doc",
+   "doct"
+  ],
+  "meaning_zh": "教",
+  "meaning_en": "to teach",
+  "origin": "Latin docere",
+  "image_zh": "博士(doctor)教學",
+  "examples": [
+   "doctor",
+   "document",
+   "doctrine",
+   "docile",
+   "indoctrinate"
+  ]
+ },
+ {
+  "forms": [
+   "dog",
+   "dox"
+  ],
+  "meaning_zh": "意見、信仰",
+  "meaning_en": "opinion",
+  "origin": "Greek doxa",
+  "image_zh": "正統(orthodox)教條",
+  "examples": [
+   "orthodox",
+   "paradox",
+   "dogma",
+   "dogmatic",
+   "heterodox"
+  ]
+ },
+ {
+  "forms": [
+   "don",
+   "dat",
+   "dot"
+  ],
+  "meaning_zh": "給",
+  "meaning_en": "to give",
+  "origin": "Latin donare/dare",
+  "image_zh": "捐款(donate)給慈善",
+  "examples": [
+   "donate",
+   "donor",
+   "data",
+   "date",
+   "antidote"
+  ]
+ },
+ {
+  "forms": [
+   "dorm"
+  ],
+  "meaning_zh": "睡",
+  "meaning_en": "to sleep",
+  "origin": "Latin dormire",
+  "image_zh": "宿舍(dormitory)睡覺",
+  "examples": [
+   "dormitory",
+   "dormant",
+   "dormancy",
+   "dormer",
+   "dormouse"
+  ]
+ },
+ {
+  "forms": [
+   "dyn",
+   "dynam"
+  ],
+  "meaning_zh": "力量",
+  "meaning_en": "power",
+  "origin": "Greek dynamis",
+  "image_zh": "炸藥(dynamite)爆發力",
+  "examples": [
+   "dynamic",
+   "dynamite",
+   "dynasty",
+   "dynamo",
+   "aerodynamic"
+  ]
+ },
+ {
+  "forms": [
+   "ego"
+  ],
+  "meaning_zh": "自我",
+  "meaning_en": "I, self",
+  "origin": "Latin ego",
+  "image_zh": "自拍只看自己(egoist)",
+  "examples": [
+   "ego",
+   "egoist",
+   "egocentric",
+   "egotism",
+   "alter ego"
+  ]
+ },
+ {
+  "forms": [
+   "erg",
+   "urg"
+  ],
+  "meaning_zh": "工作",
+  "meaning_en": "work",
+  "origin": "Greek ergon",
+  "image_zh": "能量(energy)運轉",
+  "examples": [
+   "energy",
+   "ergonomic",
+   "allergy",
+   "synergy",
+   "metallurgy"
+  ]
+ },
+ {
+  "forms": [
+   "err"
+  ],
+  "meaning_zh": "走錯",
+  "meaning_en": "to wander",
+  "origin": "Latin errare",
+  "image_zh": "走錯路犯錯(error)",
+  "examples": [
+   "error",
+   "err",
+   "erratic",
+   "erroneous",
+   "aberration"
+  ]
+ },
+ {
+  "forms": [
+   "ev"
+  ],
+  "meaning_zh": "時代、年齡",
+  "meaning_en": "age",
+  "origin": "Latin aevum",
+  "image_zh": "中世紀(medieval)城堡",
+  "examples": [
+   "medieval",
+   "longevity",
+   "coeval",
+   "primeval",
+   "eternal"
+  ]
+ },
+ {
+  "forms": [
+   "fall",
+   "fals"
+  ],
+  "meaning_zh": "錯誤、欺騙",
+  "meaning_en": "to deceive",
+  "origin": "Latin fallere",
+  "image_zh": "假(false)面具",
+  "examples": [
+   "false",
+   "fallacy",
+   "fallible",
+   "infallible",
+   "falsify"
+  ]
+ },
+ {
+  "forms": [
+   "fam"
+  ],
+  "meaning_zh": "名聲、說",
+  "meaning_en": "fame, speak",
+  "origin": "Latin fama",
+  "image_zh": "名人(famous)上新聞",
+  "examples": [
+   "fame",
+   "famous",
+   "infamous",
+   "defame",
+   "fable"
+  ]
+ },
+ {
+  "forms": [
+   "feder",
+   "fid"
+  ],
+  "meaning_zh": "聯盟、信任",
+  "meaning_en": "league",
+  "origin": "Latin foedus",
+  "image_zh": "聯邦(federal)星星旗",
+  "examples": [
+   "federal",
+   "federation",
+   "confederate",
+   "fidelity",
+   "affidavit"
+  ]
+ },
+ {
+  "forms": [
+   "ferv"
+  ],
+  "meaning_zh": "沸騰",
+  "meaning_en": "to boil",
+  "origin": "Latin fervere",
+  "image_zh": "熱情(fervent)沸騰",
+  "examples": [
+   "fervent",
+   "fervor",
+   "effervescent",
+   "fervid",
+   "ferment"
+  ]
+ },
+ {
+  "forms": [
+   "fili"
+  ],
+  "meaning_zh": "兒女",
+  "meaning_en": "son, daughter",
+  "origin": "Latin filius",
+  "image_zh": "孝順(filial)的孩子",
+  "examples": [
+   "filial",
+   "affiliate",
+   "affiliation",
+   "filiation",
+   "filially"
+  ]
+ },
+ {
+  "forms": [
+   "fiss",
+   "fid"
+  ],
+  "meaning_zh": "裂開",
+  "meaning_en": "to split",
+  "origin": "Latin findere",
+  "image_zh": "核分裂(fission)",
+  "examples": [
+   "fission",
+   "fissure",
+   "fissile",
+   "bifid",
+   "fissiparous"
+  ]
+ },
+ {
+  "forms": [
+   "flagr",
+   "flam"
+  ],
+  "meaning_zh": "燃燒",
+  "meaning_en": "to burn",
+  "origin": "Latin flagrare/flamma",
+  "image_zh": "火焰(flame)熊熊",
+  "examples": [
+   "flame",
+   "flammable",
+   "inflame",
+   "flagrant",
+   "conflagration"
+  ]
+ },
+ {
+  "forms": [
+   "flor"
+  ],
+  "meaning_zh": "花",
+  "meaning_en": "flower",
+  "origin": "Latin flos",
+  "image_zh": "花店(florist)滿是花",
+  "examples": [
+   "floral",
+   "florist",
+   "flourish",
+   "flora",
+   "florid"
+  ]
+ },
+ {
+  "forms": [
+   "foli"
+  ],
+  "meaning_zh": "葉子",
+  "meaning_en": "leaf",
+  "origin": "Latin folium",
+  "image_zh": "資料夾(portfolio)像疊葉子",
+  "examples": [
+   "foliage",
+   "portfolio",
+   "folio",
+   "defoliate",
+   "exfoliate"
+  ]
+ },
+ {
+  "forms": [
+   "fortun"
+  ],
+  "meaning_zh": "運氣",
+  "meaning_en": "luck",
+  "origin": "Latin fortuna",
+  "image_zh": "幸運(fortune)籤餅",
+  "examples": [
+   "fortune",
+   "fortunate",
+   "misfortune",
+   "unfortunately",
+   "fortuitous"
+  ]
+ },
+ {
+  "forms": [
+   "found",
+   "fund"
+  ],
+  "meaning_zh": "底部",
+  "meaning_en": "bottom",
+  "origin": "Latin fundus",
+  "image_zh": "房子的地基(foundation)",
+  "examples": [
+   "foundation",
+   "fundamental",
+   "profound",
+   "fund",
+   "founder"
+  ]
+ },
+ {
+  "forms": [
+   "fug"
+  ],
+  "meaning_zh": "逃",
+  "meaning_en": "to flee",
+  "origin": "Latin fugere",
+  "image_zh": "難民(refugee)逃難",
+  "examples": [
+   "refugee",
+   "fugitive",
+   "refuge",
+   "centrifugal",
+   "subterfuge"
+  ]
+ },
+ {
+  "forms": [
+   "fus",
+   "fund"
+  ],
+  "meaning_zh": "倒、熔化",
+  "meaning_en": "to pour",
+  "origin": "Latin fundere",
+  "image_zh": "保險絲(fuse)熔斷",
+  "examples": [
+   "confuse",
+   "infuse",
+   "refuse",
+   "transfusion",
+   "diffuse"
+  ]
+ },
+ {
+  "forms": [
+   "gam"
+  ],
+  "meaning_zh": "婚姻",
+  "meaning_en": "marriage",
+  "origin": "Greek gamos",
+  "image_zh": "一夫一妻(monogamy)戒指",
+  "examples": [
+   "monogamy",
+   "bigamy",
+   "polygamy",
+   "gamete",
+   "misogamy"
+  ]
+ },
+ {
+  "forms": [
+   "geo"
+  ],
+  "meaning_zh": "地球",
+  "meaning_en": "earth",
+  "origin": "Greek ge",
+  "image_zh": "地球儀(geography)轉啊轉",
+  "examples": [
+   "geography",
+   "geology",
+   "geometry",
+   "geothermal",
+   "geocentric"
+  ]
+ },
+ {
+  "forms": [
+   "gest",
+   "ger"
+  ],
+  "meaning_zh": "攜帶、帶來",
+  "meaning_en": "to carry",
+  "origin": "Latin gerere",
+  "image_zh": "手勢(gesture)傳達意思",
+  "examples": [
+   "gesture",
+   "suggest",
+   "digest",
+   "congestion",
+   "belligerent"
+  ]
+ },
+ {
+  "forms": [
+   "glob"
+  ],
+  "meaning_zh": "球",
+  "meaning_en": "ball",
+  "origin": "Latin globus",
+  "image_zh": "地球儀(globe)",
+  "examples": [
+   "global",
+   "globe",
+   "globule",
+   "globalize",
+   "globular"
+  ]
+ },
+ {
+  "forms": [
+   "glot",
+   "gloss"
+  ],
+  "meaning_zh": "舌頭、語言",
+  "meaning_en": "tongue",
+  "origin": "Greek glossa",
+  "image_zh": "多語(polyglot)的嘴",
+  "examples": [
+   "glossary",
+   "polyglot",
+   "epiglottis",
+   "glottal",
+   "gloss"
+  ]
+ },
+ {
+  "forms": [
+   "greg"
+  ],
+  "meaning_zh": "群",
+  "meaning_en": "flock",
+  "origin": "Latin grex",
+  "image_zh": "羊群聚集(congregate)",
+  "examples": [
+   "congregate",
+   "gregarious",
+   "segregate",
+   "aggregate",
+   "egregious"
+  ]
+ },
+ {
+  "forms": [
+   "gyn"
+  ],
+  "meaning_zh": "女性",
+  "meaning_en": "woman",
+  "origin": "Greek gyne",
+  "image_zh": "婦產科(gynecology)",
+  "examples": [
+   "gynecology",
+   "misogyny",
+   "androgyny",
+   "gynecologist",
+   "polygyny"
+  ]
+ },
+ {
+  "forms": [
+   "andr"
+  ],
+  "meaning_zh": "男性",
+  "meaning_en": "man",
+  "origin": "Greek aner",
+  "image_zh": "機器人男(android)",
+  "examples": [
+   "android",
+   "androgen",
+   "polyandry",
+   "philander",
+   "androgynous"
+  ]
+ },
+ {
+  "forms": [
+   "hem",
+   "hema"
+  ],
+  "meaning_zh": "血",
+  "meaning_en": "blood",
+  "origin": "Greek haima",
+  "image_zh": "血紅素(hemoglobin)",
+  "examples": [
+   "hemoglobin",
+   "hemorrhage",
+   "hemophilia",
+   "anemia",
+   "hematology"
+  ]
+ },
+ {
+  "forms": [
+   "her",
+   "hes"
+  ],
+  "meaning_zh": "黏著",
+  "meaning_en": "to stick",
+  "origin": "Latin haerere",
+  "image_zh": "膠水(adhesive)黏住",
+  "examples": [
+   "adhere",
+   "coherent",
+   "adhesive",
+   "inherent",
+   "cohesion"
+  ]
+ },
+ {
+  "forms": [
+   "hetero"
+  ],
+  "meaning_zh": "不同",
+  "meaning_en": "different",
+  "origin": "Greek heteros",
+  "image_zh": "異性(heterosexual)",
+  "examples": [
+   "heterogeneous",
+   "heterosexual",
+   "heterodox",
+   "heteronym",
+   "heterogeny"
+  ]
+ },
+ {
+  "forms": [
+   "homo"
+  ],
+  "meaning_zh": "相同",
+  "meaning_en": "same",
+  "origin": "Greek homos",
+  "image_zh": "同性(homogeneous)",
+  "examples": [
+   "homogeneous",
+   "homonym",
+   "homophone",
+   "homosexual",
+   "homologous"
+  ]
+ },
+ {
+  "forms": [
+   "hum"
+  ],
+  "meaning_zh": "土地、人",
+  "meaning_en": "earth",
+  "origin": "Latin humus",
+  "image_zh": "謙卑(humble)彎腰向大地",
+  "examples": [
+   "humble",
+   "humid",
+   "human",
+   "humiliate",
+   "exhume"
+  ]
+ },
+ {
+  "forms": [
+   "hydr"
+  ],
+  "meaning_zh": "水",
+  "meaning_en": "water",
+  "origin": "Greek hydor",
+  "image_zh": "消防栓(hydrant)噴水",
+  "examples": [
+   "hydrant",
+   "dehydrate",
+   "hydrogen",
+   "hydraulic",
+   "hydroelectric"
+  ]
+ },
+ {
+  "forms": [
+   "iatr"
+  ],
+  "meaning_zh": "醫療",
+  "meaning_en": "healing",
+  "origin": "Greek iatros",
+  "image_zh": "小兒科(pediatrics)醫生",
+  "examples": [
+   "pediatrics",
+   "psychiatry",
+   "geriatric",
+   "podiatrist",
+   "iatrogenic"
+  ]
+ },
+ {
+  "forms": [
+   "ign"
+  ],
+  "meaning_zh": "火",
+  "meaning_en": "fire",
+  "origin": "Latin ignis",
+  "image_zh": "點火(ignite)",
+  "examples": [
+   "ignite",
+   "ignition",
+   "igneous",
+   "ignescent",
+   "reignite"
+  ]
+ },
+ {
+  "forms": [
+   "it"
+  ],
+  "meaning_zh": "走",
+  "meaning_en": "to go",
+  "origin": "Latin ire",
+  "image_zh": "出口(exit)走出去",
+  "examples": [
+   "exit",
+   "itinerary",
+   "transit",
+   "initial",
+   "ambition"
+  ]
+ },
+ {
+  "forms": [
+   "ject"
+  ],
+  "meaning_zh": "投",
+  "meaning_en": "to throw",
+  "origin": "Latin iacere",
+  "image_zh": "噴射機(jet)射出",
+  "examples": [
+   "jet",
+   "object",
+   "adjective",
+   "conjecture",
+   "abject"
+  ]
+ },
+ {
+  "forms": [
+   "labor"
+  ],
+  "meaning_zh": "工作",
+  "meaning_en": "work",
+  "origin": "Latin labor",
+  "image_zh": "實驗室(laboratory)辛勤工作",
+  "examples": [
+   "labor",
+   "laboratory",
+   "elaborate",
+   "collaborate",
+   "laborious"
+  ]
+ },
+ {
+  "forms": [
+   "laps"
+  ],
+  "meaning_zh": "滑落",
+  "meaning_en": "to slip",
+  "origin": "Latin labi",
+  "image_zh": "時間流逝(elapse)",
+  "examples": [
+   "lapse",
+   "collapse",
+   "elapse",
+   "relapse",
+   "prolapse"
+  ]
+ },
+ {
+  "forms": [
+   "lat"
+  ],
+  "meaning_zh": "側邊",
+  "meaning_en": "side",
+  "origin": "Latin latus",
+  "image_zh": "側邊(lateral)行走",
+  "examples": [
+   "lateral",
+   "bilateral",
+   "unilateral",
+   "collateral",
+   "latitude"
+  ]
+ },
+ {
+  "forms": [
+   "lav",
+   "lu"
+  ],
+  "meaning_zh": "洗",
+  "meaning_en": "to wash",
+  "origin": "Latin lavare/luere",
+  "image_zh": "洗手間(lavatory)",
+  "examples": [
+   "lavatory",
+   "lava",
+   "laundry",
+   "dilute",
+   "ablution"
+  ]
+ },
+ {
+  "forms": [
+   "lic",
+   "licit"
+  ],
+  "meaning_zh": "允許",
+  "meaning_en": "to be allowed",
+  "origin": "Latin licere",
+  "image_zh": "駕照(license)許可",
+  "examples": [
+   "license",
+   "illicit",
+   "licit",
+   "licentious",
+   "elicit"
+  ]
+ },
+ {
+  "forms": [
+   "lingu"
+  ],
+  "meaning_zh": "舌頭、語言",
+  "meaning_en": "tongue",
+  "origin": "Latin lingua",
+  "image_zh": "雙語(bilingual)嘴巴",
+  "examples": [
+   "language",
+   "linguist",
+   "bilingual",
+   "linguistics",
+   "lingo"
+  ]
+ },
+ {
+  "forms": [
+   "lit",
+   "liter"
+  ],
+  "meaning_zh": "文字",
+  "meaning_en": "letter",
+  "origin": "Latin littera",
+  "image_zh": "文學(literature)書頁",
+  "examples": [
+   "literal",
+   "literature",
+   "literate",
+   "alliteration",
+   "obliterate"
+  ]
+ },
+ {
+  "forms": [
+   "lith"
+  ],
+  "meaning_zh": "石頭",
+  "meaning_en": "stone",
+  "origin": "Greek lithos",
+  "image_zh": "石器時代(Neolithic)",
+  "examples": [
+   "monolith",
+   "lithograph",
+   "Neolithic",
+   "megalith",
+   "Paleolithic"
+  ]
+ },
+ {
+  "forms": [
+   "loqu"
+  ],
+  "meaning_zh": "說",
+  "meaning_en": "to speak",
+  "origin": "Latin loqui",
+  "image_zh": "口才好的辯士",
+  "examples": [
+   "eloquence",
+   "obloquy",
+   "grandiloquent",
+   "loquacity",
+   "interlocutor"
+  ]
+ },
+ {
+  "forms": [
+   "lud",
+   "lus"
+  ],
+  "meaning_zh": "玩、戲",
+  "meaning_en": "to play",
+  "origin": "Latin ludere",
+  "image_zh": "序曲(prelude)開演",
+  "examples": [
+   "prelude",
+   "illusion",
+   "allude",
+   "delude",
+   "elude"
+  ]
+ },
+ {
+  "forms": [
+   "macro"
+  ],
+  "meaning_zh": "大",
+  "meaning_en": "large",
+  "origin": "Greek makros",
+  "image_zh": "巨觀(macro)鏡頭",
+  "examples": [
+   "macroeconomics",
+   "macrocosm",
+   "macro",
+   "macroscopic",
+   "macron"
+  ]
+ },
+ {
+  "forms": [
+   "micro"
+  ],
+  "meaning_zh": "小",
+  "meaning_en": "small",
+  "origin": "Greek mikros",
+  "image_zh": "顯微鏡(microscope)",
+  "examples": [
+   "microscope",
+   "microphone",
+   "microwave",
+   "microbe",
+   "microcosm"
+  ]
+ },
+ {
+  "forms": [
+   "mania"
+  ],
+  "meaning_zh": "狂熱",
+  "meaning_en": "madness",
+  "origin": "Greek mania",
+  "image_zh": "瘋狂粉絲(maniac)尖叫",
+  "examples": [
+   "maniac",
+   "kleptomania",
+   "mania",
+   "manic",
+   "megalomania"
+  ]
+ },
+ {
+  "forms": [
+   "mar",
+   "mari"
+  ],
+  "meaning_zh": "海",
+  "meaning_en": "sea",
+  "origin": "Latin mare",
+  "image_zh": "海軍陸戰隊(marine)",
+  "examples": [
+   "marine",
+   "maritime",
+   "submarine",
+   "mariner",
+   "aquamarine"
+  ]
+ },
+ {
+  "forms": [
+   "mech"
+  ],
+  "meaning_zh": "機器",
+  "meaning_en": "machine",
+  "origin": "Greek mekhane",
+  "image_zh": "機械(mechanic)工人",
+  "examples": [
+   "mechanic",
+   "mechanism",
+   "machine",
+   "mechanize",
+   "mechanical"
+  ]
+ },
+ {
+  "forms": [
+   "mega"
+  ],
+  "meaning_zh": "巨大",
+  "meaning_en": "great",
+  "origin": "Greek megas",
+  "image_zh": "大聲公(megaphone)",
+  "examples": [
+   "megaphone",
+   "megabyte",
+   "megalith",
+   "megastar",
+   "megacity"
+  ]
+ },
+ {
+  "forms": [
+   "mem",
+   "mne"
+  ],
+  "meaning_zh": "記憶",
+  "meaning_en": "mind",
+  "origin": "Greek mnasthai",
+  "image_zh": "記憶口訣(mnemonic)",
+  "examples": [
+   "mnemonic",
+   "amnesia",
+   "amnesty",
+   "memento",
+   "memorandum"
+  ]
+ },
+ {
+  "forms": [
+   "merc"
+  ],
+  "meaning_zh": "交易",
+  "meaning_en": "trade",
+  "origin": "Latin merx",
+  "image_zh": "商人(merchant)做生意",
+  "examples": [
+   "merchant",
+   "commerce",
+   "mercenary",
+   "merchandise",
+   "market"
+  ]
+ },
+ {
+  "forms": [
+   "meta"
+  ],
+  "meaning_zh": "超越、變化",
+  "meaning_en": "beyond, change",
+  "origin": "Greek meta",
+  "image_zh": "毛毛蟲變蝴蝶(metamorphosis)",
+  "examples": [
+   "metamorphosis",
+   "metaphor",
+   "metaphysics",
+   "metabolism",
+   "metadata"
+  ]
+ },
+ {
+  "forms": [
+   "mim"
+  ],
+  "meaning_zh": "模仿",
+  "meaning_en": "to imitate",
+  "origin": "Greek mimos",
+  "image_zh": "默劇(mime)模仿",
+  "examples": [
+   "mimic",
+   "mime",
+   "mimicry",
+   "pantomime",
+   "mimetic"
+  ]
+ },
+ {
+  "forms": [
+   "mon",
+   "mono"
+  ],
+  "meaning_zh": "一、單",
+  "meaning_en": "one",
+  "origin": "Greek monos",
+  "image_zh": "獨輪車(monocycle)",
+  "examples": [
+   "monotone",
+   "monopoly",
+   "monologue",
+   "monarch",
+   "monocle"
+  ]
+ },
+ {
+  "forms": [
+   "morph"
+  ],
+  "meaning_zh": "形狀",
+  "meaning_en": "form",
+  "origin": "Greek morphe",
+  "image_zh": "變形金剛(morph)",
+  "examples": [
+   "metamorphosis",
+   "amorphous",
+   "morphology",
+   "anthropomorphic",
+   "polymorphic"
+  ]
+ },
+ {
+  "forms": [
+   "multi"
+  ],
+  "meaning_zh": "多",
+  "meaning_en": "many",
+  "origin": "Latin multus",
+  "image_zh": "多功能(multipurpose)刀",
+  "examples": [
+   "multiply",
+   "multiple",
+   "multimedia",
+   "multitude",
+   "multinational"
+  ]
+ },
+ {
+  "forms": [
+   "mus"
+  ],
+  "meaning_zh": "繆思、音樂",
+  "meaning_en": "muse",
+  "origin": "Greek mousa",
+  "image_zh": "博物館(museum)看藝術",
+  "examples": [
+   "music",
+   "museum",
+   "amuse",
+   "muse",
+   "musician"
+  ]
+ },
+ {
+  "forms": [
+   "nau",
+   "naut"
+  ],
+  "meaning_zh": "船、航海",
+  "meaning_en": "ship, sailor",
+  "origin": "Greek naus",
+  "image_zh": "太空人(astronaut)航行",
+  "examples": [
+   "astronaut",
+   "nautical",
+   "nausea",
+   "cosmonaut",
+   "aeronaut"
+  ]
+ },
+ {
+  "forms": [
+   "nec",
+   "nic",
+   "nox"
+  ],
+  "meaning_zh": "傷害、死",
+  "meaning_en": "harm",
+  "origin": "Latin necare/noxa",
+  "image_zh": "有毒(noxious)氣體",
+  "examples": [
+   "noxious",
+   "innocent",
+   "pernicious",
+   "internecine",
+   "obnoxious"
+  ]
+ },
+ {
+  "forms": [
+   "neo"
+  ],
+  "meaning_zh": "新",
+  "meaning_en": "new",
+  "origin": "Greek neos",
+  "image_zh": "霓虹燈(neon)新氣體",
+  "examples": [
+   "neon",
+   "neonatal",
+   "neologism",
+   "neophyte",
+   "neoclassical"
+  ]
+ },
+ {
+  "forms": [
+   "neur"
+  ],
+  "meaning_zh": "神經",
+  "meaning_en": "nerve",
+  "origin": "Greek neuron",
+  "image_zh": "神經元(neuron)電流",
+  "examples": [
+   "neuron",
+   "neurology",
+   "neurotic",
+   "neural",
+   "neuroscience"
+  ]
+ },
+ {
+  "forms": [
+   "noc",
+   "nox"
+  ],
+  "meaning_zh": "夜",
+  "meaning_en": "night",
+  "origin": "Latin nox",
+  "image_zh": "夜曲(nocturne)月光",
+  "examples": [
+   "nocturnal",
+   "equinox",
+   "nocturne",
+   "noctambulist",
+   "noctilucent"
+  ]
+ },
+ {
+  "forms": [
+   "norm"
+  ],
+  "meaning_zh": "規範",
+  "meaning_en": "rule",
+  "origin": "Latin norma",
+  "image_zh": "正常(normal)的尺",
+  "examples": [
+   "normal",
+   "norm",
+   "enormous",
+   "abnormal",
+   "normalize"
+  ]
+ },
+ {
+  "forms": [
+   "not"
+  ],
+  "meaning_zh": "標記、知道",
+  "meaning_en": "to mark, know",
+  "origin": "Latin notare",
+  "image_zh": "筆記本(notebook)",
+  "examples": [
+   "note",
+   "notice",
+   "notion",
+   "notify",
+   "notorious"
+  ]
+ },
+ {
+  "forms": [
+   "nutri",
+   "nourish"
+  ],
+  "meaning_zh": "養育",
+  "meaning_en": "to nourish",
+  "origin": "Latin nutrire",
+  "image_zh": "營養(nutrition)餐",
+  "examples": [
+   "nutrition",
+   "nutrient",
+   "nourish",
+   "nurse",
+   "malnutrition"
+  ]
+ },
+ {
+  "forms": [
+   "ocul"
+  ],
+  "meaning_zh": "眼",
+  "meaning_en": "eye",
+  "origin": "Latin oculus",
+  "image_zh": "雙筒望遠鏡(binoculars)",
+  "examples": [
+   "binoculars",
+   "ocular",
+   "oculist",
+   "monocle",
+   "inoculate"
+  ]
+ },
+ {
+  "forms": [
+   "omni"
+  ],
+  "meaning_zh": "全部",
+  "meaning_en": "all",
+  "origin": "Latin omnis",
+  "image_zh": "全能(omnipotent)神",
+  "examples": [
+   "omnipotent",
+   "omnivore",
+   "omniscient",
+   "omnipresent",
+   "omnibus"
+  ]
+ },
+ {
+  "forms": [
+   "onym",
+   "nym"
+  ],
+  "meaning_zh": "名字",
+  "meaning_en": "name",
+  "origin": "Greek onyma",
+  "image_zh": "同義字(synonym)",
+  "examples": [
+   "synonym",
+   "antonym",
+   "anonymous",
+   "pseudonym",
+   "acronym"
+  ]
+ },
+ {
+  "forms": [
+   "opt"
+  ],
+  "meaning_zh": "眼、視",
+  "meaning_en": "eye",
+  "origin": "Greek optos",
+  "image_zh": "驗光師(optician)",
+  "examples": [
+   "optical",
+   "optician",
+   "optometrist",
+   "synopsis",
+   "optics"
+  ]
+ },
+ {
+  "forms": [
+   "opt"
+  ],
+  "meaning_zh": "選擇",
+  "meaning_en": "to choose",
+  "origin": "Latin optare",
+  "image_zh": "選項(option)",
+  "examples": [
+   "option",
+   "adopt",
+   "optional",
+   "optimal",
+   "opt"
+  ]
+ },
+ {
+  "forms": [
+   "ortho"
+  ],
+  "meaning_zh": "正、直",
+  "meaning_en": "straight",
+  "origin": "Greek orthos",
+  "image_zh": "牙套矯正(orthodontist)",
+  "examples": [
+   "orthodontist",
+   "orthodox",
+   "orthopedic",
+   "orthography",
+   "orthogonal"
+  ]
+ },
+ {
+  "forms": [
+   "pan"
+  ],
+  "meaning_zh": "全部",
+  "meaning_en": "all",
+  "origin": "Greek pan",
+  "image_zh": "全景(panorama)照片",
+  "examples": [
+   "panorama",
+   "pandemic",
+   "panacea",
+   "pantheon",
+   "pandemonium"
+  ]
+ },
+ {
+  "forms": [
+   "pater"
+  ],
+  "meaning_zh": "父",
+  "meaning_en": "father",
+  "origin": "Latin pater",
+  "image_zh": "族長(patriarch)",
+  "examples": [
+   "patriarch",
+   "paternity",
+   "patronize",
+   "patrimony",
+   "patrician"
+  ]
+ },
+ {
+  "forms": [
+   "ped"
+  ],
+  "meaning_zh": "兒童",
+  "meaning_en": "child",
+  "origin": "Greek pais",
+  "image_zh": "小兒科(pediatrician)",
+  "examples": [
+   "pediatrician",
+   "pedagogy",
+   "encyclopedia",
+   "pedant",
+   "orthopedic"
+  ]
+ },
+ {
+  "forms": [
+   "pen",
+   "pun"
+  ],
+  "meaning_zh": "懲罰",
+  "meaning_en": "punishment",
+  "origin": "Latin poena",
+  "image_zh": "處罰(penalty)黃牌",
+  "examples": [
+   "penalty",
+   "punish",
+   "penal",
+   "repent",
+   "impunity"
+  ]
+ },
+ {
+  "forms": [
+   "pend"
+  ],
+  "meaning_zh": "懸掛",
+  "meaning_en": "to hang",
+  "origin": "Latin pendere",
+  "image_zh": "吊墜(pendant)項鍊",
+  "examples": [
+   "appendix",
+   "impending",
+   "perpendicular",
+   "pending",
+   "independent"
+  ]
+ },
+ {
+  "forms": [
+   "phil"
+  ],
+  "meaning_zh": "愛",
+  "meaning_en": "love",
+  "origin": "Greek philos",
+  "image_zh": "愛書人(bibliophile)",
+  "examples": [
+   "philosophy",
+   "philanthropy",
+   "philharmonic",
+   "bibliophile",
+   "Philadelphia"
+  ]
+ },
+ {
+  "forms": [
+   "phob"
+  ],
+  "meaning_zh": "恐懼",
+  "meaning_en": "fear",
+  "origin": "Greek phobos",
+  "image_zh": "蜘蛛恐懼症(arachnophobia)",
+  "examples": [
+   "phobia",
+   "claustrophobia",
+   "xenophobia",
+   "acrophobia",
+   "hydrophobia"
+  ]
+ },
+ {
+  "forms": [
+   "phon"
+  ],
+  "meaning_zh": "聲音",
+  "meaning_en": "sound",
+  "origin": "Greek phone",
+  "image_zh": "電話(telephone)",
+  "examples": [
+   "telephone",
+   "symphony",
+   "microphone",
+   "phonetic",
+   "saxophone"
+  ]
+ },
+ {
+  "forms": [
+   "phot",
+   "photo"
+  ],
+  "meaning_zh": "光",
+  "meaning_en": "light",
+  "origin": "Greek phos",
+  "image_zh": "拍照(photo)閃光燈",
+  "examples": [
+   "photograph",
+   "photosynthesis",
+   "photon",
+   "photogenic",
+   "photocopy"
+  ]
+ },
+ {
+  "forms": [
+   "plac"
+  ],
+  "meaning_zh": "使高興",
+  "meaning_en": "to please",
+  "origin": "Latin placere",
+  "image_zh": "安慰劑(placebo)讓人安心",
+  "examples": [
+   "placate",
+   "placid",
+   "placebo",
+   "complacent",
+   "implacable"
+  ]
+ },
+ {
+  "forms": [
+   "plaud",
+   "plaus"
+  ],
+  "meaning_zh": "拍手",
+  "meaning_en": "to clap",
+  "origin": "Latin plaudere",
+  "image_zh": "觀眾鼓掌(applaud)",
+  "examples": [
+   "applaud",
+   "applause",
+   "plausible",
+   "explode",
+   "plaudit"
+  ]
+ },
+ {
+  "forms": [
+   "pli",
+   "plic"
+  ],
+  "meaning_zh": "摺",
+  "meaning_en": "to fold",
+  "origin": "Latin plicare",
+  "image_zh": "鉗子(pliers)彎折",
+  "examples": [
+   "pliable",
+   "implicate",
+   "replicate",
+   "complicity",
+   "supplicate"
+  ]
+ },
+ {
+  "forms": [
+   "polis",
+   "polit"
+  ],
+  "meaning_zh": "城市",
+  "meaning_en": "city",
+  "origin": "Greek polis",
+  "image_zh": "警察(police)巡城",
+  "examples": [
+   "politics",
+   "metropolis",
+   "police",
+   "cosmopolitan",
+   "policy"
+  ]
+ },
+ {
+  "forms": [
+   "poly"
+  ],
+  "meaning_zh": "多",
+  "meaning_en": "many",
+  "origin": "Greek polys",
+  "image_zh": "多邊形(polygon)",
+  "examples": [
+   "polygon",
+   "polygamy",
+   "polyglot",
+   "polytechnic",
+   "polymer"
+  ]
+ },
+ {
+  "forms": [
+   "port"
+  ],
+  "meaning_zh": "門",
+  "meaning_en": "gate",
+  "origin": "Latin porta",
+  "image_zh": "大門口(portal)",
+  "examples": [
+   "portal",
+   "porch",
+   "portico",
+   "porter",
+   "passport"
+  ]
+ },
+ {
+  "forms": [
+   "pot",
+   "poss"
+  ],
+  "meaning_zh": "能力",
+  "meaning_en": "power",
+  "origin": "Latin posse",
+  "image_zh": "潛能(potential)",
+  "examples": [
+   "potential",
+   "possible",
+   "potent",
+   "omnipotent",
+   "potentate"
+  ]
+ },
+ {
+  "forms": [
+   "psych"
+  ],
+  "meaning_zh": "心靈",
+  "meaning_en": "mind, soul",
+  "origin": "Greek psyche",
+  "image_zh": "心理學家(psychology)",
+  "examples": [
+   "psychology",
+   "psychic",
+   "psychiatry",
+   "psychopath",
+   "psychotherapy"
+  ]
+ },
+ {
+  "forms": [
+   "punct"
+  ],
+  "meaning_zh": "點、刺",
+  "meaning_en": "point, prick",
+  "origin": "Latin pungere",
+  "image_zh": "準時(punctual)時鐘",
+  "examples": [
+   "punctual",
+   "punctuate",
+   "puncture",
+   "acupuncture",
+   "pungent"
+  ]
+ },
+ {
+  "forms": [
+   "put"
+  ],
+  "meaning_zh": "想、修剪",
+  "meaning_en": "to think",
+  "origin": "Latin putare",
+  "image_zh": "電腦(computer)計算",
+  "examples": [
+   "compute",
+   "dispute",
+   "reputation",
+   "deputy",
+   "amputate"
+  ]
+ },
+ {
+  "forms": [
+   "quiet",
+   "quies"
+  ],
+  "meaning_zh": "安靜",
+  "meaning_en": "quiet",
+  "origin": "Latin quies",
+  "image_zh": "安靜(quiet)的圖書館",
+  "examples": [
+   "quiet",
+   "acquiesce",
+   "disquiet",
+   "requiem",
+   "quiescent"
+  ]
+ },
+ {
+  "forms": [
+   "radi"
+  ],
+  "meaning_zh": "光線、根",
+  "meaning_en": "ray, root",
+  "origin": "Latin radius/radix",
+  "image_zh": "收音機(radio)發射電波",
+  "examples": [
+   "radiate",
+   "radius",
+   "radical",
+   "eradicate",
+   "radio"
+  ]
+ },
+ {
+  "forms": [
+   "reg"
+  ],
+  "meaning_zh": "國王",
+  "meaning_en": "king",
+  "origin": "Latin rex",
+  "image_zh": "國王的權杖(regal)",
+  "examples": [
+   "regal",
+   "regime",
+   "regent",
+   "reign",
+   "regalia"
+  ]
+ },
+ {
+  "forms": [
+   "rid",
+   "ris"
+  ],
+  "meaning_zh": "笑",
+  "meaning_en": "to laugh",
+  "origin": "Latin ridere",
+  "image_zh": "小丑讓人大笑(ridiculous)",
+  "examples": [
+   "ridiculous",
+   "deride",
+   "risible",
+   "ridicule",
+   "derision"
+  ]
+ },
+ {
+  "forms": [
+   "rog"
+  ],
+  "meaning_zh": "請求",
+  "meaning_en": "to ask",
+  "origin": "Latin rogare",
+  "image_zh": "審問(interrogate)犯人",
+  "examples": [
+   "interrogate",
+   "arrogant",
+   "prerogative",
+   "abrogate",
+   "surrogate"
+  ]
+ },
+ {
+  "forms": [
+   "rot"
+  ],
+  "meaning_zh": "輪",
+  "meaning_en": "wheel",
+  "origin": "Latin rota",
+  "image_zh": "旋轉(rotate)的輪子",
+  "examples": [
+   "rotate",
+   "rotation",
+   "rotary",
+   "rotor",
+   "rotund"
+  ]
+ },
+ {
+  "forms": [
+   "rud"
+  ],
+  "meaning_zh": "粗糙、未加工",
+  "meaning_en": "rough",
+  "origin": "Latin rudis",
+  "image_zh": "粗魯(rude)的人",
+  "examples": [
+   "rude",
+   "rudiment",
+   "erudite",
+   "rudimentary",
+   "crude"
+  ]
+ },
+ {
+  "forms": [
+   "rur",
+   "rus"
+  ],
+  "meaning_zh": "鄉村",
+  "meaning_en": "country",
+  "origin": "Latin rus",
+  "image_zh": "鄉下(rural)農田",
+  "examples": [
+   "rural",
+   "rustic",
+   "rusticate",
+   "rurality",
+   "rus in urbe"
+  ]
+ },
+ {
+  "forms": [
+   "sacr",
+   "sanct"
+  ],
+  "meaning_zh": "神聖",
+  "meaning_en": "holy",
+  "origin": "Latin sacer/sanctus",
+  "image_zh": "聖殿(sanctuary)",
+  "examples": [
+   "sacred",
+   "sacrifice",
+   "sanctuary",
+   "sanction",
+   "sanctify"
+  ]
+ },
+ {
+  "forms": [
+   "sal",
+   "sil",
+   "sult"
+  ],
+  "meaning_zh": "跳",
+  "meaning_en": "to jump",
+  "origin": "Latin salire",
+  "image_zh": "鮭魚(salmon)跳躍",
+  "examples": [
+   "salient",
+   "assault",
+   "insult",
+   "result",
+   "resilient"
+  ]
+ },
+ {
+  "forms": [
+   "sal"
+  ],
+  "meaning_zh": "鹽",
+  "meaning_en": "salt",
+  "origin": "Latin sal",
+  "image_zh": "薪水(salary)古時發鹽",
+  "examples": [
+   "salary",
+   "saline",
+   "salad",
+   "salt",
+   "salami"
+  ]
+ },
+ {
+  "forms": [
+   "san"
+  ],
+  "meaning_zh": "健康",
+  "meaning_en": "health",
+  "origin": "Latin sanus",
+  "image_zh": "消毒(sanitize)洗手",
+  "examples": [
+   "sane",
+   "sanitary",
+   "insane",
+   "sanitize",
+   "sanatorium"
+  ]
+ },
+ {
+  "forms": [
+   "sat",
+   "satis"
+  ],
+  "meaning_zh": "足夠",
+  "meaning_en": "enough",
+  "origin": "Latin satis",
+  "image_zh": "吃飽了(satisfy)",
+  "examples": [
+   "satisfy",
+   "saturate",
+   "satiate",
+   "insatiable",
+   "satire"
+  ]
+ },
+ {
+  "forms": [
+   "schol"
+  ],
+  "meaning_zh": "學校",
+  "meaning_en": "school",
+  "origin": "Greek skhole",
+  "image_zh": "獎學金(scholarship)",
+  "examples": [
+   "school",
+   "scholar",
+   "scholarship",
+   "scholastic",
+   "scholarly"
+  ]
+ },
+ {
+  "forms": [
+   "scope"
+  ],
+  "meaning_zh": "看",
+  "meaning_en": "to look",
+  "origin": "Greek skopein",
+  "image_zh": "望遠鏡(telescope)",
+  "examples": [
+   "telescope",
+   "microscope",
+   "horoscope",
+   "periscope",
+   "scope"
+  ]
+ },
+ {
+  "forms": [
+   "semi",
+   "hemi"
+  ],
+  "meaning_zh": "半",
+  "meaning_en": "half",
+  "origin": "Latin semi/Greek hemi",
+  "image_zh": "半球(hemisphere)",
+  "examples": [
+   "semicircle",
+   "semifinal",
+   "hemisphere",
+   "semiconductor",
+   "demigod"
+  ]
+ },
+ {
+  "forms": [
+   "sen"
+  ],
+  "meaning_zh": "老",
+  "meaning_en": "old",
+  "origin": "Latin senex",
+  "image_zh": "參議員(senator)年長",
+  "examples": [
+   "senior",
+   "senate",
+   "senile",
+   "senator",
+   "seniority"
+  ]
+ },
+ {
+  "forms": [
+   "sol"
+  ],
+  "meaning_zh": "單獨、太陽",
+  "meaning_en": "alone, sun",
+  "origin": "Latin solus/sol",
+  "image_zh": "獨奏(solo)/太陽能(solar)",
+  "examples": [
+   "solo",
+   "solitary",
+   "desolate",
+   "solar",
+   "solstice"
+  ]
+ },
+ {
+  "forms": [
+   "soph"
+  ],
+  "meaning_zh": "智慧",
+  "meaning_en": "wisdom",
+  "origin": "Greek sophia",
+  "image_zh": "哲學家(philosopher)沉思",
+  "examples": [
+   "philosophy",
+   "sophisticated",
+   "sophomore",
+   "sophist",
+   "theosophy"
+  ]
+ },
+ {
+  "forms": [
+   "spher"
+  ],
+  "meaning_zh": "球",
+  "meaning_en": "ball",
+  "origin": "Greek sphaira",
+  "image_zh": "地球是個球體(sphere)",
+  "examples": [
+   "sphere",
+   "atmosphere",
+   "hemisphere",
+   "spherical",
+   "biosphere"
+  ]
+ },
+ {
+  "forms": [
+   "spond",
+   "spons"
+  ],
+  "meaning_zh": "承諾",
+  "meaning_en": "to pledge",
+  "origin": "Latin spondere",
+  "image_zh": "贊助商(sponsor)承諾出錢",
+  "examples": [
+   "respond",
+   "sponsor",
+   "correspond",
+   "despondent",
+   "responsible"
+  ]
+ },
+ {
+  "forms": [
+   "stell"
+  ],
+  "meaning_zh": "星",
+  "meaning_en": "star",
+  "origin": "Latin stella",
+  "image_zh": "星座(constellation)",
+  "examples": [
+   "stellar",
+   "constellation",
+   "interstellar",
+   "stellate",
+   "stellify"
+  ]
+ },
+ {
+  "forms": [
+   "tact",
+   "tax"
+  ],
+  "meaning_zh": "安排",
+  "meaning_en": "to arrange",
+  "origin": "Greek tassein",
+  "image_zh": "語法(syntax)排列",
+  "examples": [
+   "syntax",
+   "tactics",
+   "taxonomy",
+   "tactic",
+   "taxidermy"
+  ]
+ },
+ {
+  "forms": [
+   "techn"
+  ],
+  "meaning_zh": "技術",
+  "meaning_en": "art, skill",
+  "origin": "Greek tekhne",
+  "image_zh": "科技(technology)",
+  "examples": [
+   "technology",
+   "technique",
+   "technical",
+   "polytechnic",
+   "technician"
+  ]
+ },
+ {
+  "forms": [
+   "tele"
+  ],
+  "meaning_zh": "遠",
+  "meaning_en": "far",
+  "origin": "Greek tele",
+  "image_zh": "電視(television)看遠方",
+  "examples": [
+   "telephone",
+   "television",
+   "telescope",
+   "telepathy",
+   "telegram"
+  ]
+ },
+ {
+  "forms": [
+   "the",
+   "theo"
+  ],
+  "meaning_zh": "神",
+  "meaning_en": "god",
+  "origin": "Greek theos",
+  "image_zh": "神學(theology)",
+  "examples": [
+   "theology",
+   "atheist",
+   "theocracy",
+   "pantheon",
+   "polytheism"
+  ]
+ },
+ {
+  "forms": [
+   "therm"
+  ],
+  "meaning_zh": "熱",
+  "meaning_en": "heat",
+  "origin": "Greek therme",
+  "image_zh": "溫度計(thermometer)",
+  "examples": [
+   "thermometer",
+   "thermal",
+   "thermos",
+   "thermostat",
+   "hypothermia"
+  ]
+ },
+ {
+  "forms": [
+   "thes",
+   "thet"
+  ],
+  "meaning_zh": "放置",
+  "meaning_en": "to put",
+  "origin": "Greek tithenai",
+  "image_zh": "論文(thesis)擺出主張",
+  "examples": [
+   "thesis",
+   "hypothesis",
+   "synthesis",
+   "antithesis",
+   "parenthesis"
+  ]
+ },
+ {
+  "forms": [
+   "tom"
+  ],
+  "meaning_zh": "切",
+  "meaning_en": "to cut",
+  "origin": "Greek tome",
+  "image_zh": "原子(atom)不可切",
+  "examples": [
+   "atom",
+   "anatomy",
+   "appendectomy",
+   "tome",
+   "dichotomy"
+  ]
+ },
+ {
+  "forms": [
+   "ton"
+  ],
+  "meaning_zh": "聲調",
+  "meaning_en": "tone",
+  "origin": "Greek tonos",
+  "image_zh": "單調(monotone)",
+  "examples": [
+   "tone",
+   "monotonous",
+   "intonation",
+   "baritone",
+   "detonate"
+  ]
+ },
+ {
+  "forms": [
+   "tract"
+  ],
+  "meaning_zh": "拉",
+  "meaning_en": "to draw",
+  "origin": "Latin trahere",
+  "image_zh": "拖曳(traction)力",
+  "examples": [
+   "traction",
+   "abstract",
+   "retract",
+   "protract",
+   "tractable"
+  ]
+ },
+ {
+  "forms": [
+   "tri"
+  ],
+  "meaning_zh": "三",
+  "meaning_en": "three",
+  "origin": "Latin/Greek tri",
+  "image_zh": "三角形(triangle)",
+  "examples": [
+   "triangle",
+   "tricycle",
+   "triple",
+   "trilogy",
+   "tripod"
+  ]
+ },
+ {
+  "forms": [
+   "bi",
+   "di",
+   "du"
+  ],
+  "meaning_zh": "二",
+  "meaning_en": "two",
+  "origin": "Latin bi/Greek di/Latin duo",
+  "image_zh": "腳踏車(bicycle)兩輪",
+  "examples": [
+   "bicycle",
+   "bilingual",
+   "dioxide",
+   "dual",
+   "duet"
+  ]
+ },
+ {
+  "forms": [
+   "quad",
+   "quart",
+   "tetra"
+  ],
+  "meaning_zh": "四",
+  "meaning_en": "four",
+  "origin": "Latin quattuor/Greek tetra",
+  "image_zh": "四輪車(quad)",
+  "examples": [
+   "quadrant",
+   "quarter",
+   "quadruple",
+   "tetrahedron",
+   "quartet"
+  ]
+ },
+ {
+  "forms": [
+   "pent",
+   "quint"
+  ],
+  "meaning_zh": "五",
+  "meaning_en": "five",
+  "origin": "Greek pente/Latin quintus",
+  "image_zh": "五角大廈(Pentagon)",
+  "examples": [
+   "pentagon",
+   "pentathlon",
+   "quintet",
+   "quintuple",
+   "pentagram"
+  ]
+ },
+ {
+  "forms": [
+   "hex",
+   "sex"
+  ],
+  "meaning_zh": "六",
+  "meaning_en": "six",
+  "origin": "Greek hex/Latin sex",
+  "image_zh": "蜂巢六角形(hexagon)",
+  "examples": [
+   "hexagon",
+   "sextet",
+   "hexameter",
+   "sexagenarian",
+   "hexadecimal"
+  ]
+ },
+ {
+  "forms": [
+   "sept",
+   "hept"
+  ],
+  "meaning_zh": "七",
+  "meaning_en": "seven",
+  "origin": "Latin septem/Greek hepta",
+  "image_zh": "七邊形(heptagon)",
+  "examples": [
+   "September",
+   "heptagon",
+   "septuagenarian",
+   "septet",
+   "heptathlon"
+  ]
+ },
+ {
+  "forms": [
+   "oct"
+  ],
+  "meaning_zh": "八",
+  "meaning_en": "eight",
+  "origin": "Latin octo/Greek okto",
+  "image_zh": "章魚(octopus)八隻腳",
+  "examples": [
+   "octopus",
+   "octagon",
+   "October",
+   "octave",
+   "octet"
+  ]
+ },
+ {
+  "forms": [
+   "nov",
+   "non"
+  ],
+  "meaning_zh": "九",
+  "meaning_en": "nine",
+  "origin": "Latin novem/nonus",
+  "image_zh": "九邊形(nonagon)",
+  "examples": [
+   "November",
+   "nonagon",
+   "novena",
+   "nonagenarian",
+   "noon"
+  ]
+ },
+ {
+  "forms": [
+   "dec",
+   "deci"
+  ],
+  "meaning_zh": "十",
+  "meaning_en": "ten",
+  "origin": "Latin decem/Greek deka",
+  "image_zh": "十年(decade)",
+  "examples": [
+   "decade",
+   "decimal",
+   "decathlon",
+   "December",
+   "decimate"
+  ]
+ },
+ {
+  "forms": [
+   "mill",
+   "kilo"
+  ],
+  "meaning_zh": "千",
+  "meaning_en": "thousand",
+  "origin": "Latin mille/Greek khilioi",
+  "image_zh": "千禧年(millennium)",
+  "examples": [
+   "millennium",
+   "million",
+   "kilogram",
+   "kilometer",
+   "millipede"
+  ]
+ },
+ {
+  "forms": [
+   "tort"
+  ],
+  "meaning_zh": "扭",
+  "meaning_en": "to twist",
+  "origin": "Latin torquere",
+  "image_zh": "扭力(torque)",
+  "examples": [
+   "torque",
+   "extort",
+   "tortuous",
+   "torsion",
+   "contortion"
+  ]
+ },
+ {
+  "forms": [
+   "urb"
+  ],
+  "meaning_zh": "城市",
+  "meaning_en": "city",
+  "origin": "Latin urbs",
+  "image_zh": "都市(urban)高樓",
+  "examples": [
+   "urban",
+   "suburb",
+   "urbane",
+   "urbanize",
+   "conurbation"
+  ]
+ },
+ {
+  "forms": [
+   "vag"
+  ],
+  "meaning_zh": "漫遊",
+  "meaning_en": "to wander",
+  "origin": "Latin vagari",
+  "image_zh": "流浪漢(vagabond)",
+  "examples": [
+   "vague",
+   "vagabond",
+   "extravagant",
+   "vagrant",
+   "divagate"
+  ]
+ },
+ {
+  "forms": [
+   "ven"
+  ],
+  "meaning_zh": "血管",
+  "meaning_en": "vein",
+  "origin": "Latin vena",
+  "image_zh": "靜脈(vein)藍色",
+  "examples": [
+   "vein",
+   "venous",
+   "intravenous",
+   "venule",
+   "venation"
+  ]
+ },
+ {
+  "forms": [
+   "verb"
+  ],
+  "meaning_zh": "字詞",
+  "meaning_en": "word",
+  "origin": "Latin verbum",
+  "image_zh": "動詞(verb)",
+  "examples": [
+   "verb",
+   "verbal",
+   "proverb",
+   "verbose",
+   "verbatim"
+  ]
+ },
+ {
+  "forms": [
+   "vest"
+  ],
+  "meaning_zh": "衣服",
+  "meaning_en": "clothing",
+  "origin": "Latin vestis",
+  "image_zh": "背心(vest)",
+  "examples": [
+   "vest",
+   "invest",
+   "vestment",
+   "divest",
+   "travesty"
+  ]
+ },
+ {
+  "forms": [
+   "vir"
+  ],
+  "meaning_zh": "男人、力量",
+  "meaning_en": "man",
+  "origin": "Latin vir",
+  "image_zh": "有男子氣概(virile)",
+  "examples": [
+   "virile",
+   "virtue",
+   "virtuoso",
+   "triumvirate",
+   "virago"
+  ]
+ },
+ {
+  "forms": [
+   "vir"
+  ],
+  "meaning_zh": "病毒",
+  "meaning_en": "poison",
+  "origin": "Latin virus",
+  "image_zh": "病毒(virus)",
+  "examples": [
+   "virus",
+   "viral",
+   "virulent",
+   "antivirus",
+   "virology"
+  ]
+ },
+ {
+  "forms": [
+   "voc"
+  ],
+  "meaning_zh": "呼喚",
+  "meaning_en": "to call",
+  "origin": "Latin vocare",
+  "image_zh": "職業(vocation)的召喚",
+  "examples": [
+   "vocation",
+   "invoke",
+   "equivocal",
+   "revoke",
+   "convoke"
+  ]
+ },
+ {
+  "forms": [
+   "zo"
+  ],
+  "meaning_zh": "動物",
+  "meaning_en": "animal",
+  "origin": "Greek zoion",
+  "image_zh": "動物園(zoo)",
+  "examples": [
+   "zoo",
+   "zoology",
+   "zodiac",
+   "protozoa",
+   "zoologist"
+  ]
+ },
+ {
+  "forms": [
+   "ab",
+   "abs"
+  ],
+  "meaning_zh": "離開",
+  "meaning_en": "away",
+  "origin": "Latin ab",
+  "image_zh": "從家裡跑開(absent)",
+  "examples": [
+   "absent",
+   "abnormal",
+   "abstract",
+   "abduct",
+   "abstain"
+  ]
+ },
+ {
+  "forms": [
+   "ad",
+   "ac",
+   "af",
+   "ag",
+   "al",
+   "an",
+   "ap",
+   "ar",
+   "as",
+   "at"
+  ],
+  "meaning_zh": "朝向、加強",
+  "meaning_en": "to, toward",
+  "origin": "Latin ad",
+  "image_zh": "往目標前進(advance)",
+  "examples": [
+   "advance",
+   "accept",
+   "affect",
+   "attract",
+   "appoint"
+  ]
+ },
+ {
+  "forms": [
+   "ambi",
+   "amphi"
+  ],
+  "meaning_zh": "兩邊、周圍",
+  "meaning_en": "both, around",
+  "origin": "Latin ambi/Greek amphi",
+  "image_zh": "兩棲動物(amphibian)",
+  "examples": [
+   "ambiguous",
+   "ambidextrous",
+   "amphibian",
+   "amphitheater",
+   "ambivalent"
+  ]
+ },
+ {
+  "forms": [
+   "ante"
+  ],
+  "meaning_zh": "之前",
+  "meaning_en": "before",
+  "origin": "Latin ante",
+  "image_zh": "前廳(anteroom)",
+  "examples": [
+   "antecedent",
+   "anterior",
+   "antebellum",
+   "antedate",
+   "anteroom"
+  ]
+ },
+ {
+  "forms": [
+   "anti",
+   "ant"
+  ],
+  "meaning_zh": "反對",
+  "meaning_en": "against",
+  "origin": "Greek anti",
+  "image_zh": "抗生素對抗細菌",
+  "examples": [
+   "antibiotic",
+   "antonym",
+   "antidote",
+   "antiseptic",
+   "antagonist"
+  ]
+ },
+ {
+  "forms": [
+   "bene"
+  ],
+  "meaning_zh": "好",
+  "meaning_en": "well",
+  "origin": "Latin bene",
+  "image_zh": "恩人(benefactor)",
+  "examples": [
+   "benefactor",
+   "benediction",
+   "beneficiary",
+   "benign",
+   "benefit"
+  ]
+ },
+ {
+  "forms": [
+   "circum"
+  ],
+  "meaning_zh": "周圍",
+  "meaning_en": "around",
+  "origin": "Latin circum",
+  "image_zh": "環遊世界(circumnavigate)",
+  "examples": [
+   "circumvent",
+   "circumspect",
+   "circumscribe",
+   "circumference",
+   "circumlocution"
+  ]
+ },
+ {
+  "forms": [
+   "co",
+   "com",
+   "con",
+   "col",
+   "cor"
+  ],
+  "meaning_zh": "一起",
+  "meaning_en": "together",
+  "origin": "Latin cum",
+  "image_zh": "大家牽手(combine)",
+  "examples": [
+   "combine",
+   "connect",
+   "collect",
+   "correspond",
+   "cooperate"
+  ]
+ },
+ {
+  "forms": [
+   "contra",
+   "counter"
+  ],
+  "meaning_zh": "相反",
+  "meaning_en": "against",
+  "origin": "Latin contra",
+  "image_zh": "逆向而行(contrary)",
+  "examples": [
+   "contradict",
+   "contrast",
+   "counteract",
+   "controversy",
+   "counterfeit"
+  ]
+ },
+ {
+  "forms": [
+   "de"
+  ],
+  "meaning_zh": "向下、去除",
+  "meaning_en": "down, away",
+  "origin": "Latin de",
+  "image_zh": "東西往下掉(descend)",
+  "examples": [
+   "descend",
+   "decline",
+   "deduct",
+   "defrost",
+   "degrade"
+  ]
+ },
+ {
+  "forms": [
+   "dis",
+   "di",
+   "dif"
+  ],
+  "meaning_zh": "分開、否定",
+  "meaning_en": "apart, not",
+  "origin": "Latin dis",
+  "image_zh": "把東西拆開(dismantle)",
+  "examples": [
+   "disagree",
+   "distract",
+   "divide",
+   "differ",
+   "disappear"
+  ]
+ },
+ {
+  "forms": [
+   "dys"
+  ],
+  "meaning_zh": "壞、困難",
+  "meaning_en": "bad, hard",
+  "origin": "Greek dys",
+  "image_zh": "閱讀障礙(dyslexia)",
+  "examples": [
+   "dyslexia",
+   "dysfunction",
+   "dystopia",
+   "dysentery",
+   "dyspepsia"
+  ]
+ },
+ {
+  "forms": [
+   "e",
+   "ex",
+   "ef"
+  ],
+  "meaning_zh": "出、外",
+  "meaning_en": "out",
+  "origin": "Latin ex",
+  "image_zh": "出口(exit)往外走",
+  "examples": [
+   "exit",
+   "emit",
+   "exclude",
+   "effect",
+   "expel"
+  ]
+ },
+ {
+  "forms": [
+   "en",
+   "em"
+  ],
+  "meaning_zh": "使、進入",
+  "meaning_en": "in, make",
+  "origin": "Old French en",
+  "image_zh": "把東西放進去(enclose)",
+  "examples": [
+   "enable",
+   "encourage",
+   "embrace",
+   "enclose",
+   "empower"
+  ]
+ },
+ {
+  "forms": [
+   "epi"
+  ],
+  "meaning_zh": "在上、外",
+  "meaning_en": "upon",
+  "origin": "Greek epi",
+  "image_zh": "皮膚表層(epidermis)",
+  "examples": [
+   "epidemic",
+   "epilogue",
+   "epidermis",
+   "epitaph",
+   "episode"
+  ]
+ },
+ {
+  "forms": [
+   "eu"
+  ],
+  "meaning_zh": "好",
+  "meaning_en": "good",
+  "origin": "Greek eu",
+  "image_zh": "讚美(eulogy)好話",
+  "examples": [
+   "euphemism",
+   "euphoria",
+   "eulogy",
+   "euthanasia",
+   "eugenics"
+  ]
+ },
+ {
+  "forms": [
+   "extra",
+   "extro"
+  ],
+  "meaning_zh": "超出、外",
+  "meaning_en": "beyond",
+  "origin": "Latin extra",
+  "image_zh": "外星人(extraterrestrial)",
+  "examples": [
+   "extraordinary",
+   "extracurricular",
+   "extravagant",
+   "extrovert",
+   "extraterrestrial"
+  ]
+ },
+ {
+  "forms": [
+   "fore"
+  ],
+  "meaning_zh": "之前",
+  "meaning_en": "before",
+  "origin": "Old English fore",
+  "image_zh": "天氣預報(forecast)",
+  "examples": [
+   "forecast",
+   "foresee",
+   "forehead",
+   "foretell",
+   "foreword"
+  ]
+ },
+ {
+  "forms": [
+   "hyper"
+  ],
+  "meaning_zh": "超過",
+  "meaning_en": "over",
+  "origin": "Greek hyper",
+  "image_zh": "過動(hyperactive)",
+  "examples": [
+   "hyperactive",
+   "hyperbole",
+   "hypertension",
+   "hypersensitive",
+   "hyperlink"
+  ]
+ },
+ {
+  "forms": [
+   "hypo"
+  ],
+  "meaning_zh": "在下、不足",
+  "meaning_en": "under",
+  "origin": "Greek hypo",
+  "image_zh": "皮下注射(hypodermic)",
+  "examples": [
+   "hypothesis",
+   "hypocrite",
+   "hypothermia",
+   "hypodermic",
+   "hypoglycemia"
+  ]
+ },
+ {
+  "forms": [
+   "in",
+   "im",
+   "il",
+   "ir"
+  ],
+  "meaning_zh": "不",
+  "meaning_en": "not",
+  "origin": "Latin in-",
+  "image_zh": "打叉否定(impossible)",
+  "examples": [
+   "impossible",
+   "illegal",
+   "irregular",
+   "inactive",
+   "incorrect"
+  ]
+ },
+ {
+  "forms": [
+   "in",
+   "im"
+  ],
+  "meaning_zh": "進入",
+  "meaning_en": "in, into",
+  "origin": "Latin in",
+  "image_zh": "走進門內(inside)",
+  "examples": [
+   "inject",
+   "import",
+   "include",
+   "immerse",
+   "invade"
+  ]
+ },
+ {
+  "forms": [
+   "inter"
+  ],
+  "meaning_zh": "之間",
+  "meaning_en": "between",
+  "origin": "Latin inter",
+  "image_zh": "網際網路(internet)連彼此",
+  "examples": [
+   "international",
+   "interrupt",
+   "interact",
+   "interval",
+   "intervene"
+  ]
+ },
+ {
+  "forms": [
+   "intra",
+   "intro"
+  ],
+  "meaning_zh": "內部",
+  "meaning_en": "within",
+  "origin": "Latin intra",
+  "image_zh": "內向的人(introvert)",
+  "examples": [
+   "intravenous",
+   "introvert",
+   "introduce",
+   "intramural",
+   "introspect"
+  ]
+ },
+ {
+  "forms": [
+   "mis"
+  ],
+  "meaning_zh": "錯誤",
+  "meaning_en": "wrongly",
+  "origin": "Old English mis-",
+  "image_zh": "拼錯字(misspell)",
+  "examples": [
+   "mistake",
+   "misunderstand",
+   "mislead",
+   "misfortune",
+   "misspell"
+  ]
+ },
+ {
+  "forms": [
+   "non"
+  ],
+  "meaning_zh": "不",
+  "meaning_en": "not",
+  "origin": "Latin non",
+  "image_zh": "不抽菸(nonsmoking)",
+  "examples": [
+   "nonsense",
+   "nonstop",
+   "nonprofit",
+   "nonfiction",
+   "nonverbal"
+  ]
+ },
+ {
+  "forms": [
+   "ob",
+   "oc",
+   "of",
+   "op"
+  ],
+  "meaning_zh": "對著、阻礙",
+  "meaning_en": "against",
+  "origin": "Latin ob",
+  "image_zh": "路障擋住(obstacle)",
+  "examples": [
+   "obstacle",
+   "object",
+   "oppose",
+   "offend",
+   "obstruct"
+  ]
+ },
+ {
+  "forms": [
+   "para"
+  ],
+  "meaning_zh": "旁邊、超越",
+  "meaning_en": "beside",
+  "origin": "Greek para",
+  "image_zh": "平行線(parallel)",
+  "examples": [
+   "parallel",
+   "paragraph",
+   "paradox",
+   "paramedic",
+   "parasite"
+  ]
+ },
+ {
+  "forms": [
+   "per"
+  ],
+  "meaning_zh": "貫穿、徹底",
+  "meaning_en": "through",
+  "origin": "Latin per",
+  "image_zh": "穿透(permeate)",
+  "examples": [
+   "perfect",
+   "persist",
+   "permeate",
+   "perennial",
+   "perspective"
+  ]
+ },
+ {
+  "forms": [
+   "peri"
+  ],
+  "meaning_zh": "周圍",
+  "meaning_en": "around",
+  "origin": "Greek peri",
+  "image_zh": "潛望鏡(periscope)",
+  "examples": [
+   "perimeter",
+   "periscope",
+   "peripheral",
+   "period",
+   "periphery"
+  ]
+ },
+ {
+  "forms": [
+   "post"
+  ],
+  "meaning_zh": "之後",
+  "meaning_en": "after",
+  "origin": "Latin post",
+  "image_zh": "戰後(postwar)",
+  "examples": [
+   "postpone",
+   "postscript",
+   "postwar",
+   "posterior",
+   "posthumous"
+  ]
+ },
+ {
+  "forms": [
+   "pre"
+  ],
+  "meaning_zh": "之前",
+  "meaning_en": "before",
+  "origin": "Latin prae",
+  "image_zh": "預覽(preview)",
+  "examples": [
+   "preview",
+   "predict",
+   "prepare",
+   "prehistoric",
+   "precede"
+  ]
+ },
+ {
+  "forms": [
+   "pro"
+  ],
+  "meaning_zh": "向前、支持",
+  "meaning_en": "forward",
+  "origin": "Latin/Greek pro",
+  "image_zh": "往前推進(proceed)",
+  "examples": [
+   "progress",
+   "promote",
+   "proceed",
+   "propel",
+   "project"
+  ]
+ },
+ {
+  "forms": [
+   "re"
+  ],
+  "meaning_zh": "再、回",
+  "meaning_en": "again, back",
+  "origin": "Latin re-",
+  "image_zh": "按重播鍵(replay)",
+  "examples": [
+   "return",
+   "repeat",
+   "rebuild",
+   "recall",
+   "review"
+  ]
+ },
+ {
+  "forms": [
+   "retro"
+  ],
+  "meaning_zh": "向後",
+  "meaning_en": "backward",
+  "origin": "Latin retro",
+  "image_zh": "復古(retro)風格",
+  "examples": [
+   "retrospect",
+   "retroactive",
+   "retrograde",
+   "retrofit",
+   "retro"
+  ]
+ },
+ {
+  "forms": [
+   "se"
+  ],
+  "meaning_zh": "分開",
+  "meaning_en": "apart",
+  "origin": "Latin se-",
+  "image_zh": "隔離(seclude)在小屋",
+  "examples": [
+   "separate",
+   "secede",
+   "seclude",
+   "select",
+   "secure"
+  ]
+ },
+ {
+  "forms": [
+   "sub",
+   "suc",
+   "suf",
+   "sup",
+   "sus"
+  ],
+  "meaning_zh": "在下",
+  "meaning_en": "under",
+  "origin": "Latin sub",
+  "image_zh": "地鐵(subway)在地下",
+  "examples": [
+   "submarine",
+   "subway",
+   "suffer",
+   "support",
+   "suspend"
+  ]
+ },
+ {
+  "forms": [
+   "super",
+   "sur"
+  ],
+  "meaning_zh": "在上、超越",
+  "meaning_en": "above",
+  "origin": "Latin super",
+  "image_zh": "超人(superman)飛在上面",
+  "examples": [
+   "superior",
+   "supervise",
+   "surpass",
+   "surface",
+   "survive"
+  ]
+ },
+ {
+  "forms": [
+   "syn",
+   "sym",
+   "syl"
+  ],
+  "meaning_zh": "一起",
+  "meaning_en": "together",
+  "origin": "Greek syn",
+  "image_zh": "交響樂團(symphony)合奏",
+  "examples": [
+   "synchronize",
+   "sympathy",
+   "symphony",
+   "syllable",
+   "synthesis"
+  ]
+ },
+ {
+  "forms": [
+   "trans"
+  ],
+  "meaning_zh": "越過",
+  "meaning_en": "across",
+  "origin": "Latin trans",
+  "image_zh": "穿越橋樑(transport)",
+  "examples": [
+   "transport",
+   "transfer",
+   "translate",
+   "transform",
+   "transparent"
+  ]
+ },
+ {
+  "forms": [
+   "ultra"
+  ],
+  "meaning_zh": "超過",
+  "meaning_en": "beyond",
+  "origin": "Latin ultra",
+  "image_zh": "紫外線(ultraviolet)",
+  "examples": [
+   "ultraviolet",
+   "ultrasound",
+   "ultimate",
+   "ultramodern",
+   "ultrasonic"
+  ]
+ },
+ {
+  "forms": [
+   "un"
+  ],
+  "meaning_zh": "不",
+  "meaning_en": "not",
+  "origin": "Old English un-",
+  "image_zh": "打開鎖(unlock)",
+  "examples": [
+   "unhappy",
+   "undo",
+   "unknown",
+   "unlock",
+   "unfair"
+  ]
+ },
+ {
+  "forms": [
+   "under"
+  ],
+  "meaning_zh": "在下",
+  "meaning_en": "below",
+  "origin": "Old English under",
+  "image_zh": "地下道(underground)",
+  "examples": [
+   "underground",
+   "underestimate",
+   "understand",
+   "undergo",
+   "underline"
+  ]
+ },
+ {
+  "forms": [
+   "with"
+  ],
+  "meaning_zh": "向後、對抗",
+  "meaning_en": "back, against",
+  "origin": "Old English wiþ",
+  "image_zh": "收回手(withdraw)",
+  "examples": [
+   "withdraw",
+   "withhold",
+   "withstand",
+   "within",
+   "without"
+  ]
+ },
+ {
+  "forms": [
+   "able",
+   "ible"
+  ],
+  "meaning_zh": "能夠",
+  "meaning_en": "able to",
+  "origin": "Latin -abilis",
+  "image_zh": "能拿起(portable)",
+  "examples": [
+   "portable",
+   "visible",
+   "edible",
+   "readable",
+   "flexible"
+  ]
+ },
+ {
+  "forms": [
+   "ism"
+  ],
+  "meaning_zh": "主義",
+  "meaning_en": "doctrine",
+  "origin": "Greek -ismos",
+  "image_zh": "旗子上寫著主義",
+  "examples": [
+   "realism",
+   "capitalism",
+   "heroism",
+   "optimism",
+   "criticism"
+  ]
+ },
+ {
+  "forms": [
+   "ist"
+  ],
+  "meaning_zh": "人(做…的)",
+  "meaning_en": "one who",
+  "origin": "Greek -istes",
+  "image_zh": "藝術家(artist)",
+  "examples": [
+   "artist",
+   "scientist",
+   "pianist",
+   "tourist",
+   "dentist"
+  ]
+ },
+ {
+  "forms": [
+   "tion",
+   "sion"
+  ],
+  "meaning_zh": "動作、狀態",
+  "meaning_en": "act, state",
+  "origin": "Latin -tio",
+  "image_zh": "名詞化的標籤",
+  "examples": [
+   "action",
+   "tension",
+   "decision",
+   "creation",
+   "vision"
+  ]
+ },
+ {
+  "forms": [
+   "ous",
+   "ose"
+  ],
+  "meaning_zh": "充滿",
+  "meaning_en": "full of",
+  "origin": "Latin -osus",
+  "image_zh": "充滿危險(dangerous)",
+  "examples": [
+   "dangerous",
+   "famous",
+   "verbose",
+   "generous",
+   "joyous"
+  ]
+ },
+ {
+  "forms": [
+   "ful"
+  ],
+  "meaning_zh": "充滿",
+  "meaning_en": "full of",
+  "origin": "Old English -full",
+  "image_zh": "杯子滿滿(cupful)",
+  "examples": [
+   "beautiful",
+   "careful",
+   "helpful",
+   "cheerful",
+   "mouthful"
+  ]
+ },
+ {
+  "forms": [
+   "less"
+  ],
+  "meaning_zh": "沒有",
+  "meaning_en": "without",
+  "origin": "Old English -leas",
+  "image_zh": "空空的口袋(penniless)",
+  "examples": [
+   "careless",
+   "helpless",
+   "homeless",
+   "useless",
+   "fearless"
+  ]
+ },
+ {
+  "forms": [
+   "ness"
+  ],
+  "meaning_zh": "狀態",
+  "meaning_en": "state",
+  "origin": "Old English -nes",
+  "image_zh": "形容詞變名詞",
+  "examples": [
+   "kindness",
+   "darkness",
+   "happiness",
+   "sadness",
+   "awareness"
+  ]
+ },
+ {
+  "forms": [
+   "ward"
+  ],
+  "meaning_zh": "方向",
+  "meaning_en": "direction",
+  "origin": "Old English -weard",
+  "image_zh": "箭頭指向(forward)",
+  "examples": [
+   "forward",
+   "backward",
+   "toward",
+   "upward",
+   "inward"
+  ]
+ },
+ {
+  "forms": [
+   "ate"
+  ],
+  "meaning_zh": "使成為",
+  "meaning_en": "to make",
+  "origin": "Latin -atus",
+  "image_zh": "動作開關",
+  "examples": [
+   "activate",
+   "create",
+   "educate",
+   "motivate",
+   "generate"
+  ]
+ },
+ {
+  "forms": [
+   "ize",
+   "ise"
+  ],
+  "meaning_zh": "使…化",
+  "meaning_en": "to make",
+  "origin": "Greek -izein",
+  "image_zh": "現代化(modernize)",
+  "examples": [
+   "modernize",
+   "realize",
+   "organize",
+   "civilize",
+   "memorize"
+  ]
+ },
+ {
+  "forms": [
+   "en"
+  ],
+  "meaning_zh": "使變得",
+  "meaning_en": "to make",
+  "origin": "Old English -nian",
+  "image_zh": "變寬(widen)",
+  "examples": [
+   "widen",
+   "strengthen",
+   "darken",
+   "soften",
+   "lengthen"
+  ]
+ },
+ {
+  "forms": [
+   "ify",
+   "fy"
+  ],
+  "meaning_zh": "使成為",
+  "meaning_en": "to make",
+  "origin": "Latin -ficare",
+  "image_zh": "放大(magnify)",
+  "examples": [
+   "simplify",
+   "clarify",
+   "justify",
+   "purify",
+   "amplify"
+  ]
+ },
+ {
+  "forms": [
+   "ment"
+  ],
+  "meaning_zh": "結果、狀態",
+  "meaning_en": "result",
+  "origin": "Latin -mentum",
+  "image_zh": "名詞化",
+  "examples": [
+   "movement",
+   "agreement",
+   "development",
+   "payment",
+   "treatment"
+  ]
+ },
+ {
+  "forms": [
+   "ity",
+   "ty"
+  ],
+  "meaning_zh": "性質",
+  "meaning_en": "quality",
+  "origin": "Latin -itas",
+  "image_zh": "性質標籤",
+  "examples": [
+   "ability",
+   "reality",
+   "unity",
+   "safety",
+   "curiosity"
+  ]
+ },
+ {
+  "forms": [
+   "ive"
+  ],
+  "meaning_zh": "有…性質",
+  "meaning_en": "tending to",
+  "origin": "Latin -ivus",
+  "image_zh": "活躍(active)",
+  "examples": [
+   "active",
+   "creative",
+   "massive",
+   "passive",
+   "expensive"
+  ]
+ },
+ {
+  "forms": [
+   "al"
+  ],
+  "meaning_zh": "與…有關",
+  "meaning_en": "relating to",
+  "origin": "Latin -alis",
+  "image_zh": "自然的(natural)",
+  "examples": [
+   "natural",
+   "personal",
+   "musical",
+   "cultural",
+   "national"
+  ]
+ },
+ {
+  "forms": [
+   "ic",
+   "ical"
+  ],
+  "meaning_zh": "與…有關",
+  "meaning_en": "relating to",
+  "origin": "Greek -ikos",
+  "image_zh": "英雄的(heroic)",
+  "examples": [
+   "heroic",
+   "historic",
+   "magical",
+   "poetic",
+   "atomic"
+  ]
+ },
+ {
+  "forms": [
+   "er",
+   "or"
+  ],
+  "meaning_zh": "人、物(做…的)",
+  "meaning_en": "one who",
+  "origin": "Latin -or/OE -ere",
+  "image_zh": "老師(teacher)",
+  "examples": [
+   "teacher",
+   "actor",
+   "worker",
+   "doctor",
+   "editor"
+  ]
+ },
+ {
+  "forms": [
+   "ee"
+  ],
+  "meaning_zh": "被…的人",
+  "meaning_en": "one who receives",
+  "origin": "French -é",
+  "image_zh": "受雇者(employee)",
+  "examples": [
+   "employee",
+   "trainee",
+   "refugee",
+   "payee",
+   "nominee"
+  ]
+ },
+ {
+  "forms": [
+   "ology"
+  ],
+  "meaning_zh": "學科",
+  "meaning_en": "study of",
+  "origin": "Greek -logia",
+  "image_zh": "學問的書架",
+  "examples": [
+   "geology",
+   "psychology",
+   "zoology",
+   "theology",
+   "ecology"
+  ]
+ },
+ {
+  "forms": [
+   "phobia"
+  ],
+  "meaning_zh": "恐懼症",
+  "meaning_en": "fear of",
+  "origin": "Greek phobos",
+  "image_zh": "嚇得發抖",
+  "examples": [
+   "claustrophobia",
+   "agoraphobia",
+   "technophobia",
+   "acrophobia",
+   "arachnophobia"
+  ]
+ },
+ {
+  "forms": [
+   "cracy"
+  ],
+  "meaning_zh": "統治",
+  "meaning_en": "government",
+  "origin": "Greek kratia",
+  "image_zh": "議會投票",
+  "examples": [
+   "autocracy",
+   "meritocracy",
+   "technocracy",
+   "plutocracy",
+   "aristocracy"
+  ]
+ },
+ {
+  "forms": [
+   "itis"
+  ],
+  "meaning_zh": "發炎",
+  "meaning_en": "inflammation",
+  "origin": "Greek -itis",
+  "image_zh": "紅腫的關節",
+  "examples": [
+   "arthritis",
+   "bronchitis",
+   "tonsillitis",
+   "appendicitis",
+   "dermatitis"
+  ]
+ },
+ {
+  "forms": [
+   "oid"
+  ],
+  "meaning_zh": "像…的",
+  "meaning_en": "resembling",
+  "origin": "Greek eidos",
+  "image_zh": "機器人像人(android)",
+  "examples": [
+   "android",
+   "asteroid",
+   "humanoid",
+   "paranoid",
+   "spheroid"
+  ]
+ },
+ {
+  "forms": [
+   "esque"
+  ],
+  "meaning_zh": "風格的",
+  "meaning_en": "in the style of",
+  "origin": "French -esque",
+  "image_zh": "如畫一般(picturesque)",
+  "examples": [
+   "picturesque",
+   "grotesque",
+   "statuesque",
+   "Kafkaesque",
+   "burlesque"
+  ]
+ },
+ {
+  "forms": [
+   "let",
+   "ette"
+  ],
+  "meaning_zh": "小",
+  "meaning_en": "small",
+  "origin": "French -ette",
+  "image_zh": "小廚房(kitchenette)",
+  "examples": [
+   "booklet",
+   "piglet",
+   "cigarette",
+   "kitchenette",
+   "droplet"
+  ]
+ },
+ {
+  "forms": [
+   "acer",
+   "acr",
+   "acu"
+  ],
+  "meaning_zh": "尖、酸",
+  "meaning_en": "sharp, sour",
+  "origin": "Latin acer",
+  "image_zh": "針灸(acupuncture)尖針",
+  "examples": [
+   "acute",
+   "acid",
+   "acrid",
+   "acumen",
+   "exacerbate"
+  ]
+ },
+ {
+  "forms": [
+   "agr"
+  ],
+  "meaning_zh": "田地",
+  "meaning_en": "field",
+  "origin": "Latin ager",
+  "image_zh": "農業(agriculture)田地",
+  "examples": [
+   "agriculture",
+   "agrarian",
+   "agronomy",
+   "agribusiness",
+   "agritourism"
+  ]
+ },
+ {
+  "forms": [
+   "ali"
+  ],
+  "meaning_zh": "其他",
+  "meaning_en": "other",
+  "origin": "Latin alius",
+  "image_zh": "外星人(alien)",
+  "examples": [
+   "alien",
+   "alias",
+   "alibi",
+   "alienate",
+   "inalienable"
+  ]
+ },
+ {
+  "forms": [
+   "belli"
+  ],
+  "meaning_zh": "戰爭",
+  "meaning_en": "war",
+  "origin": "Latin bellum",
+  "image_zh": "鬥士",
+  "examples": [
+   "bellicosity",
+   "rebellious",
+   "belligerence",
+   "casus belli",
+   "postbellum"
+  ]
+ },
+ {
+  "forms": [
+   "carn"
+  ],
+  "meaning_zh": "肉",
+  "meaning_en": "flesh",
+  "origin": "Latin caro",
+  "image_zh": "肉食動物(carnivore)",
+  "examples": [
+   "carnivore",
+   "carnal",
+   "incarnate",
+   "reincarnation",
+   "carnival"
+  ]
+ },
+ {
+  "forms": [
+   "ced"
+  ],
+  "meaning_zh": "讓",
+  "meaning_en": "to yield",
+  "origin": "Latin cedere",
+  "image_zh": "讓步(concede)",
+  "examples": [
+   "concede",
+   "precede",
+   "intercede",
+   "antecedent",
+   "succeed"
+  ]
+ },
+ {
+  "forms": [
+   "celer"
+  ],
+  "meaning_zh": "快",
+  "meaning_en": "swift",
+  "origin": "Latin celer",
+  "image_zh": "油門加速(accelerate)",
+  "examples": [
+   "accelerate",
+   "celerity",
+   "decelerate",
+   "accelerator",
+   "celeriac"
+  ]
+ },
+ {
+  "forms": [
+   "cens"
+  ],
+  "meaning_zh": "評估",
+  "meaning_en": "to assess",
+  "origin": "Latin censere",
+  "image_zh": "人口普查(census)",
+  "examples": [
+   "census",
+   "censor",
+   "censure",
+   "censorship",
+   "recension"
+  ]
+ },
+ {
+  "forms": [
+   "cert"
+  ],
+  "meaning_zh": "確定",
+  "meaning_en": "sure",
+  "origin": "Latin certus",
+  "image_zh": "證書(certificate)",
+  "examples": [
+   "certain",
+   "certificate",
+   "ascertain",
+   "certify",
+   "certitude"
+  ]
+ },
+ {
+  "forms": [
+   "chrom"
+  ],
+  "meaning_zh": "顏色",
+  "meaning_en": "color",
+  "origin": "Greek khroma",
+  "image_zh": "彩色(chrome)",
+  "examples": [
+   "chromatic",
+   "monochrome",
+   "chromosome",
+   "polychrome",
+   "chromium"
+  ]
+ },
+ {
+  "forms": [
+   "cogit"
+  ],
+  "meaning_zh": "思考",
+  "meaning_en": "to think",
+  "origin": "Latin cogitare",
+  "image_zh": "我思故我在",
+  "examples": [
+   "cogitate",
+   "cogitation",
+   "excogitate",
+   "cogitative",
+   "cogito"
+  ]
+ },
+ {
+  "forms": [
+   "cracy"
+  ],
+  "meaning_zh": "治",
+  "meaning_en": "rule",
+  "origin": "Greek",
+  "image_zh": "皇冠",
+  "examples": [
+   "gerontocracy",
+   "kleptocracy",
+   "mobocracy",
+   "ochlocracy",
+   "stratocracy"
+  ]
+ },
+ {
+  "forms": [
+   "cycl"
+  ],
+  "meaning_zh": "圓、輪",
+  "meaning_en": "circle",
+  "origin": "Greek kyklos",
+  "image_zh": "腳踏車(bicycle)輪子",
+  "examples": [
+   "cycle",
+   "bicycle",
+   "recycle",
+   "cyclone",
+   "encyclopedia"
+  ]
+ },
+ {
+  "forms": [
+   "dict"
+  ],
+  "meaning_zh": "說",
+  "meaning_en": "to say",
+  "origin": "Latin dicere",
+  "image_zh": "口授",
+  "examples": [
+   "diction",
+   "benediction",
+   "edict",
+   "jurisdiction",
+   "addict"
+  ]
+ },
+ {
+  "forms": [
+   "ego"
+  ],
+  "meaning_zh": "我",
+  "meaning_en": "self",
+  "origin": "Latin",
+  "image_zh": "鏡中自己",
+  "examples": [
+   "egoism",
+   "egomania",
+   "egotistic",
+   "superego",
+   "egocentrism"
+  ]
+ },
+ {
+  "forms": [
+   "fac"
+  ],
+  "meaning_zh": "面",
+  "meaning_en": "face",
+  "origin": "Latin facies",
+  "image_zh": "臉的表面(facade)",
+  "examples": [
+   "face",
+   "facade",
+   "facet",
+   "surface",
+   "deface"
+  ]
+ },
+ {
+  "forms": [
+   "fer"
+  ],
+  "meaning_zh": "帶",
+  "meaning_en": "to bear",
+  "origin": "Latin ferre",
+  "image_zh": "結果實(fertile)",
+  "examples": [
+   "fertile",
+   "offer",
+   "suffer",
+   "differ",
+   "conifer"
+  ]
+ },
+ {
+  "forms": [
+   "gnos"
+  ],
+  "meaning_zh": "知",
+  "meaning_en": "to know",
+  "origin": "Greek gnosis",
+  "image_zh": "預後(prognosis)",
+  "examples": [
+   "prognosis",
+   "diagnosis",
+   "agnosia",
+   "gnostic",
+   "ignorant"
+  ]
+ },
+ {
+  "forms": [
+   "grat"
+  ],
+  "meaning_zh": "恩惠",
+  "meaning_en": "favor",
+  "origin": "Latin gratia",
+  "image_zh": "優雅(grace)",
+  "examples": [
+   "grace",
+   "gracious",
+   "ingratiate",
+   "gratis",
+   "disgrace"
+  ]
+ },
+ {
+  "forms": [
+   "hosp",
+   "host"
+  ],
+  "meaning_zh": "客人、主人",
+  "meaning_en": "guest, host",
+  "origin": "Latin hospes",
+  "image_zh": "醫院(hospital)接待客人",
+  "examples": [
+   "hospital",
+   "hospitality",
+   "host",
+   "hostel",
+   "hotel"
+  ]
+ },
+ {
+  "forms": [
+   "jour"
+  ],
+  "meaning_zh": "日",
+  "meaning_en": "day",
+  "origin": "French jour",
+  "image_zh": "日記(journal)",
+  "examples": [
+   "journal",
+   "journey",
+   "adjourn",
+   "sojourn",
+   "journalist"
+  ]
+ },
+ {
+  "forms": [
+   "lact"
+  ],
+  "meaning_zh": "乳",
+  "meaning_en": "milk",
+  "origin": "Latin lac",
+  "image_zh": "乳糖(lactose)",
+  "examples": [
+   "lactose",
+   "lactate",
+   "lactation",
+   "lactic",
+   "lactescent"
+  ]
+ },
+ {
+  "forms": [
+   "laud"
+  ],
+  "meaning_zh": "讚美",
+  "meaning_en": "praise",
+  "origin": "Latin laus",
+  "image_zh": "鼓掌讚美(laud)",
+  "examples": [
+   "laud",
+   "laudable",
+   "applaud",
+   "laudatory",
+   "cum laude"
+  ]
+ },
+ {
+  "forms": [
+   "luc"
+  ],
+  "meaning_zh": "光",
+  "meaning_en": "light",
+  "origin": "Latin lux",
+  "image_zh": "清澈",
+  "examples": [
+   "lucent",
+   "Lucifer",
+   "lucubrate",
+   "pellucid",
+   "lucidity"
+  ]
+ },
+ {
+  "forms": [
+   "magn"
+  ],
+  "meaning_zh": "大",
+  "meaning_en": "great",
+  "origin": "Latin",
+  "image_zh": "偉大",
+  "examples": [
+   "magnate",
+   "magnanimous",
+   "magnum",
+   "magnificence",
+   "Magna Carta"
+  ]
+ },
+ {
+  "forms": [
+   "mater"
+  ],
+  "meaning_zh": "母",
+  "meaning_en": "mother",
+  "origin": "Latin mater",
+  "image_zh": "物質(material)萬物之母",
+  "examples": [
+   "material",
+   "matter",
+   "maternity",
+   "matriculate",
+   "matrimony"
+  ]
+ },
+ {
+  "forms": [
+   "mens"
+  ],
+  "meaning_zh": "量",
+  "meaning_en": "to measure",
+  "origin": "Latin metiri",
+  "image_zh": "尺寸(dimension)",
+  "examples": [
+   "dimension",
+   "immense",
+   "commensurate",
+   "measure",
+   "mensuration"
+  ]
+ },
+ {
+  "forms": [
+   "mir"
+  ],
+  "meaning_zh": "驚奇",
+  "meaning_en": "wonder",
+  "origin": "Latin",
+  "image_zh": "海市蜃樓",
+  "examples": [
+   "admiration",
+   "miraculous",
+   "admirable",
+   "mirador",
+   "miradouro"
+  ]
+ },
+ {
+  "forms": [
+   "mob"
+  ],
+  "meaning_zh": "動",
+  "meaning_en": "move",
+  "origin": "Latin movere",
+  "image_zh": "手機(mobile)",
+  "examples": [
+   "mobilize",
+   "automobile",
+   "immobile",
+   "mobility",
+   "mob"
+  ]
+ },
+ {
+  "forms": [
+   "mor"
+  ],
+  "meaning_zh": "習俗",
+  "meaning_en": "custom",
+  "origin": "Latin mos",
+  "image_zh": "道德(moral)規範",
+  "examples": [
+   "moral",
+   "morale",
+   "mores",
+   "morality",
+   "demoralize"
+  ]
+ },
+ {
+  "forms": [
+   "nihil"
+  ],
+  "meaning_zh": "無",
+  "meaning_en": "nothing",
+  "origin": "Latin nihil",
+  "image_zh": "虛無(annihilate)",
+  "examples": [
+   "annihilate",
+   "nihilism",
+   "nihilist",
+   "nil",
+   "annihilation"
+  ]
+ },
+ {
+  "forms": [
+   "ocu"
+  ],
+  "meaning_zh": "眼",
+  "meaning_en": "eye",
+  "origin": "Latin",
+  "image_zh": "眼睛",
+  "examples": [
+   "oculomotor",
+   "inoculation",
+   "oculus",
+   "binocular",
+   "ocularist"
+  ]
+ },
+ {
+  "forms": [
+   "ord",
+   "ordin"
+  ],
+  "meaning_zh": "順序",
+  "meaning_en": "order",
+  "origin": "Latin ordo",
+  "image_zh": "排隊(order)",
+  "examples": [
+   "order",
+   "ordinary",
+   "coordinate",
+   "subordinate",
+   "extraordinary"
+  ]
+ },
+ {
+  "forms": [
+   "pac"
+  ],
+  "meaning_zh": "約定",
+  "meaning_en": "agreement",
+  "origin": "Latin pacisci",
+  "image_zh": "條約(pact)",
+  "examples": [
+   "pact",
+   "compact",
+   "impact",
+   "pacifist",
+   "pacification"
+  ]
+ },
+ {
+  "forms": [
+   "pend"
+  ],
+  "meaning_zh": "付",
+  "meaning_en": "to pay",
+  "origin": "Latin pendere",
+  "image_zh": "支出",
+  "examples": [
+   "stipend",
+   "expenditure",
+   "spend",
+   "compendium",
+   "pension"
+  ]
+ },
+ {
+  "forms": [
+   "pens"
+  ],
+  "meaning_zh": "想",
+  "meaning_en": "to think",
+  "origin": "Latin pensare",
+  "image_zh": "沉思(pensive)",
+  "examples": [
+   "pensive",
+   "pensively",
+   "pensiveness",
+   "propensity",
+   "recompense"
+  ]
+ },
+ {
+  "forms": [
+   "phag"
+  ],
+  "meaning_zh": "吃",
+  "meaning_en": "to eat",
+  "origin": "Greek phagein",
+  "image_zh": "巨噬細胞(macrophage)",
+  "examples": [
+   "macrophage",
+   "esophagus",
+   "sarcophagus",
+   "bacteriophage",
+   "phagocyte"
+  ]
+ },
+ {
+  "forms": [
+   "plas",
+   "plast"
+  ],
+  "meaning_zh": "塑形",
+  "meaning_en": "to mold",
+  "origin": "Greek plassein",
+  "image_zh": "塑膠(plastic)",
+  "examples": [
+   "plastic",
+   "plaster",
+   "plasma",
+   "cytoplasm",
+   "rhinoplasty"
+  ]
+ },
+ {
+  "forms": [
+   "pneum"
+  ],
+  "meaning_zh": "空氣、肺",
+  "meaning_en": "air, lung",
+  "origin": "Greek pneuma",
+  "image_zh": "肺炎(pneumonia)",
+  "examples": [
+   "pneumonia",
+   "pneumatic",
+   "pneumothorax",
+   "pneumococcus",
+   "dyspnea"
+  ]
+ },
+ {
+  "forms": [
+   "pseudo"
+  ],
+  "meaning_zh": "假",
+  "meaning_en": "false",
+  "origin": "Greek pseudes",
+  "image_zh": "筆名(pseudonym)",
+  "examples": [
+   "pseudonym",
+   "pseudoscience",
+   "pseudo",
+   "pseudopod",
+   "pseudocode"
+  ]
+ },
+ {
+  "forms": [
+   "pyr"
+  ],
+  "meaning_zh": "火",
+  "meaning_en": "fire",
+  "origin": "Greek pyr",
+  "image_zh": "煙火(pyrotechnics)",
+  "examples": [
+   "pyre",
+   "pyrotechnics",
+   "pyromania",
+   "pyrometer",
+   "antipyretic"
+  ]
+ },
+ {
+  "forms": [
+   "reg"
+  ],
+  "meaning_zh": "規則",
+  "meaning_en": "rule",
+  "origin": "Latin regula",
+  "image_zh": "規則(regulation)",
+  "examples": [
+   "regular",
+   "regulation",
+   "regime",
+   "regimen",
+   "regiment"
+  ]
+ },
+ {
+  "forms": [
+   "sanct"
+  ],
+  "meaning_zh": "聖",
+  "meaning_en": "holy",
+  "origin": "Latin",
+  "image_zh": "聖人",
+  "examples": [
+   "sanctity",
+   "sanctimonious",
+   "sacrosanct",
+   "sanctum",
+   "sanctification"
+  ]
+ },
+ {
+  "forms": [
+   "scend"
+  ],
+  "meaning_zh": "爬",
+  "meaning_en": "to climb",
+  "origin": "Latin scandere",
+  "image_zh": "爬上山頂(ascend)",
+  "examples": [
+   "ascend",
+   "descend",
+   "transcend",
+   "condescend",
+   "ascendant"
+  ]
+ },
+ {
+  "forms": [
+   "sect"
+  ],
+  "meaning_zh": "切",
+  "meaning_en": "to cut",
+  "origin": "Latin",
+  "image_zh": "切面",
+  "examples": [
+   "bisect",
+   "vivisection",
+   "sectarian",
+   "sector",
+   "trisect"
+  ]
+ },
+ {
+  "forms": [
+   "sent"
+  ],
+  "meaning_zh": "感",
+  "meaning_en": "to feel",
+  "origin": "Latin",
+  "image_zh": "情感",
+  "examples": [
+   "sentence",
+   "sentient",
+   "dissent",
+   "presentiment",
+   "assent"
+  ]
+ },
+ {
+  "forms": [
+   "sign"
+  ],
+  "meaning_zh": "印記",
+  "meaning_en": "mark",
+  "origin": "Latin",
+  "image_zh": "標記",
+  "examples": [
+   "insignia",
+   "consign",
+   "resign",
+   "signify",
+   "signet"
+  ]
+ },
+ {
+  "forms": [
+   "sist"
+  ],
+  "meaning_zh": "站",
+  "meaning_en": "stand",
+  "origin": "Latin",
+  "image_zh": "堅持",
+  "examples": [
+   "persist",
+   "assist",
+   "desist",
+   "subsist",
+   "exist"
+  ]
+ },
+ {
+  "forms": [
+   "spec"
+  ],
+  "meaning_zh": "種類",
+  "meaning_en": "kind",
+  "origin": "Latin species",
+  "image_zh": "物種(species)",
+  "examples": [
+   "species",
+   "specific",
+   "specify",
+   "special",
+   "specimen"
+  ]
+ },
+ {
+  "forms": [
+   "sper"
+  ],
+  "meaning_zh": "希望",
+  "meaning_en": "hope",
+  "origin": "Latin sperare",
+  "image_zh": "絕望(desperate)",
+  "examples": [
+   "desperate",
+   "despair",
+   "prosper",
+   "prosperity",
+   "esperance"
+  ]
+ },
+ {
+  "forms": [
+   "stru"
+  ],
+  "meaning_zh": "建",
+  "meaning_en": "build",
+  "origin": "Latin",
+  "image_zh": "器具",
+  "examples": [
+   "instrument",
+   "construe",
+   "misconstrue",
+   "structure",
+   "destruction"
+  ]
+ },
+ {
+  "forms": [
+   "suad",
+   "suas"
+  ],
+  "meaning_zh": "勸說",
+  "meaning_en": "to urge",
+  "origin": "Latin suadere",
+  "image_zh": "說服(persuade)",
+  "examples": [
+   "persuade",
+   "dissuade",
+   "persuasive",
+   "suasion",
+   "assuage"
+  ]
+ },
+ {
+  "forms": [
+   "tac",
+   "tic"
+  ],
+  "meaning_zh": "沉默",
+  "meaning_en": "silent",
+  "origin": "Latin tacere",
+  "image_zh": "沉默寡言(tacit)",
+  "examples": [
+   "tacit",
+   "taciturn",
+   "reticent",
+   "reticence",
+   "tacitly"
+  ]
+ },
+ {
+  "forms": [
+   "temp"
+  ],
+  "meaning_zh": "節制",
+  "meaning_en": "to moderate",
+  "origin": "Latin temperare",
+  "image_zh": "溫度調節(temperature)",
+  "examples": [
+   "temperature",
+   "temper",
+   "temperate",
+   "temperament",
+   "distemper"
+  ]
+ },
+ {
+  "forms": [
+   "ten"
+  ],
+  "meaning_zh": "薄",
+  "meaning_en": "thin",
+  "origin": "Latin tenuis",
+  "image_zh": "微弱(tenuous)",
+  "examples": [
+   "tenuous",
+   "attenuate",
+   "extenuate",
+   "tenuity",
+   "attenuation"
+  ]
+ },
+ {
+  "forms": [
+   "the",
+   "thes"
+  ],
+  "meaning_zh": "放",
+  "meaning_en": "to put",
+  "origin": "Greek",
+  "image_zh": "主題",
+  "examples": [
+   "theme",
+   "epithet",
+   "synthetic",
+   "prosthesis",
+   "anathema"
+  ]
+ },
+ {
+  "forms": [
+   "tim"
+  ],
+  "meaning_zh": "害怕",
+  "meaning_en": "fear",
+  "origin": "Latin timere",
+  "image_zh": "膽怯(timid)",
+  "examples": [
+   "timid",
+   "timorous",
+   "intimidate",
+   "timidity",
+   "intimidation"
+  ]
+ },
+ {
+  "forms": [
+   "umbr"
+  ],
+  "meaning_zh": "影",
+  "meaning_en": "shade",
+  "origin": "Latin",
+  "image_zh": "陰影",
+  "examples": [
+   "adumbration",
+   "somberly",
+   "umbral",
+   "umbrageous",
+   "sombrero"
+  ]
+ },
+ {
+  "forms": [
+   "und"
+  ],
+  "meaning_zh": "波",
+  "meaning_en": "wave",
+  "origin": "Latin unda",
+  "image_zh": "波浪起伏(undulate)",
+  "examples": [
+   "undulate",
+   "abundant",
+   "inundate",
+   "redundant",
+   "surround"
+  ]
+ },
+ {
+  "forms": [
+   "vac"
+  ],
+  "meaning_zh": "空",
+  "meaning_en": "empty",
+  "origin": "Latin",
+  "image_zh": "空缺",
+  "examples": [
+   "vacancy",
+   "vacate",
+   "vacuous",
+   "evacuation",
+   "vacuity"
+  ]
+ },
+ {
+  "forms": [
+   "vali"
+  ],
+  "meaning_zh": "強",
+  "meaning_en": "strong",
+  "origin": "Latin",
+  "image_zh": "有效",
+  "examples": [
+   "validate",
+   "invalid",
+   "valiant",
+   "valor",
+   "convalesce"
+  ]
+ },
+ {
+  "forms": [
+   "vid"
+  ],
+  "meaning_zh": "看",
+  "meaning_en": "see",
+  "origin": "Latin",
+  "image_zh": "證據",
+  "examples": [
+   "evidence",
+   "provident",
+   "video",
+   "vidimus",
+   "visa"
+  ]
+ },
+ {
+  "forms": [
+   "vinc"
+  ],
+  "meaning_zh": "征服",
+  "meaning_en": "conquer",
+  "origin": "Latin",
+  "image_zh": "無敵",
+  "examples": [
+   "convincing",
+   "vincible",
+   "evince",
+   "victor",
+   "victim"
+  ]
+ },
+ {
+  "forms": [
+   "vis"
+  ],
+  "meaning_zh": "看",
+  "meaning_en": "see",
+  "origin": "Latin",
+  "image_zh": "訪問",
+  "examples": [
+   "visit",
+   "visual",
+   "supervise",
+   "advise",
+   "improvise"
+  ]
+ },
+ {
+  "forms": [
+   "vit"
+  ],
+  "meaning_zh": "生命",
+  "meaning_en": "life",
+  "origin": "Latin",
+  "image_zh": "活力",
+  "examples": [
+   "vitality",
+   "revitalize",
+   "vitamin",
+   "vital signs",
+   "curriculum vitae"
+  ]
+ },
+ {
+  "forms": [
+   "voc"
+  ],
+  "meaning_zh": "聲",
+  "meaning_en": "voice",
+  "origin": "Latin",
+  "image_zh": "母音",
+  "examples": [
+   "vowel",
+   "vociferous",
+   "vocative",
+   "irrevocable",
+   "vocalist"
+  ]
+ },
+ {
+  "forms": [
+   "volv"
+  ],
+  "meaning_zh": "轉",
+  "meaning_en": "roll",
+  "origin": "Latin",
+  "image_zh": "旋轉",
+  "examples": [
+   "devolve",
+   "convoluted",
+   "revolt",
+   "voluble",
+   "evolution"
+  ]
+ },
+ {
+  "forms": [
+   "ward",
+   "guard"
+  ],
+  "meaning_zh": "看守",
+  "meaning_en": "to guard",
+  "origin": "Old French garder",
+  "image_zh": "守衛(guard)站崗",
+  "examples": [
+   "guard",
+   "ward",
+   "warden",
+   "reward",
+   "guardian"
+  ]
+ },
+ {
+  "forms": [
+   "fare"
+  ],
+  "meaning_zh": "走、過活",
+  "meaning_en": "to go",
+  "origin": "Old English faran",
+  "image_zh": "歡送(farewell)揮手",
+  "examples": [
+   "farewell",
+   "welfare",
+   "warfare",
+   "thoroughfare",
+   "fare"
+  ]
+ },
+ {
+  "forms": [
+   "bear",
+   "bor"
+  ],
+  "meaning_zh": "攜帶、生",
+  "meaning_en": "to carry",
+  "origin": "Old English beran",
+  "image_zh": "熊(bear)背著小熊",
+  "examples": [
+   "bear",
+   "born",
+   "burden",
+   "birth",
+   "bearer"
+  ]
+ },
+ {
+  "forms": [
+   "stand",
+   "stead"
+  ],
+  "meaning_zh": "站、位置",
+  "meaning_en": "to stand",
+  "origin": "Old English standan",
+  "image_zh": "代替的位置(instead)",
+  "examples": [
+   "stand",
+   "steady",
+   "instead",
+   "homestead",
+   "understand"
+  ]
+ },
+ {
+  "forms": [
+   "head"
+  ],
+  "meaning_zh": "頭",
+  "meaning_en": "head",
+  "origin": "Old English heafod",
+  "image_zh": "頭領(headline)",
+  "examples": [
+   "headline",
+   "headquarters",
+   "ahead",
+   "forehead",
+   "headache"
+  ]
+ }
+]

@@ -72,10 +72,19 @@ export default defineConfig([
 ])
 ```
 
+## 查單字的離線字典
+
+`public/dict/<hash>/a.json`…`z.json` 由 [`tools/build-dict.mjs`](tools/build-dict.mjs) 從
+[ECDICT](https://github.com/skywind3000/ECDICT)（MIT）產生：只留約 4 萬個常用字，轉成台灣繁體。
+ECDICT 原檔 66 MB 不進 repo，要更新字典時下載 `ecdict.csv` 再跑
+`node tools/build-dict.mjs path/to/ecdict.csv`。內容一變資料夾名稱就跟著變，App 快取的舊檔不會被誤用。
+
+字根拆解的資料在 `src/features/lookup/affixes.json`、`roots.json`。
+
 ## Android 版：不打包的大型資源
 
 `android/` 是一層 WebView 殼，打包時把 `dist/` 整包放進 APK，所以 App 完全離線可用。
-例外是那些很大、而且少了也不會壞的檔案（目前只有中文字型子集，約 6 MB）：它們不進 APK，
+例外是那些很大、而且少了也不會壞的檔案（中文字型子集約 6 MB、查單字用的離線字典約 4 MB）：它們不進 APK，
 App 用到某個檔時才從網站抓回來存著。
 
 ### 運作方式

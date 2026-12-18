@@ -2,6 +2,7 @@ import { createBrowserRouter } from 'react-router-dom'
 import App from './App'
 import { HomePage } from './pages/HomePage'
 import { VocabPage } from './pages/VocabPage'
+import { LookupPage } from './pages/LookupPage'
 import { DeckPage } from './pages/DeckPage'
 import { PracticePage } from './pages/PracticePage'
 import { GrammarPage } from './pages/GrammarPage'
@@ -22,6 +23,7 @@ export const router = createBrowserRouter(
     element: <App />,
     children: [
       { index: true, element: <HomePage /> },
+      { path: 'lookup', element: <LookupPage /> },
       { path: 'vocab', element: <VocabPage /> },
       { path: 'vocab/:id', element: <DeckPage /> },
       { path: 'vocab/:id/practice', element: <PracticePage /> },

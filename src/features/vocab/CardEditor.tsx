@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { cardFields, lookupAll } from '@/features/lookup/fill'
 
 export type CardEditorValues = {
   front: string
@@ -22,6 +23,23 @@ export function CardEditor({ mode, initial, onSave, onCancel }: Props) {
   const [pronunciation, setPronunciation] = useState(initial?.pronunciation ?? '')
   const [notes, setNotes] = useState(initial?.notes ?? '')
   const [errors, setErrors] = useState<string[]>([])
+  const [lookupNote, setLookupNote] = useState('')
+
+  // 輸入英文後自動帶入中文、音標、字根；只填空白的欄位，不蓋掉使用者打的字
+  async function fillFromDict() {
+    const word = front.trim()
+    if (!word || !/^[a-z][a-z' -]*$/i.test(word)) return
+    try {
+      const f = cardFields(await lookupAll(word))
+      if (!f.back && !f.notes) return setLookupNote('字典裡找不到這個字')
+      setBack((v) => v || f.back)
+      setPronunciation((v) => v || f.pronunciation)
+      setNotes((v) => v || f.notes)
+      setLookupNote(f.back ? '已從字典帶入，可以再修改' : '字典沒有中文，只帶入字根')
+    } catch {
+      setLookupNote('字典還沒下載好，連上網路後再試')
+    }
+  }
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
@@ -45,9 +63,20 @@ export function CardEditor({ mode, initial, onSave, onCancel }: Props) {
           aria-label="正面"
           value={front}
           onChange={(e) => setFront(e.target.value)}
+          onBlur={() => {
+            if (!back.trim()) void fillFromDict()
+          }}
           className="w-full rounded border px-2 py-1"
         />
       </label>
+      <div className="flex items-center gap-2 text-sm">
+        <button type="button" onClick={fillFromDict} className="rounded border px-2 py-1">
+          查字典帶入
+        </button>
+        <span role="status" className="text-muted-foreground">
+          {lookupNote}
+        </span>
+      </div>
       <label className="block">
         <span className="block text-sm">背面</span>
         <input

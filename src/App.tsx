@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
-import { BookOpen, GraduationCap, Home, Languages, Settings } from 'lucide-react'
+import { BookOpen, GraduationCap, Home, Languages, Search, Settings } from 'lucide-react'
 import { ErrorBoundary } from './components/common/ErrorBoundary'
 import { ThemeToggle } from './components/common/ThemeToggle'
 import { cn } from '@/lib/utils'
@@ -9,6 +9,7 @@ import { notifyAvailable, syncNotifyDecks } from '@/features/notify/bridge'
 
 const NAV_ITEMS = [
   { to: '/', label: '首頁', icon: Home, end: true },
+  { to: '/lookup', label: '查字', icon: Search, end: false },
   { to: '/vocab', label: '單字', icon: BookOpen, end: false },
   { to: '/grammar', label: '文法', icon: GraduationCap, end: false },
   { to: '/settings', label: '設定', icon: Settings, end: false },

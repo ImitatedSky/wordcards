@@ -1,6 +1,7 @@
 {
   "baseUrl": "https://imitatedsky.github.io/wordcards/",
   "dirs": [
-    "fonts/files/"
+    "fonts/files/",
+    "dict/"
   ]
 }
