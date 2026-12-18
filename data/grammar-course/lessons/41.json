@@ -1,0 +1,297 @@
+{
+  "id": "41",
+  "unit": "H",
+  "title": "省略 if 的倒裝",
+  "rule": "句首 Had、Were、Should＝省略 if 的假設。",
+  "steps": [
+    "句首空格、後面接主詞，整句沒有 if",
+    "後面是 p.p. 選 Had；形容詞或名詞選 Were",
+    "後面是原形、講萬一選 Should"
+  ],
+  "good": "Had I known the truth, I would have told you.",
+  "bad": "If had I known the truth, I would have told you.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ I known about the delay, I would have called you.",
+      "options": [
+        "If",
+        "Had",
+        "Have",
+        "Did"
+      ],
+      "correctIndex": 1,
+      "explanation": "後面是主詞 I + p.p. known，句子沒有 if，選 Had（＝If I had known）。If I known 少了 had；Have、Did 後面不接這種假設。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ you have any questions, please call me.",
+      "options": [
+        "Should",
+        "Would",
+        "Had",
+        "Were"
+      ],
+      "correctIndex": 0,
+      "explanation": "後面是主詞 + 原形 have，另一半是 please，選 Should（＝萬一）。Had you have、Were you have 都不通；Would 開頭是問句，不接 please。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ I you, I would take the job.",
+      "options": [
+        "Am",
+        "Had",
+        "Were",
+        "Should"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面是主詞 I + 名詞 you，另一半是 would + 原形，選 Were（＝If I were you）。Am 不是假設；Had I you、Should I you 都少了動詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Had the manager ___ the email, she would have replied.",
+      "options": [
+        "saw",
+        "sees",
+        "see",
+        "seen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Had 開頭等於 if 主詞 had，後面接 p.p.，see 的 p.p. 是 seen。saw 是過去式；sees、see 不能接在 had 後面。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Should the package ___ late, please let us know.",
+      "options": [
+        "arrive",
+        "arrives",
+        "arrived",
+        "arriving"
+      ],
+      "correctIndex": 0,
+      "explanation": "Should 是助動詞，後面接原形 arrive。arrives 多了 s；arrived 是過去式；arriving 不能接在 should 後面。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Were the office closer, I ___ to work every day.",
+      "options": [
+        "will walk",
+        "would walk",
+        "walked",
+        "walking"
+      ],
+      "correctIndex": 1,
+      "explanation": "Were 開頭等於 if 主詞 were，講現在的假設，另一半用 would + 原形。will walk 不能配假設；walked 少了 would；walking 不是動詞。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "___ he been there, he would have helped us. (have)",
+      "answers": [
+        "Had"
+      ],
+      "explanation": "後面是 he + p.p. been，另一半是 would have helped，句首用 Had（＝If he had been）。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Had we ___ earlier, we would have caught the bus. (leave)",
+      "answers": [
+        "left"
+      ],
+      "explanation": "Had 開頭等於 if we had，後面接 p.p.，leave 的 p.p. 是 left。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ it not been for your help, I would have failed.",
+      "options": [
+        "If",
+        "Were",
+        "Had",
+        "Should"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面是 it not been（p.p.），另一半是 would have failed，選 Had。If it not been 少了 had；Were、Should 後面不接 been。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ you need more information, please contact our office.",
+      "options": [
+        "Did",
+        "Had",
+        "Would",
+        "Should"
+      ],
+      "correctIndex": 3,
+      "explanation": "後面是原形 need，另一半是 please，選 Should（＝萬一）。Did、Would 開頭是問句，不接 please；Had you need 不通。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Were I in your position, I ___ the offer.",
+      "options": [
+        "would accept",
+        "will accept",
+        "accepted",
+        "had accepted"
+      ],
+      "correctIndex": 0,
+      "explanation": "Were 開頭講現在的假設，另一半用 would + 原形。will accept 不能配假設；accepted、had accepted 少了 would。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Should the meeting ___ cancelled, we will email you.",
+      "options": [
+        "is",
+        "be",
+        "was",
+        "being"
+      ],
+      "correctIndex": 1,
+      "explanation": "Should 後面接原形，被動寫 be cancelled。is、was 不能接在 should 後面；being 不是原形。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ she studied harder, she would have passed the test.",
+      "options": [
+        "Has",
+        "Did",
+        "Were",
+        "Had"
+      ],
+      "correctIndex": 3,
+      "explanation": "後面是 studied 當 p.p.，另一半是 would have passed，選 Had。Has 不能配 would have；Did she studied 不通；Were she studied 不通。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Had I ___ the price, I would not have bought it.",
+      "options": [
+        "know",
+        "knew",
+        "known",
+        "knowing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Had 開頭等於 if I had，後面接 p.p. known。know 是原形；knew 是過去式；knowing 不能接在 had 後面。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "___ I you, I would save more money. (be)",
+      "answers": [
+        "Were"
+      ],
+      "explanation": "後面是 I + you，另一半是 would + 原形，講現在的假設，句首用 Were（＝If I were you）。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Should you ___ help, please ask Mr. Lee. (need)",
+      "answers": [
+        "need"
+      ],
+      "explanation": "Should 是助動詞，後面接原形，寫 need，不加 s。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "句首空格，後面主詞 + p.p.",
+      "pick": "Had（＝If 主詞 had）",
+      "ex": [
+        "[Had] I seen you, I would have said hello.",
+        "[Had] we known, we would have come earlier.",
+        "[Had] she asked me, I might have helped her.",
+        "[Had] the train left on time, we could have made it.",
+        "[Had] it not rained, we would have gone out."
+      ]
+    },
+    {
+      "see": "句首空格，後面主詞 + 原形",
+      "pick": "Should（＝萬一）",
+      "ex": [
+        "[Should] you need help, please call me.",
+        "[Should] the flight be late, please wait at the gate.",
+        "[Should] anyone ask, tell them I am out.",
+        "[Should] you have any questions, please email Ms. Chen."
+      ]
+    },
+    {
+      "see": "句首空格，後面主詞 + 形容詞或名詞",
+      "pick": "Were（＝If 主詞 were）",
+      "ex": [
+        "[Were] I rich, I would travel the world.",
+        "[Were] she here, she would know what to do.",
+        "[Were] the room bigger, we would hold the party here.",
+        "[Were] I the boss, I would give everyone Friday off."
+      ]
+    },
+    {
+      "see": "___ it not (been) for",
+      "pick": "有 been 選 Had，沒有選 Were",
+      "ex": [
+        "[Had] it not been for the map, we would have got lost.",
+        "[Were] it not for his help, I would fail.",
+        "[Had] it not been for the rain, the party would have been great.",
+        "[Were] it not for my job, I would move to Tainan."
+      ]
+    },
+    {
+      "see": "Had / Should 主詞 ___",
+      "pick": "Had 後面 p.p.；Should 後面原形",
+      "ex": [
+        "Had I [known], I would have helped.",
+        "Should you [want] more details, please ask.",
+        "Had they [taken] a taxi, they would have arrived on time.",
+        "Should the price [go] up, we will tell you.",
+        "Had she [been] there, she would have seen it."
+      ]
+    },
+    {
+      "see": "Had 開頭，另一半空格",
+      "pick": "助動詞 + have p.p.",
+      "ex": [
+        "Had you told me, I would [have helped] you.",
+        "Had we left earlier, we could [have caught] the bus.",
+        "Had he called, she might [have waited] for him.",
+        "Had the rain stopped, we would [have played] outside."
+      ]
+    },
+    {
+      "see": "Should 開頭，另一半空格",
+      "pick": "常接命令句：原形開頭",
+      "ex": [
+        "Should you lose your card, [tell] the front desk at once.",
+        "Should the machine stop, [call] the IT office.",
+        "Should anyone call, [take] a message.",
+        "Should you have time, please [check] my report."
+      ]
+    }
+  ]
+}

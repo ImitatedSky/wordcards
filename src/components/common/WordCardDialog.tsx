@@ -1,6 +1,6 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Pencil, Play, Trash2, Volume2, X } from 'lucide-react'
+import { BookOpen, Pencil, Play, Trash2, Volume2, X } from 'lucide-react'
 import type { Card } from '@/types/deck'
 import { Button, buttonVariants } from '@/components/ui/button'
 import { PartOfSpeech } from './PartOfSpeech'
@@ -12,6 +12,8 @@ import {
   getCardDisplayPrefs,
 } from '@/utils/cardDisplayPrefs'
 import { cn } from '@/lib/utils'
+import { lookupAll, ownNotes, type LookupResult } from '@/features/lookup/fill'
+import { PieceBlocks } from '@/features/lookup/PieceBlocks'
 
 type Props = {
   card: Card
@@ -34,6 +36,11 @@ export function WordCardDialog({ card, deckName, practiceTo, onEdit, onDelete, o
   const [prefs] = useState(getCardDisplayPrefs)
   const [confirmingDelete, setConfirmingDelete] = useState(false)
   const font = CARD_FONT_CLASS[prefs.fontSize]
+  const word = headwordOf(card)
+  const lookup = useLookup(word)
+  const pronunciation = card.pronunciation || (lookup?.entry?.phonetic ? `/${lookup.entry.phonetic}/` : '')
+  // 字根有色塊了，筆記裡同一份文字就不再重複
+  const notes = lookup?.pieces.some((p) => p.type !== 'link') ? ownNotes(card.notes) : card.notes
 
   if (confirmingDelete) {
     return (
@@ -92,9 +99,7 @@ export function WordCardDialog({ card, deckName, practiceTo, onEdit, onDelete, o
                 </Button>
               )}
             </div>
-            {card.pronunciation && (
-              <p className={cn('mt-0.5 text-muted-foreground', font.example)}>{card.pronunciation}</p>
-            )}
+            {pronunciation && <p className={cn('mt-0.5 text-muted-foreground', font.example)}>{pronunciation}</p>}
           </div>
           <Button
             type="button"
@@ -110,14 +115,19 @@ export function WordCardDialog({ card, deckName, practiceTo, onEdit, onDelete, o
 
         <p className={cn('mt-3 font-medium', font.back)}>{card.back}</p>
         {card.example && <p className={cn('mt-2 text-muted-foreground', font.example)}>{card.example}</p>}
-        {card.notes && (
+        {lookup && lookup.pieces.some((p) => p.type !== 'link') && (
+          <div className="mt-3">
+            <PieceBlocks pieces={lookup.pieces} onNavigate={onClose} />
+          </div>
+        )}
+        {notes && (
           <p
             className={cn(
               'mt-3 max-h-72 overflow-y-auto whitespace-pre-line rounded-lg bg-secondary p-3 leading-relaxed text-muted-foreground',
               font.notes,
             )}
           >
-            {card.notes}
+            {notes}
           </p>
         )}
 
@@ -133,8 +143,18 @@ export function WordCardDialog({ card, deckName, practiceTo, onEdit, onDelete, o
           </div>
         )}
 
-        {(onEdit || onDelete) && (
-          <div className="mt-4 flex justify-end gap-2">
+        {(onEdit || onDelete || lookup?.entry) && (
+          <div className="mt-4 flex flex-wrap justify-end gap-2">
+            {lookup?.entry && (
+              <Link
+                to={`/lookup?q=${encodeURIComponent(word.toLowerCase())}`}
+                onClick={onClose}
+                className={cn(buttonVariants({ variant: 'ghost' }), 'mr-auto h-11')}
+              >
+                <BookOpen data-icon="inline-start" aria-hidden="true" />
+                查字典
+              </Link>
+            )}
             {onDelete && (
               <Button type="button" variant="destructive" className="h-11" onClick={() => setConfirmingDelete(true)}>
                 <Trash2 data-icon="inline-start" aria-hidden="true" />
@@ -152,4 +172,19 @@ export function WordCardDialog({ card, deckName, practiceTo, onEdit, onDelete, o
       </div>
     </div>
   )
+}
+
+/** 開卡時順便查字典，拿字根和音標；字典還沒下載好就什麼都不多顯示。 */
+function useLookup(word: string): LookupResult | null {
+  const [result, setResult] = useState<LookupResult | null>(null)
+  useEffect(() => {
+    let live = true
+    lookupAll(word)
+      .then((r) => live && setResult(r))
+      .catch(() => {})
+    return () => {
+      live = false
+    }
+  }, [word])
+  return result
 }

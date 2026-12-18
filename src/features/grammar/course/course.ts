@@ -10,6 +10,8 @@ export type Lesson = {
   steps: string[]
   good: string
   bad: string
+  /** 看到什麼 → 選什麼；例句裡的答案用 [ ] 標出 */
+  quick: { see: string; pick: string; ex: string[] }[]
   questions: CourseQuestion[]
 }
 export type Course = { units: { id: string; title: string }[]; lessons: Lesson[] }
@@ -24,13 +26,15 @@ export type SessionItem = { key: string; question: Question }
 // course.json 的題目沒有 tags / stats，補上才符合 Question
 type Raw<Q> = Q extends unknown ? Omit<Q, 'tags' | 'stats'> : never
 type RawQuestion = Raw<CourseQuestion>
-type RawCourse = { units: Course['units']; lessons: (Omit<Lesson, 'questions'> & { questions: RawQuestion[] })[] }
+type RawLesson = Omit<Lesson, 'questions' | 'quick'> & { quick?: Lesson['quick']; questions: RawQuestion[] }
+type RawCourse = { units: Course['units']; lessons: RawLesson[] }
 
 export function toCourse(raw: RawCourse): Course {
   return {
     units: raw.units,
     lessons: raw.lessons.map((l) => ({
       ...l,
+      quick: l.quick ?? [],
       questions: l.questions.map((q) => ({
         ...q,
         tags: [],

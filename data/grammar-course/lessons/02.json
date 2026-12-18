@@ -10,6 +10,72 @@
   ],
   "good": "I agree with you.",
   "bad": "I am agree with you.",
+  "quick": [
+    {
+      "see": "空格後面是形容詞（busy、late）",
+      "pick": "補 be（is、are、was、were）",
+      "ex": [
+        "The kids [are] hungry after school.",
+        "The room [was] dark when I got home.",
+        "We [were] tired after the trip.",
+        "This test [is] too hard for me.",
+        "He [is] afraid of dogs."
+      ]
+    },
+    {
+      "see": "agree、need、belong、seem",
+      "pick": "本身就是動詞，不加 be",
+      "ex": [
+        "We all [agree] with Tom.",
+        "She [needs] more time.",
+        "These shoes [belong] to my brother.",
+        "He [seems] very nice.",
+        "I [know] the answer."
+      ]
+    },
+    {
+      "see": "look、sound、taste＋形容詞",
+      "pick": "不加 be，主詞單數加 s",
+      "ex": [
+        "You [look] tired today.",
+        "This cake [tastes] sweet.",
+        "Your idea [sounds] good.",
+        "The bed [feels] soft.",
+        "The flowers [smell] nice."
+      ]
+    },
+    {
+      "see": "now、Look!、Listen!",
+      "pick": "be＋V-ing",
+      "ex": [
+        "Be quiet! The baby [is sleeping].",
+        "We [are having] dinner now.",
+        "Look! It [is raining].",
+        "She [is talking] on the phone right now.",
+        "Listen! Someone [is knocking] on the door."
+      ]
+    },
+    {
+      "see": "every day、usually、always",
+      "pick": "一般動詞，不加 be",
+      "ex": [
+        "He usually [walks] to school.",
+        "My dad [reads] the paper every morning.",
+        "They always [eat] lunch together.",
+        "She often [forgets] her keys."
+      ]
+    },
+    {
+      "see": "東西是被做的（被蓋、被鎖、出生）",
+      "pick": "be＋p.p.，不是 be＋原形",
+      "ex": [
+        "This bridge [was built] in 1990.",
+        "The windows [were cleaned] yesterday.",
+        "I [was born] in Tainan.",
+        "English [is spoken] in many countries."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "l1",
@@ -217,7 +283,8 @@
       "type": "fill_in_blank",
       "prompt": "Listen! The baby ___ in the next room. (cry)",
       "answers": [
-        "is crying"
+        "is crying",
+        "'s crying"
       ],
       "explanation": "Listen! 表示現在正在哭，用 be + V-ing，主詞 the baby 配 is。is cry 是 be 加原形，不行。"
     }

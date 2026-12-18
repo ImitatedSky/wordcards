@@ -1,24 +1,16 @@
 import { useEffect, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { useSearchParams } from 'react-router-dom'
 import { Check, Plus, Volume2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { cn } from '@/lib/utils'
 import { useStorage } from '@/storage/useStorage'
 import { useDecks } from '@/features/vocab/hooks'
 import { newCard } from '@/features/vocab/factories'
 import { headwordOf } from '@/utils/headword'
 import { canSpeak, speakWord } from '@/utils/speech'
-import { cardFields, lookupAll, type LookupResult } from './fill'
-import type { Piece } from './morph'
+import { cardFields, lookupAll, ownNotes, type LookupResult } from './fill'
+import { PieceBlocks } from './PieceBlocks'
 import { WordSearch } from './WordSearch'
 import { RootsCatalog } from './RootsCatalog'
-
-const PIECE_STYLE = {
-  prefix: 'bg-chart-1 text-chart-foreground',
-  root: 'bg-chart-2 text-chart-foreground',
-  suffix: 'bg-chart-3 text-chart-foreground',
-  link: 'bg-secondary text-muted-foreground',
-} as const
 
 const LAST_DECK_KEY = 'lookup.lastDeck'
 
@@ -41,28 +33,6 @@ export function LookupPanel() {
         </div>
       )}
     </div>
-  )
-}
-
-const PIECE_TAB = { prefix: 'prefixes', root: 'roots', suffix: 'suffixes' } as const
-
-/** 字首、字根、字尾的色塊點了開圖鑑裡的那一筆；連接字母沒有東西可看，只是色塊。 */
-function PieceBlock({ piece: p }: { piece: Piece }) {
-  const className = cn('flex min-h-11 flex-col rounded-xl px-3 py-2', PIECE_STYLE[p.type])
-  const body = (
-    <>
-      <span className="text-2xl font-bold leading-tight">{p.part}</span>
-      <span className="text-sm">{p.meaning || ' '}</span>
-    </>
-  )
-  if (p.type === 'link') return <div className={className}>{body}</div>
-  return (
-    <Link
-      to={`/lookup/roots?tab=${PIECE_TAB[p.type]}&f=${p.part}`}
-      className={cn(className, 'outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background')}
-    >
-      {body}
-    </Link>
   )
 }
 
@@ -93,7 +63,10 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
 
   const word = result?.entry?.word ?? q
   const inDecks = decks.filter((d) => d.cards.some((c) => headwordOf(c).toLowerCase() === word))
-  const example = decks.flatMap((d) => d.cards).find((c) => headwordOf(c).toLowerCase() === word && c.example)?.example
+  const cards = decks.flatMap((d) => d.cards).filter((c) => headwordOf(c).toLowerCase() === word)
+  const example = cards.find((c) => c.example)?.example
+  // 牌組裡的筆記（同義詞、反義詞…）也帶過來，和單字卡看到的一樣
+  const notes = cards.map((c) => ownNotes(c.notes)).find(Boolean)
   const family = [...new Set(result?.pieces.filter((p) => p.type === 'root').flatMap((p) => p.examples) ?? [])]
     .filter((w) => w !== word)
     .slice(0, 10)
@@ -149,18 +122,15 @@ function WordView({ q, onGo: go }: { q: string; onGo: (w: string) => void }) {
             <p className="text-muted-foreground">字典裡沒有這個字，下面是字根拆解。</p>
           )}
 
-          <section aria-label="字根拆解" className="space-y-2">
-            <div className="flex flex-wrap gap-1.5">
-              {result.pieces.map((p, i) => (
-                <PieceBlock key={i} piece={p} />
-              ))}
-            </div>
-          </section>
+          <PieceBlocks pieces={result.pieces} />
 
           {result.entry?.forms.length ? (
             <p className="text-sm text-muted-foreground">{result.entry.forms.join('　')}</p>
           ) : null}
           {example && <p>{example}</p>}
+          {notes && (
+            <p className="whitespace-pre-line rounded-xl bg-secondary p-3 leading-relaxed text-muted-foreground">{notes}</p>
+          )}
 
           {family.length > 0 && (
             <section aria-label="同根字" className="space-y-2">

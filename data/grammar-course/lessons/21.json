@@ -221,5 +221,39 @@
       ],
       "explanation": "前面是東西 the train，後面 leaves 缺主詞，用 which，寫 that 也對。who 給人用；whose 後面要接名詞。"
     }
+  ],
+  "quick": [
+    {
+      "see": "名詞＋___＋名詞＋動詞",
+      "pick": "whose（它的 X），人和東西都能用",
+      "ex": [
+        "I met a man [whose] wife is a pilot.",
+        "The woman [whose] car was stolen called the police.",
+        "We need a shop [whose] prices are low.",
+        "Students [whose] grades are high get a prize.",
+        "This is the desk [whose] drawer is broken."
+      ]
+    },
+    {
+      "see": "介系詞＋___",
+      "pick": "人 whom，東西 which，不用 that",
+      "ex": [
+        "The girl with [whom] I study is smart.",
+        "The bed in [which] I slept was hard.",
+        "The friend to [whom] I wrote lives in Japan.",
+        "The chair on [which] he sat broke."
+      ]
+    },
+    {
+      "see": "逗號＋___",
+      "pick": "人 who，東西 which；不能用 that",
+      "ex": [
+        "My boss, [who] is from Japan, speaks good English.",
+        "Tainan, [which] is in the south, is hot.",
+        "Mr. Lin, [who] lives next door, is a cook.",
+        "This phone, [which] I bought in May, is slow.",
+        "My mom, [who] works at a bank, is busy."
+      ]
+    }
   ]
 }

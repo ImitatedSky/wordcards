@@ -1,0 +1,309 @@
+{
+  "id": "39",
+  "unit": "G",
+  "title": "few / a few、amount / number",
+  "rule": "有 a 是「還有一些」，沒有 a 是「幾乎沒有」。",
+  "steps": [
+    "可數複數用 few，不能數用 little",
+    "有 a＝還有一些；沒有 a＝幾乎沒有",
+    "number 接可數複數，amount 接不能數"
+  ],
+  "good": "We have a little time left.",
+  "bad": "We have a few time left.",
+  "quick": [
+    {
+      "see": "only 後面",
+      "pick": "a few / a little（要有 a）",
+      "ex": [
+        "I have only [a few] dollars left.",
+        "She speaks only [a little] English.",
+        "Only [a few] people knew about it.",
+        "It takes only [a little] time.",
+        "We had only [a few] days off."
+      ]
+    },
+    {
+      "see": "very / so / too 後面",
+      "pick": "few / little（不加 a）",
+      "ex": [
+        "Very [few] people came to the talk.",
+        "I have very [little] free time.",
+        "There's too [little] sugar in this tea.",
+        "So [few] students signed up that we closed the class.",
+        "He ate very [little] at lunch."
+      ]
+    },
+    {
+      "see": "quite ___",
+      "pick": "quite a few＝相當多（可數）",
+      "ex": [
+        "Quite [a few] people liked the idea.",
+        "I've been there quite [a few] times.",
+        "Quite [a few] workers asked for more pay.",
+        "We sold quite [a few] tickets."
+      ]
+    },
+    {
+      "see": "a / the number of",
+      "pick": "a＋複數動詞；the＋單數動詞",
+      "ex": [
+        "A number of guests [were] late.",
+        "The number of cars [has] doubled.",
+        "[A] number of problems came up.",
+        "[The] number of users is rising.",
+        "The number of tourists [is] going up."
+      ]
+    },
+    {
+      "see": "amount 還是 number",
+      "pick": "可數複數 number；不能數 amount",
+      "ex": [
+        "We use a large [amount] of water.",
+        "A small [number] of people complained.",
+        "The [amount] of work is too much.",
+        "The [number] of mistakes was small.",
+        "Cut down the [amount] of sugar you eat."
+      ]
+    },
+    {
+      "see": "fewer 還是 less",
+      "pick": "可數複數 fewer；不能數 less",
+      "ex": [
+        "Buy [fewer] snacks and more fruit.",
+        "I spend [less] money than before.",
+        "This car uses [less] gas than mine.",
+        "There are [fewer] students than last year."
+      ]
+    },
+    {
+      "see": "名詞前面要「大部分」",
+      "pick": "most＋名詞；the、代名詞前加 of",
+      "ex": [
+        "[Most] people like music.",
+        "[Most of] the students passed.",
+        "[Most of] them are new.",
+        "[Most] stores close at ten."
+      ]
+    },
+    {
+      "see": "all、every、形容詞、動詞前面",
+      "pick": "almost（幾乎），不用 most",
+      "ex": [
+        "[Almost] all my friends live in Taipei.",
+        "I [almost] missed the bus.",
+        "Dinner is [almost] ready.",
+        "[Almost] nobody came."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Hurry up! We have only ___ time left.",
+      "options": [
+        "a little",
+        "a few",
+        "few",
+        "many"
+      ],
+      "correctIndex": 0,
+      "explanation": "time 不能數，前面有 only，用 a little（還有一點）。a few、few、many 都配可以數的複數。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The restaurant was empty. Very ___ customers came today.",
+      "options": [
+        "a few",
+        "few",
+        "little",
+        "a little"
+      ],
+      "correctIndex": 1,
+      "explanation": "customers 可以數，餐廳空空的，前面又有 very，用 few（幾乎沒有）。a few 前面不放 very；little、a little 配不能數的。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "A large ___ of people came to the event.",
+      "options": [
+        "amount",
+        "much",
+        "number",
+        "deal"
+      ],
+      "correctIndex": 2,
+      "explanation": "people 是可以數的複數，用 a large number of。amount 配不能數的（a large amount of water）；a great deal of 也只配不能數的；much 不能這樣用。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "A number of employees ___ asked for a day off.",
+      "options": [
+        "has",
+        "is",
+        "was",
+        "have"
+      ],
+      "correctIndex": 3,
+      "explanation": "a number of＝很多，後面是複數 employees，動詞用複數 have。has、is、was 都是單數；is、was 接 asked 意思也不通。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The number of orders ___ growing every month.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "the number of 是「…的數量」，主詞是 number，單數，用 is。are、were 是被 orders 騙了；be 是原形，不能這樣當動詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ of the workers live nearby.",
+      "options": [
+        "Almost",
+        "Most",
+        "The most",
+        "Mostly"
+      ],
+      "correctIndex": 1,
+      "explanation": "most of the＋名詞＝大部分的…，用 Most。almost 是「幾乎」，後面不接 of；the most 是最高級；mostly 是「主要地」，也不接 of。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "I can speak ___ Japanese, so I can read the menu. (little)",
+      "answers": [
+        "a little"
+      ],
+      "explanation": "後面說看得懂菜單，是「會一點」，要加 a：a little。只寫 little 是「幾乎不會」，意思相反。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "It's ___ 5 o'clock. Let's go home. (most / almost)",
+      "answers": [
+        "almost"
+      ],
+      "explanation": "放在時間前面表示「快要、幾乎」，用 almost。most 是「大部分」，不能放在時間前面。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "There is very ___ milk left, so let's buy some.",
+      "options": [
+        "little",
+        "many",
+        "a few",
+        "a little"
+      ],
+      "correctIndex": 0,
+      "explanation": "milk 不能數，前面有 very，用 little（幾乎沒有）。very 後面不放 a little；many、a few 配可以數的。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Only ___ of the guests stayed after dinner.",
+      "options": [
+        "a little",
+        "a few",
+        "much",
+        "every"
+      ],
+      "correctIndex": 1,
+      "explanation": "guests 可以數，前面有 only，用 a few（只有幾個）。a little、much 配不能數的；every 後面不能接 of。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The ___ of money we spent on the party was too high.",
+      "options": [
+        "number",
+        "few",
+        "amount",
+        "many"
+      ],
+      "correctIndex": 2,
+      "explanation": "money 不能數，用 amount（量）。number 配可以數的複數；few、many 不能放在 the 和 of 中間這樣用。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "There were ___ people at the meeting than last time.",
+      "options": [
+        "less",
+        "little",
+        "few",
+        "fewer"
+      ],
+      "correctIndex": 3,
+      "explanation": "people 可以數，又有 than，用比較級 fewer。考試裡 less 配不能數的；little、few 不是比較級，不能接 than。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The project is ___ finished.",
+      "options": [
+        "almost",
+        "most",
+        "most of",
+        "more"
+      ],
+      "correctIndex": 0,
+      "explanation": "放在 finished 前面表示「幾乎」，用 almost。most 是「大部分」，後面接名詞；most of 後面要接 the＋名詞；more finished 意思不通。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Quite ___ people came, so we ran out of chairs.",
+      "options": [
+        "few",
+        "a few",
+        "much",
+        "a lot"
+      ],
+      "correctIndex": 1,
+      "explanation": "quite a few＝相當多，人多到椅子不夠，用 a few。quite few 不是常見說法；much 配不能數的；a lot 後面要加 of。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "___ number of visitors has doubled this year. (a / the)",
+      "answers": [
+        "The"
+      ],
+      "explanation": "動詞 has 是單數，主詞是「數量」，用 the number of。a number of＝很多，動詞要用複數 have。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "I have ___ money than you. (little)",
+      "answers": [
+        "less"
+      ],
+      "explanation": "有 than 要用比較級，little 的比較級是 less。fewer 是配可以數的複數。"
+    }
+  ]
+}

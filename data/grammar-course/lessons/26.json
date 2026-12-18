@@ -1,73 +1,328 @@
 {
-  "id": "26", "unit": "F", "title": "in / on / at / by / until",
+  "id": "26",
+  "unit": "F",
+  "title": "in / on / at / by / until",
   "rule": "時間：幾點 at，星期日期 on，月和年 in。",
-  "steps": ["幾點用 at；星期、日期用 on；月、年用 in", "by：最晚那時候前做完一次", "until：一直持續做到那時候"],
+  "steps": [
+    "幾點用 at；星期、日期用 on；月、年用 in",
+    "by：最晚那時候前做完一次",
+    "until：一直持續做到那時候"
+  ],
   "good": "The meeting is on Monday at 3 p.m.",
   "bad": "The meeting is in Monday at 3 p.m.",
+  "quick": [
+    {
+      "see": "morning、evening 這類",
+      "pick": "in the morning；有星期就用 on",
+      "ex": [
+        "I go jogging [in] the morning.",
+        "We met [on] Monday morning.",
+        "The store closes early [on] Sunday evenings.",
+        "She was born [on] the morning of May 5.",
+        "I study best [in] the evening."
+      ]
+    },
+    {
+      "see": "next、last、this、every＋時間",
+      "pick": "前面不加 in / on / at",
+      "ex": [
+        "We moved here [last year].",
+        "I'll call you [this afternoon].",
+        "She visits us [every summer].",
+        "The test is [next Tuesday]."
+      ]
+    },
+    {
+      "see": "night、noon、that time、幾點",
+      "pick": "at night、at noon、at 幾點",
+      "ex": [
+        "I can't sleep [at] night.",
+        "It's cold here [at] night.",
+        "He was born [at] 3 a.m.",
+        "I was at home [at] that time.",
+        "Lunch is [at] noon."
+      ]
+    },
+    {
+      "see": "finish、send、return＋期限",
+      "pick": "by（最晚那時候前）",
+      "ex": [
+        "Can you finish it [by] tomorrow?",
+        "Please send me the file [by] next Monday.",
+        "The work must be done [by] then.",
+        "He should be home [by] now.",
+        "I need your answer [by] this Friday."
+      ]
+    },
+    {
+      "see": "wait、stay、work＋到某時",
+      "pick": "until（一直到那時候）",
+      "ex": [
+        "I'll stay at the office [until] six.",
+        "Let's wait [until] the rain stops.",
+        "He worked [until] late last night.",
+        "Stay in bed [until] you feel better."
+      ]
+    },
+    {
+      "see": "not … ___＋句子（直到…才）",
+      "pick": "until；by 後面不能接句子",
+      "ex": [
+        "She didn't call me [until] she got home.",
+        "We can't start [until] everyone is here.",
+        "Don't open it [until] I say so.",
+        "It wasn't [until] noon that he woke up."
+      ]
+    },
+    {
+      "see": "再過一段時間（10 分鐘後）",
+      "pick": "in＋一段時間；持續多久用 for",
+      "ex": [
+        "The train leaves [in] ten minutes.",
+        "The food will arrive [in] 20 minutes.",
+        "We waited [for] two hours.",
+        "She has lived here [for] ten years."
+      ]
+    },
+    {
+      "see": "城市、國家、房間或車子裡面",
+      "pick": "in",
+      "ex": [
+        "She lives [in] Tainan.",
+        "There's no one [in] the room.",
+        "He works [in] Japan.",
+        "I left my bag [in] the car."
+      ]
+    },
+    {
+      "see": "樓層、牆上、桌上、名單上",
+      "pick": "on",
+      "ex": [
+        "Our office is [on] the fifth floor.",
+        "There's a clock [on] the wall.",
+        "Put the cup [on] the table.",
+        "Your name is [on] the list."
+      ]
+    },
+    {
+      "see": "門牌、轉角、門口、座位這種一個點",
+      "pick": "at",
+      "ex": [
+        "She lives [at] 25 Park Road.",
+        "Turn left [at] the corner.",
+        "Someone is [at] the door.",
+        "Sorry, he's not [at] his desk."
+      ]
+    }
+  ],
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The class starts ___ 9 o'clock.",
-      "options": ["in", "on", "at", "until"], "correctIndex": 2,
-      "explanation": "幾點幾分用 at。in 是月、年；on 是星期、日期；until 是「一直到」，開始上課不是持續的動作。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "until"
+      ],
+      "correctIndex": 2,
+      "explanation": "幾點幾分用 at。in 是月、年；on 是星期、日期；until 是「一直到」，開始上課不是持續的動作。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "My birthday is ___ May.",
-      "options": ["in", "on", "at", "by"], "correctIndex": 0,
-      "explanation": "月份用 in。on 是星期、日期；at 是幾點；by 是「最晚在…之前」，生日不是期限。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "月份用 in。on 是星期、日期；at 是幾點；by 是「最晚在…之前」，生日不是期限。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "We have a test ___ Friday.",
-      "options": ["in", "at", "to", "on"], "correctIndex": 3,
-      "explanation": "星期幾用 on。in 是月、年；at 是幾點；to 不用來講哪一天。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "in",
+        "at",
+        "to",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "星期幾用 on。in 是月、年；at 是幾點；to 不用來講哪一天。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Please hand in your homework ___ Friday.",
-      "options": ["by", "until", "in", "at"], "correctIndex": 0,
-      "explanation": "交作業是做一次就好的事，Friday 是期限，用 by（最晚星期五）。until 是一直做到那時；in、at 不接星期。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "by",
+        "until",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "交作業是做一次就好的事，Friday 是期限，用 by（最晚星期五）。until 是一直做到那時；in、at 不接星期。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "We stayed at the party ___ midnight.",
-      "options": ["by", "until", "in", "on"], "correctIndex": 1,
-      "explanation": "「待著」是持續的動作，一直待到半夜，用 until。by 配做完一次的事；in、on 不接 midnight。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "by",
+        "until",
+        "in",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "「待著」是持續的動作，一直待到半夜，用 until。by 配做完一次的事；in、on 不接 midnight。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "I usually read ___ night.",
-      "options": ["in", "on", "at", "for"], "correctIndex": 2,
-      "explanation": "早上、下午、晚上是 in the morning / afternoon / evening，只有 night 要說 at night。on、for 都不對。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "早上、下午、晚上是 in the morning / afternoon / evening，只有 night 要說 at night。on、for 都不對。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "She was born ___ 2005. (in / on / at)",
-      "answers": ["in"],
-      "explanation": "年份用 in。on 是星期、日期；at 是幾點。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "in"
+      ],
+      "explanation": "年份用 in。on 是星期、日期；at 是幾點。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "I have to finish this report ___ 5 p.m. today. (by / until)",
-      "answers": ["by"],
-      "explanation": "做完報告是一次完成的事，5 點是期限，用 by。until 是配一直持續的動作，像 work until 5 p.m.。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "by"
+      ],
+      "explanation": "做完報告是一次完成的事，5 點是期限，用 by。until 是配一直持續的動作，像 work until 5 p.m.。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The movie starts ___ 7:30.",
-      "options": ["on", "at", "in", "with"], "correctIndex": 1,
-      "explanation": "幾點幾分用 at。on 是星期、日期；in 是月、年；with 不講時間。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "幾點幾分用 at。on 是星期、日期；in 是月、年；with 不講時間。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "We moved to Taipei ___ 2019.",
-      "options": ["at", "on", "from", "in"], "correctIndex": 3,
-      "explanation": "年份用 in。at 是幾點；on 是星期、日期；from 是「從…開始」，搬家是一次的事。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "at",
+        "on",
+        "from",
+        "in"
+      ],
+      "correctIndex": 3,
+      "explanation": "年份用 in。at 是幾點；on 是星期、日期；from 是「從…開始」，搬家是一次的事。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The party is ___ December 25.",
-      "options": ["on", "in", "at", "between"], "correctIndex": 0,
-      "explanation": "有幾月幾號的日期用 on。in 只接月份或年份；at 是幾點；between 後面要有兩個時間。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "between"
+      ],
+      "correctIndex": 0,
+      "explanation": "有幾月幾號的日期用 on。in 只接月份或年份；at 是幾點；between 後面要有兩個時間。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "You must return the book ___ next Monday.",
-      "options": ["until", "in", "by", "at"], "correctIndex": 2,
-      "explanation": "還書是做一次的事，下星期一是期限，用 by。until 配持續的動作；in、at 不接星期。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "until",
+        "in",
+        "by",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "還書是做一次的事，下星期一是期限，用 by。until 配持續的動作；in、at 不接星期。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "We waited for the bus ___ 8 o'clock, but it never came.",
-      "options": ["by", "on", "in", "until"], "correctIndex": 3,
-      "explanation": "等車是持續的動作，一直等到 8 點，用 until。by 配做完一次的事；on、in 不接幾點。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "by",
+        "on",
+        "in",
+        "until"
+      ],
+      "correctIndex": 3,
+      "explanation": "等車是持續的動作，一直等到 8 點，用 until。by 配做完一次的事；on、in 不接幾點。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "I have a piano lesson ___ Saturday morning.",
-      "options": ["in", "on", "at", "of"], "correctIndex": 1,
-      "explanation": "平常說 in the morning，但前面有星期幾（Saturday morning）就看星期，用 on。at 是幾點；of 不講時間。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "平常說 in the morning，但前面有星期幾（Saturday morning）就看星期，用 on。at 是幾點；of 不講時間。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "School starts ___ September. (in / on / at)",
-      "answers": ["in"],
-      "explanation": "月份用 in。on 是星期、日期；at 是幾點。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "in"
+      ],
+      "explanation": "月份用 in。on 是星期、日期；at 是幾點。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "The store stays open ___ 11 p.m. (by / until)",
-      "answers": ["until"],
-      "explanation": "開著是持續的狀態，一直開到 11 點，用 until。by 是配做完一次的事。" }
+      "answers": [
+        "until"
+      ],
+      "explanation": "開著是持續的狀態，一直開到 11 點，用 until。by 是配做完一次的事。"
+    }
   ]
 }

@@ -1,0 +1,300 @@
+{
+  "id": "35",
+  "unit": "G",
+  "title": "名詞後面接分詞",
+  "rule": "名詞後面補說明：自己做用 V-ing，被做用 p.p.。",
+  "steps": [
+    "先數動詞：句子已有動詞，空格只能放分詞",
+    "名詞自己做（後面常有受詞）：V-ing",
+    "名詞是被做的（後面常接 by、時間）：p.p."
+  ],
+  "good": "Please read the documents attached to this email.",
+  "bad": "Please read the documents attaching to this email.",
+  "quick": [
+    {
+      "see": "attached、listed、shown",
+      "pick": "文件、價格後面用 p.p.（附上的、列出的）",
+      "ex": [
+        "Please check the file [attached] to this email.",
+        "The prices [listed] below include tax.",
+        "Read the rules [included] in the contract.",
+        "See the chart [shown] on page 5.",
+        "The forms [enclosed] with this letter must be signed."
+      ]
+    },
+    {
+      "see": "人＋空格＋受詞或 to V",
+      "pick": "V-ing（想…的人、做…的人）",
+      "ex": [
+        "Anyone [wishing] to leave early must ask first.",
+        "Those [planning] to attend should reply by Friday.",
+        "Employees [using] the parking lot need a pass.",
+        "Students [taking] the test should arrive early.",
+        "Customers [paying] by card get 5% off."
+      ]
+    },
+    {
+      "see": "人＋interested、involved",
+      "pick": "固定用 p.p.（有興趣的、參與的）",
+      "ex": [
+        "Those [interested] in the event can call us.",
+        "All staff [involved] in the project will meet today.",
+        "We will contact the people [selected] for the interview.",
+        "Anyone [interested] can join us."
+      ]
+    },
+    {
+      "see": "空格後接 yesterday、by",
+      "pick": "p.p.（昨天被交的、被某人寫的）",
+      "ex": [
+        "The report [sent] yesterday had some errors.",
+        "Changes [made] last week worked well.",
+        "The new rules [announced] on Monday start today.",
+        "A letter [signed] by the manager arrived.",
+        "The books [ordered] last month finally came."
+      ]
+    },
+    {
+      "see": "整句找不到別的動詞",
+      "pick": "要放 is located 這種完整動詞",
+      "ex": [
+        "The meeting [was held] in Room B.",
+        "The windows [are cleaned] every week.",
+        "Our office [is located] near the station.",
+        "The manual [was written] by Ms. Wu.",
+        "A map of the area [is attached]."
+      ]
+    },
+    {
+      "see": "arrive、stay、live、come",
+      "pick": "不會被做，後面沒受詞也用 V-ing",
+      "ex": [
+        "Guests [arriving] after 10 p.m. should call first.",
+        "Workers [living] far away may start later.",
+        "Trains [leaving] after midnight are slower.",
+        "People [working] at night need more sleep.",
+        "Anyone [coming] to the party should bring a dish."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Please review the report ___ by our team.",
+      "options": [
+        "prepared",
+        "preparing",
+        "prepares",
+        "to prepare"
+      ],
+      "correctIndex": 0,
+      "explanation": "句子已經有動詞 review，報告是被準備的（有 by），用 prepared。preparing 是報告自己去準備；prepares 會變兩個動詞；to prepare 是「要拿來準備」，不通。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Employees ___ to attend the workshop should sign up by Friday.",
+      "options": [
+        "wish",
+        "wishing",
+        "wished",
+        "wishes"
+      ],
+      "correctIndex": 1,
+      "explanation": "句子動詞是 should sign，員工自己想參加，後面還接 to attend，用 wishing。wish、wishes 會讓一句有兩個動詞；wished 是被希望，意思不通。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The meeting ___ for Monday has been moved to Tuesday.",
+      "options": [
+        "scheduling",
+        "schedules",
+        "scheduled",
+        "schedule"
+      ],
+      "correctIndex": 2,
+      "explanation": "句子動詞是 has been moved，會議是被安排的，用 scheduled。scheduling 是會議自己去安排；schedule、schedules 會讓一句有兩個動詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The new printer ___ on the third floor.",
+      "options": [
+        "located",
+        "locating",
+        "locates",
+        "is located"
+      ],
+      "correctIndex": 3,
+      "explanation": "這句除了空格沒有別的動詞，要放完整的 is located（位在）。located 只是分詞，句子會沒有動詞；locating、locates 是印表機自己去找位置，不通。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Workers ___ late tonight can take a taxi home.",
+      "options": [
+        "staying",
+        "stayed",
+        "stay",
+        "stays"
+      ],
+      "correctIndex": 0,
+      "explanation": "句子動詞是 can take，員工自己留下來，用 staying。stay 不會「被」做，所以後面沒受詞也不用 stayed；stay、stays 會讓一句有兩個動詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The number of people ___ the event rose this year.",
+      "options": [
+        "attended",
+        "attend",
+        "attends",
+        "attending"
+      ],
+      "correctIndex": 3,
+      "explanation": "句子動詞是 rose，人自己去參加，後面有受詞 the event，用 attending。attended 是被參加，人不會被參加；attend、attends 會讓一句有兩個動詞。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Please sign the form ___ to this letter. (attach)",
+      "answers": [
+        "attached",
+        "that is attached",
+        "which is attached"
+      ],
+      "explanation": "句子動詞是 sign，表格是被附上的，用 attached。attaching 是表格自己去附東西，不通。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Anyone ___ to join the trip should call Ms. Lin. (want)",
+      "answers": [
+        "wanting",
+        "who wants",
+        "that wants"
+      ],
+      "explanation": "句子動詞是 should call，想參加的人自己想要，後面接 to join，用 wanting，也可以寫 who wants。只寫 wants 會變兩個動詞。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The products ___ in this factory are sold all over Asia.",
+      "options": [
+        "made",
+        "making",
+        "make",
+        "makes"
+      ],
+      "correctIndex": 0,
+      "explanation": "句子動詞是 are sold，產品是被做的，用 made。making 是產品自己在做東西；make、makes 會讓一句有兩個動詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The man ___ the meeting is our new manager.",
+      "options": [
+        "leads",
+        "leading",
+        "led",
+        "is leading"
+      ],
+      "correctIndex": 1,
+      "explanation": "句子動詞是 is，這個人自己主持會議，後面有受詞，用 leading。led 是被帶領，後面不會有受詞；leads、is leading 會讓一句有兩個動詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "All items ___ after 5 p.m. will be shipped the next day.",
+      "options": [
+        "ordering",
+        "order",
+        "ordered",
+        "orders"
+      ],
+      "correctIndex": 2,
+      "explanation": "句子動詞是 will be shipped，商品是被訂的，後面接時間，用 ordered。ordering 是商品自己去訂東西；order、orders 會讓一句有兩個動詞。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The files ___ in the top drawer.",
+      "options": [
+        "keep",
+        "keeping",
+        "kept",
+        "are kept"
+      ],
+      "correctIndex": 3,
+      "explanation": "這句沒有別的動詞，要放完整的 are kept（被放在）。kept 單獨只是分詞，句子會沒有動詞；keep、keeping 是檔案自己去放東西，不通。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Anyone ___ problems with the new system should call Ken.",
+      "options": [
+        "having",
+        "has",
+        "had",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "句子動詞是 should call，這個人自己遇到問題，後面有受詞 problems，用 having。has、had、have 都是動詞，一句會有兩個動詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Staff ___ in the Taipei office will get new computers.",
+      "options": [
+        "work",
+        "working",
+        "worked",
+        "works"
+      ],
+      "correctIndex": 1,
+      "explanation": "句子動詞是 will get，員工自己在工作，用 working。work 不會被做，所以不用 worked；work、works 會讓一句有兩個動詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "We have read all the comments ___ by our customers. (leave)",
+      "answers": [
+        "left",
+        "that were left",
+        "which were left"
+      ],
+      "explanation": "句子動詞是 have read，留言是被顧客留下的（有 by），用 p.p. left。leaving 是留言自己去留東西；leaved 不是英文。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "People ___ for the elevator can use the stairs. (wait)",
+      "answers": [
+        "waiting",
+        "who are waiting",
+        "that are waiting",
+        "who wait",
+        "that wait"
+      ],
+      "explanation": "句子動詞是 can use，人自己在等，用 waiting。wait 不會被做，所以不用 waited。"
+    }
+  ]
+}

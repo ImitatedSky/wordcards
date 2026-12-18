@@ -1,0 +1,298 @@
+{
+  "id": "38",
+  "unit": "G",
+  "title": "another / the other / others",
+  "rule": "剩下全部加 the；後面沒有名詞才能用 others。",
+  "steps": [
+    "兩個裡的另一個、剩下的全部：加 the",
+    "後面有名詞：another＋單數，other＋複數",
+    "後面沒有名詞：一個 another，一群 others"
+  ],
+  "good": "I have two pens. One is red, and the other is blue.",
+  "bad": "I have two pens. One is red, and another is blue.",
+  "quick": [
+    {
+      "see": "兩個東西：One … ，___ …",
+      "pick": "the other（剩下那一個）",
+      "ex": [
+        "I have two keys. One is for the door; [the other] is for the car.",
+        "One of my parents is a doctor; [the other] is a teacher.",
+        "He has two cars. One is white and [the other] is black.",
+        "Hold the cup in one hand and the book in [the other].",
+        "Of the two plans, one is cheap and [the other] is fast."
+      ]
+    },
+    {
+      "see": "三個以上：One …, ___ …, and …",
+      "pick": "中間 another，最後 the other",
+      "ex": [
+        "One is red, [another] is blue, and the third is green.",
+        "I have three cats. One is black, another is white, and [the other] is gray.",
+        "Of the three, one is new, [another] is old, and the last is broken.",
+        "Three people called: one was Amy, another was Ken, and [the other] was Joe."
+      ]
+    },
+    {
+      "see": "空格後面是複數名詞",
+      "pick": "other＋複數；another 不接複數",
+      "ex": [
+        "Do you have any [other] colors?",
+        "Many [other] people feel the same way.",
+        "There are many [other] ways to do it.",
+        "We sell shoes and [other] things."
+      ]
+    },
+    {
+      "see": "空格後面是數字＋複數（two days）",
+      "pick": "another＝再…",
+      "ex": [
+        "Please wait [another] five minutes.",
+        "We need [another] two chairs.",
+        "He stayed [another] three weeks.",
+        "It will take [another] ten days."
+      ]
+    },
+    {
+      "see": "後面沒有名詞，指一群人或東西",
+      "pick": "全部 the others；泛指 others",
+      "ex": [
+        "Some like tea; [others] like coffee.",
+        "Tom is here. Where are [the others]?",
+        "Only Tom came; all the [others] stayed home.",
+        "This shirt is too big. Can I see some [others]?",
+        "Be kind to [others]."
+      ]
+    },
+    {
+      "see": "互相（兩個人或一群人）",
+      "pick": "each other / one another",
+      "ex": [
+        "We talk to [each other] every day.",
+        "They smiled at [each other].",
+        "The two companies work with [each other].",
+        "Team members should help [one another]."
+      ]
+    },
+    {
+      "see": "every other＋時間",
+      "pick": "每隔一…；the other day＝前幾天",
+      "ex": [
+        "I go to the gym every [other] day.",
+        "I saw Amy [the other] day.",
+        "We have meetings every [other] week.",
+        "He called me [the other] day."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I have two brothers. One lives in Taipei, and ___ lives in Tainan.",
+      "options": [
+        "another",
+        "the other",
+        "other",
+        "others"
+      ],
+      "correctIndex": 1,
+      "explanation": "只有兩個兄弟，說完一個，剩下那一個用 the other。another 是還有好幾個時的「再一個」；other 後面要接名詞；others 是複數，動詞不會是 lives。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This room is too small. Do you have ___ room?",
+      "options": [
+        "other",
+        "others",
+        "another",
+        "the others"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面是單數 room，沒說是哪一間，用 another（再一間）。other 接單數時前面要有 the、any 這類字；others、the others 後面不能接名詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "There are five meeting rooms. Room A is free, but ___ are all in use.",
+      "options": [
+        "another",
+        "the other",
+        "others",
+        "the others"
+      ],
+      "correctIndex": 3,
+      "explanation": "五間扣掉 A，剩下的四間全部，用 the others。others 是不限定的「其他一些」；the other 單獨用只指剩下一個；another 是單數，動詞不會是 are。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We need ___ three days to finish the project.",
+      "options": [
+        "another",
+        "other",
+        "more",
+        "others"
+      ],
+      "correctIndex": 0,
+      "explanation": "another 通常接單數，但「another＋數字＋複數」＝再…，another three days 就是再三天。other 前面少了 the；more 要放數字後面（three more days）；others 後面不能接名詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Do you have any ___ questions?",
+      "options": [
+        "another",
+        "each other",
+        "other",
+        "others"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面是複數 questions，用 other，any other＋複數很常見。another 只接單數；others 後面不能再接名詞；each other 是「互相」。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Tom and Amy are good friends. They call ___ every day.",
+      "options": [
+        "each other",
+        "themselves",
+        "another",
+        "other"
+      ],
+      "correctIndex": 0,
+      "explanation": "兩個人互相打電話，用 each other。themselves 是他們打給自己；another、other 不能單獨表示「互相」。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Please give me ___ chance. (other)",
+      "answers": [
+        "another"
+      ],
+      "explanation": "chance 是單數，不限定哪一次，用 another（再一次）。other 接單數時前面要有 the、any 這類字。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "This is the last copy. All the ___ were given out. (other)",
+      "answers": [
+        "others"
+      ],
+      "explanation": "後面沒有名詞，指剩下的全部，動詞 were 是複數，要寫 others（題目已經有 the）。the other 單獨用只指剩下一個。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "There are two printers here. One works, but ___ doesn't.",
+      "options": [
+        "the other",
+        "another",
+        "the others",
+        "each other"
+      ],
+      "correctIndex": 0,
+      "explanation": "只有兩台，剩下那一台用 the other。another 是還有好幾台時的「再一台」；the others 是剩下一群，動詞不會是 doesn't；each other 是互相。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I visited three cities. One was Tokyo, ___ was Osaka, and the last was Kyoto.",
+      "options": [
+        "the other",
+        "another",
+        "other",
+        "the others"
+      ],
+      "correctIndex": 1,
+      "explanation": "三個裡的第二個用 another，最後一個才用 the other。這裡後面還有 the last，所以是 another。other 後面要接名詞；the others 是一群。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Only Ken came today; the ___ workers were all sick.",
+      "options": [
+        "each",
+        "others",
+        "other",
+        "another"
+      ],
+      "correctIndex": 2,
+      "explanation": "the 已經在題目裡，後面有複數名詞 workers，用 other。others 後面不能接名詞；each、another 後面接單數，前面也不放 the。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I'll stay in Tokyo for ___ two weeks.",
+      "options": [
+        "more",
+        "other",
+        "the others",
+        "another"
+      ],
+      "correctIndex": 3,
+      "explanation": "「another＋數字＋複數」＝再…，another two weeks 就是再兩週。other 前面少了 the；the others 後面不能接名詞；more 要放數字後面（two more weeks）。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "This phone is cheaper than ___ phones in the store.",
+      "options": [
+        "other",
+        "another",
+        "each",
+        "others"
+      ],
+      "correctIndex": 0,
+      "explanation": "後面是複數 phones，用 other。another、each 後面接單數；others 後面不能再接名詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Some guests arrived early; ___ came late.",
+      "options": [
+        "another",
+        "others",
+        "the other",
+        "every"
+      ],
+      "correctIndex": 1,
+      "explanation": "前面是 some（有些人），後面沒有名詞、指不限定的另一群人，用 others。another、the other 都只指一個；every 後面要接名詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "The two teams don't like ___. (each)",
+      "answers": [
+        "each other",
+        "one another"
+      ],
+      "explanation": "兩隊互相不喜歡，用 each other（也可以說 one another）。只寫 each 意思不完整。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "I have three pens. One is black, and ___ two are red. (other)",
+      "answers": [
+        "the other"
+      ],
+      "explanation": "三支扣掉一支，剩下的兩支全部，要加 the：the other two。後面接了 two，所以 other 不加 s。"
+    }
+  ]
+}

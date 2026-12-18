@@ -1,0 +1,306 @@
+{
+  "id": "36",
+  "unit": "G",
+  "title": "主動還是被動",
+  "rule": "空格後面有受詞通常用主動，沒有就想被動。",
+  "steps": [
+    "空格後面直接接名詞（受詞）→ 主動",
+    "後面是 by、介系詞或句點 → be + p.p.",
+    "happen、arrive、rise 沒有被動"
+  ],
+  "good": "The manager approved the plan yesterday.",
+  "bad": "The manager was approved the plan yesterday.",
+  "quick": [
+    {
+      "see": "空格後面是 the / a / 所有格 + 名詞",
+      "pick": "通常主動",
+      "ex": [
+        "Mr. Lin [reviewed] the budget last night.",
+        "Our team will [launch] a new product in May.",
+        "The store [has extended] its opening hours.",
+        "Please [submit] your report by Friday.",
+        "The manager is [reviewing] the plans now."
+      ]
+    },
+    {
+      "see": "空格後面是 by / 介系詞 / 句點",
+      "pick": "be + p.p.",
+      "ex": [
+        "The budget [was approved] by the board.",
+        "Lunch [will be provided] for all guests.",
+        "Your order [was shipped] yesterday.",
+        "The results will [be announced] soon.",
+        "The event [has been moved] to Friday because of the rain."
+      ]
+    },
+    {
+      "see": "give、send、offer、tell",
+      "pick": "被動後面還能接名詞",
+      "ex": [
+        "Each guest [was given] a free gift.",
+        "We [were sent] the wrong item.",
+        "She [has been offered] a job in Tokyo.",
+        "New workers [were shown] the meeting rooms.",
+        "Customers [are told] the price before they order."
+      ]
+    },
+    {
+      "see": "人＋___＋to V（被要求）",
+      "pick": "用被動：be required to",
+      "ex": [
+        "Employees [are required] to wear ID cards.",
+        "All workers [are expected] to arrive on time.",
+        "Guests [are encouraged] to use the stairs.",
+        "Visitors [are not allowed] to take photos here."
+      ]
+    },
+    {
+      "see": "happen、occur、remain",
+      "pick": "沒有被動，用主動",
+      "ex": [
+        "The problem [occurred] during the test.",
+        "Prices [remained] high this year.",
+        "The train [arrived] ten minutes late.",
+        "What [happened] at the meeting?",
+        "Costs [have risen] since last year."
+      ]
+    },
+    {
+      "see": "rise 還是 raise",
+      "pick": "rise 不接受詞；raise 要接受詞",
+      "ex": [
+        "The company [raised] prices last week.",
+        "Prices [rose] by 5% last week.",
+        "Please [raise] your hand if you have a question.",
+        "The sun [rises] in the east.",
+        "Our rent will [rise] next year."
+      ]
+    },
+    {
+      "see": "located、scheduled、based",
+      "pick": "固定用被動 be + p.p.",
+      "ex": [
+        "Our office [is located] near the station.",
+        "The meeting [is scheduled] for 3 p.m.",
+        "The company [is based] in Taichung.",
+        "This seat [is reserved] for older people."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Ms. Lee ___ the contract yesterday afternoon.",
+      "options": [
+        "signed",
+        "was signed",
+        "signing",
+        "has been signed"
+      ],
+      "correctIndex": 0,
+      "explanation": "空格後面有受詞 the contract，是 Ms. Lee 簽合約，用主動 signed。was signed、has been signed 是被動，後面不會再接合約；signing 前面少了 be。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The contract ___ by both companies last week.",
+      "options": [
+        "signed",
+        "was signed",
+        "signs",
+        "signing"
+      ],
+      "correctIndex": 1,
+      "explanation": "空格後面是 by，合約是被簽的，用 was signed。signed、signs 是合約自己簽；signing 前面少了 be。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "All the new computers ___ next Monday.",
+      "options": [
+        "will install",
+        "installed",
+        "will be installed",
+        "are installing"
+      ],
+      "correctIndex": 2,
+      "explanation": "空格後面沒有受詞，電腦是被安裝，又是 next Monday，用 will be installed。will install、are installing 是電腦自己裝；installed 是過去。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The new manager ___ at the office at 9 a.m.",
+      "options": [
+        "was arrived",
+        "arrived",
+        "is arrived",
+        "has been arrived"
+      ],
+      "correctIndex": 1,
+      "explanation": "arrive 後面本來就不接受詞，沒有被動，用 arrived。was arrived、is arrived、has been arrived 都是把 arrive 寫成被動，錯。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "All new employees ___ a computer on their first day.",
+      "options": [
+        "give",
+        "are giving",
+        "are given",
+        "gives"
+      ],
+      "correctIndex": 2,
+      "explanation": "員工是拿到電腦的人，用被動 are given；give 這種動詞被動後面還能接東西。give、are giving 變成員工送電腦；gives 主詞是複數不加 s。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The meeting room ___ right now, so please use Room B.",
+      "options": [
+        "is cleaning",
+        "cleans",
+        "cleaned",
+        "is being cleaned"
+      ],
+      "correctIndex": 3,
+      "explanation": "房間是被打掃，而且 right now 正在進行，用 is being cleaned。is cleaning、cleans 是房間自己打掃；cleaned 是過去。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The results ___ to everyone tomorrow. (send)",
+      "answers": [
+        "will be sent",
+        "are going to be sent",
+        "are being sent",
+        "'ll be sent",
+        "are to be sent"
+      ],
+      "explanation": "結果是被寄出，後面沒有受詞，又是 tomorrow，用 will be sent。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Our team ___ the problem two days ago. (solve)",
+      "answers": [
+        "solved"
+      ],
+      "explanation": "空格後面有受詞 the problem，是團隊解決問題，用主動；two days ago 用過去式 solved。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The hotel ___ a free breakfast to all guests.",
+      "options": [
+        "offers",
+        "is offered",
+        "offering",
+        "are offered"
+      ],
+      "correctIndex": 0,
+      "explanation": "是飯店提供早餐，後面有受詞 a free breakfast，用主動 offers。is offered、are offered 變成飯店被提供；offering 前面少了 be。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Visitors ___ to wear a name card at all times.",
+      "options": [
+        "require",
+        "requiring",
+        "are required",
+        "have required"
+      ],
+      "correctIndex": 2,
+      "explanation": "訪客是被要求的人，be required to V，用 are required。require、have required 變成訪客要求別人；requiring 前面少了 be。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The package has not ___ yet.",
+      "options": [
+        "delivered",
+        "been delivered",
+        "being delivered",
+        "delivering"
+      ],
+      "correctIndex": 1,
+      "explanation": "包裹是被送的，後面沒有受詞，has not 後面接 been delivered。delivered 變成包裹自己送東西；being、delivering 不能放在 has 後面。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Prices ___ sharply after the news came out.",
+      "options": [
+        "were risen",
+        "rose",
+        "raised",
+        "was rising"
+      ],
+      "correctIndex": 1,
+      "explanation": "rise 不接受詞，也沒有被動，價格自己漲用 rose。were risen 錯；raised 後面要接受詞；was rising 主詞 prices 是複數要用 were。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Mr. Chen ___ the new workers how to use the system.",
+      "options": [
+        "was shown",
+        "shows to",
+        "has been shown",
+        "showed"
+      ],
+      "correctIndex": 3,
+      "explanation": "是 Mr. Chen 教新人，後面有受詞 the new workers，用主動 showed。was shown、has been shown 變成他被教；show 後面直接接人，不加 to。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The company ___ in 1995 by two brothers.",
+      "options": [
+        "founded",
+        "was founded",
+        "has founded",
+        "founds"
+      ],
+      "correctIndex": 1,
+      "explanation": "公司是被兩兄弟創立的，後面是 by，用 was founded。founded、has founded、founds 都是公司自己去創立東西，後面又沒受詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "The old printer ___ last month because it was too slow. (replace)",
+      "answers": [
+        "was replaced",
+        "got replaced"
+      ],
+      "explanation": "印表機是被換掉的，後面沒有受詞，last month 用過去，寫 was replaced。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Many complaints ___ since the price went up. (receive)",
+      "answers": [
+        "have been received",
+        "'ve been received"
+      ],
+      "explanation": "抱怨是被收到的，since 從那時到現在，用 have been received。"
+    }
+  ]
+}

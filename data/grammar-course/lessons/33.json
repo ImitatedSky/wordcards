@@ -1,0 +1,290 @@
+{
+  "id": "33",
+  "unit": "G",
+  "title": "未來完成和完成進行",
+  "rule": "看 by 和 for：算到某個時間點，用完成式。",
+  "steps": [
+    "到未來某時已做完：will have p.p.",
+    "by the time + 過去式 → had p.p.",
+    "一直做到現在：have been V-ing"
+  ],
+  "good": "By next June, I will have worked here for five years.",
+  "bad": "By next June, I will work here for five years.",
+  "quick": [
+    {
+      "see": "by + 未來時間，再加 for 一段時間",
+      "pick": "will have p.p.",
+      "ex": [
+        "By 2030, this bridge [will have stood] for 100 years.",
+        "By next week, Amy [will have worked] here for a year.",
+        "By June, she [will have been] our manager for two years.",
+        "By then, the store [will have been] open for ten years.",
+        "By the time he retires, he [will have taught] for 40 years."
+      ]
+    },
+    {
+      "see": "by the time 講未來",
+      "pick": "這半句現在式，另一半 will have",
+      "ex": [
+        "By the time you get there, the show [will have] already started.",
+        "By the time we arrive, the last bus [will have left].",
+        "By the time the boss [comes] back, we will have cleaned up.",
+        "By the time you [read] this, I will have left Taipei.",
+        "By the time she finishes school, she [will have lived] here for ten years."
+      ]
+    },
+    {
+      "see": "by the time / when + 過去式",
+      "pick": "更早做完的那件：had p.p.",
+      "ex": [
+        "By the time I got there, everyone [had left].",
+        "When we arrived, the movie [had] already started.",
+        "By the time the police came, the man [had run] away.",
+        "By last Friday, we [had sold] all the tickets.",
+        "By the time I woke up, the rain [had stopped]."
+      ]
+    },
+    {
+      "see": "動作一路做到現在，還沒停",
+      "pick": "考試首選 have been V-ing",
+      "ex": [
+        "I [have been looking] for my keys all morning.",
+        "It [has been raining] since last night.",
+        "We [have been working] on this plan for weeks.",
+        "How long [have] you been learning Japanese?",
+        "She [has been talking] on the phone for an hour.",
+        "Mr. Lin [has been waiting] since two o'clock."
+      ]
+    },
+    {
+      "see": "know、own、belong 這類狀態",
+      "pick": "不用進行式，用 have + p.p.",
+      "ex": [
+        "I [have known] Tom for ten years.",
+        "She [has owned] this car since 2015.",
+        "We [have had] this printer for five years.",
+        "This house [has belonged] to my family for 100 years."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "By next Friday, Ms. Lin ___ in Taipei for ten years.",
+      "options": [
+        "will live",
+        "will have lived",
+        "lived",
+        "has lived"
+      ],
+      "correctIndex": 1,
+      "explanation": "by next Friday 是未來的時間點，到那時剛好滿十年，用 will have lived。will live 沒有「已經滿」的意思；lived 是過去；has lived 只算到現在。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "By 2030, the company ___ in business for 50 years.",
+      "options": [
+        "will be",
+        "has been",
+        "will have been",
+        "was"
+      ],
+      "correctIndex": 2,
+      "explanation": "by 2030 是未來，for 50 years 算到那時，用 will have been。will be 不能配 by + for；has been 只算到現在；was 是過去。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We ___ for the manager for an hour now, but he still isn't here.",
+      "options": [
+        "have been waiting",
+        "are waiting",
+        "waited",
+        "will wait"
+      ],
+      "correctIndex": 0,
+      "explanation": "for an hour now 是從一小時前等到現在還在等，用 have been waiting。are waiting 不能配 for 一段時間；waited 是已經結束；will wait 是未來。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "By the time we got to the station, the train ___.",
+      "options": [
+        "has left",
+        "will have left",
+        "leaves",
+        "had left"
+      ],
+      "correctIndex": 3,
+      "explanation": "got 是過去，火車在那之前就走了，用 had left。has left 和 leaves 是現在；will have left 是未來，和 got 對不上。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "By the time Mr. Wu ___ back, we will have finished the work.",
+      "options": [
+        "will come",
+        "comes",
+        "came",
+        "will have come"
+      ],
+      "correctIndex": 1,
+      "explanation": "by the time 這半句講未來也用現在式，所以用 comes，不加 will。will come、will have come 多了 will；came 是過去，和 will have finished 對不上。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "By next Monday, all the orders will have ___ sent out.",
+      "options": [
+        "be",
+        "being",
+        "been",
+        "to be"
+      ],
+      "correctIndex": 2,
+      "explanation": "訂單是被寄出，未來完成的被動是 will have been + p.p.，have 後面一定是 been。be、being、to be 都不能放在 have 後面。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "By the end of this year, I ___ English for six years. (study)",
+      "answers": [
+        "will have studied",
+        "will have been studying",
+        "'ll have studied",
+        "'ll have been studying"
+      ],
+      "explanation": "by the end of this year 是未來時間點，for six years 算到那時，用 will have studied。will have been studying 也對。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Mr. Chen ___ on this project since March. (work)",
+      "answers": [
+        "has been working",
+        "has worked",
+        "'s been working",
+        "'s worked"
+      ],
+      "explanation": "since March 是從三月做到現在，用 has been working，強調一直在做；has worked 也對。不能用 is working 或 worked。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "By the time you get this email, I ___ Taipei.",
+      "options": [
+        "will have left",
+        "left",
+        "leave",
+        "had left"
+      ],
+      "correctIndex": 0,
+      "explanation": "you get 是用現在式講未來，你收到信之前我就走了，用 will have left。left、had left 是過去；leave 沒有「已經」的意思。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Ms. Chen ___ the same phone since 2018.",
+      "options": [
+        "is using",
+        "has been using",
+        "used",
+        "will use"
+      ],
+      "correctIndex": 1,
+      "explanation": "since 2018 是從那年用到現在，用 has been using。is using 不能配 since；used 是過去；will use 是未來。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "By the end of next month, Mr. Lin ___ at this company for 20 years.",
+      "options": [
+        "worked",
+        "has worked",
+        "works",
+        "will have worked"
+      ],
+      "correctIndex": 3,
+      "explanation": "by the end of next month 是未來，到那時滿 20 年，用 will have worked。has worked 只算到現在；worked 是過去；works 不能配 for 20 years。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The phone ___ for five minutes. Can someone answer it?",
+      "options": [
+        "rang",
+        "rings",
+        "has been ringing",
+        "will ring"
+      ],
+      "correctIndex": 2,
+      "explanation": "電話從五分鐘前響到現在還在響，所以要人去接，用 has been ringing。rang 表示已經停了；rings 不能配 for；will ring 是未來。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "When I got home, my sister ___ already eaten dinner.",
+      "options": [
+        "has",
+        "had",
+        "will have",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "got home 是過去，姊姊在那之前就吃完了，用 had + p.p.。has 是到現在；will have 是未來；is eaten 意思變成被吃。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "By the end of the week, all the boxes ___ moved.",
+      "options": [
+        "will have been",
+        "have been",
+        "will be being",
+        "had been"
+      ],
+      "correctIndex": 0,
+      "explanation": "by the end of the week 是未來，箱子是被搬，用 will have been moved。have been 只到現在；had been 是過去；will be being 不成句。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "By the time the guests arrive, we ___ the room. (clean)",
+      "answers": [
+        "will have cleaned",
+        "'ll have cleaned"
+      ],
+      "explanation": "the guests arrive 是用現在式講未來，在那之前房間就掃好了，用 will have cleaned。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "My brother ___ video games for three hours now. (play)",
+      "answers": [
+        "has been playing",
+        "'s been playing",
+        "has played",
+        "'s played"
+      ],
+      "explanation": "for three hours now 是從三小時前玩到現在，用 has been playing；has played 也對。不能用 is playing。"
+    }
+  ]
+}

@@ -1,73 +1,270 @@
 {
-  "id": "07", "unit": "B", "title": "冠詞和所有格後面是名詞",
+  "id": "07",
+  "unit": "B",
+  "title": "冠詞和所有格後面是名詞",
   "rule": "a / the / my 後面要等到名詞才算完。",
-  "steps": ["a / the / my / Tom's 後面要找到名詞", "空格後面沒有名詞：空格選名詞", "空格後面已經有名詞：空格選形容詞"],
+  "steps": [
+    "a / the / my / Tom's 後面要找到名詞",
+    "空格後面沒有名詞：空格選名詞",
+    "空格後面已經有名詞：空格選形容詞"
+  ],
   "good": "Thank you for your suggestion.",
   "bad": "Thank you for your suggest.",
+  "quick": [
+    {
+      "see": "the ___ of",
+      "pick": "選名詞，of 前面要名詞",
+      "ex": [
+        "The [success] of the event made us proud.",
+        "Please check the [length] of the report.",
+        "The [growth] of the city surprised us.",
+        "We discussed the [safety] of the new machine.",
+        "The [importance] of this job is clear."
+      ]
+    },
+    {
+      "see": "所有格＋___＋to V",
+      "pick": "名詞：decision、ability",
+      "ex": [
+        "We support her [decision] to leave.",
+        "His [failure] to call us caused a problem.",
+        "They showed their [ability] to work as a team.",
+        "Her [choice] to stay surprised us."
+      ]
+    },
+    {
+      "see": "the / 所有格＋___＋of / in",
+      "pick": "選名詞（-tion、-ment），不選 -ing",
+      "ex": [
+        "Thank you for your [invitation] to the party.",
+        "His [explanation] of the problem was clear.",
+        "Your [payment] of $50 was received.",
+        "The [arrangement] of the chairs looks good.",
+        "Her [knowledge] of Japanese is helpful."
+      ]
+    },
+    {
+      "see": "形容詞後面還有空格",
+      "pick": "選名詞，形容詞已經佔了前面的位子",
+      "ex": [
+        "Thanks for your kind [suggestion].",
+        "She made a strong [impression] on us.",
+        "There was a sharp [increase] in prices.",
+        "We had a long [conversation] about it.",
+        "We need a quick [response] from you."
+      ]
+    }
+  ],
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "We are happy with the ___.",
-      "options": ["improvement", "improve", "improved", "improves"], "correctIndex": 0,
-      "explanation": "the 後面要名詞，空格後面沒有，所以空格就是名詞 improvement。improve、improves、improved 都是動詞。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "improvement",
+        "improve",
+        "improved",
+        "improves"
+      ],
+      "correctIndex": 0,
+      "explanation": "the 後面要名詞，空格後面沒有，所以空格就是名詞 improvement。improve、improves、improved 都是動詞。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Please check the ___ of the meeting room.",
-      "options": ["locate", "located", "location", "locally"], "correctIndex": 2,
-      "explanation": "the 後面要名詞，空格後面是 of，不是名詞，所以空格放名詞 location。locate、located 是動詞；locally 是副詞。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "locate",
+        "located",
+        "location",
+        "locally"
+      ],
+      "correctIndex": 2,
+      "explanation": "the 後面要名詞，空格後面是 of，不是名詞，所以空格放名詞 location。locate、located 是動詞；locally 是副詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Ms. Wu's ___ was very helpful.",
-      "options": ["suggest", "suggested", "suggests", "suggestion"], "correctIndex": 3,
-      "explanation": "Ms. Wu's 是所有格，後面要名詞；空格後面是動詞 was，所以選名詞 suggestion。其他三個都是動詞。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "suggest",
+        "suggested",
+        "suggests",
+        "suggestion"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ms. Wu's 是所有格，後面要名詞；空格後面是動詞 was，所以選名詞 suggestion。其他三個都是動詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Thank you for your ___ reply.",
-      "options": ["quick", "quickly", "quickness", "more quickly"], "correctIndex": 0,
-      "explanation": "your 後面要名詞，但 reply 已經是名詞了，中間的空格放形容詞 quick。quickly、more quickly 是副詞；quickness 是名詞。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "quick",
+        "quickly",
+        "quickness",
+        "more quickly"
+      ],
+      "correctIndex": 0,
+      "explanation": "your 後面要名詞，但 reply 已經是名詞了，中間的空格放形容詞 quick。quickly、more quickly 是副詞；quickness 是名詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Mr. Chen is a ___ at a bank.",
-      "options": ["manage", "manager", "managers", "managing"], "correctIndex": 1,
-      "explanation": "a 後面要單數名詞 manager。manage 是動詞；managers 是複數，不能配 a；managing 不是指人的名詞。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "manage",
+        "manager",
+        "managers",
+        "managing"
+      ],
+      "correctIndex": 1,
+      "explanation": "a 後面要單數名詞 manager。manage 是動詞；managers 是複數，不能配 a；managing 不是指人的名詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "There was a long ___ between the two managers.",
-      "options": ["discuss", "discussed", "discussion", "discusses"], "correctIndex": 2,
-      "explanation": "a 後面要等到名詞，long 是形容詞不算，所以空格放名詞 discussion。discuss、discusses、discussed 都是動詞。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "discuss",
+        "discussed",
+        "discussion",
+        "discusses"
+      ],
+      "correctIndex": 2,
+      "explanation": "a 後面要等到名詞，long 是形容詞不算，所以空格放名詞 discussion。discuss、discusses、discussed 都是動詞。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "We are waiting for the manager's ___. (decide)",
-      "answers": ["decision", "decisions"],
-      "explanation": "the manager's 是所有格，後面要名詞，decide 的名詞是 decision。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "decision",
+        "decisions"
+      ],
+      "explanation": "the manager's 是所有格，後面要名詞，decide 的名詞是 decision。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "The museum has a large ___ of old coins. (collect)",
-      "answers": ["collection"],
-      "explanation": "a 後面要等到名詞，large 是形容詞不算；collect 加 -ion 變成名詞 collection。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "collection"
+      ],
+      "explanation": "a 後面要等到名詞，large 是形容詞不算；collect 加 -ion 變成名詞 collection。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "We need your ___ by Friday.",
-      "options": ["agree", "agreed", "agreement", "agrees"], "correctIndex": 2,
-      "explanation": "your 後面要名詞，-ment 結尾的 agreement。agree、agreed、agrees 都是動詞。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "agree",
+        "agreed",
+        "agreement",
+        "agrees"
+      ],
+      "correctIndex": 2,
+      "explanation": "your 後面要名詞，-ment 結尾的 agreement。agree、agreed、agrees 都是動詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The company announced its ___ to open a new store.",
-      "options": ["intend", "intention", "intended", "intentional"], "correctIndex": 1,
-      "explanation": "its 是所有格，後面要名詞 intention。intend、intended 是動詞；intentional 是形容詞。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "intend",
+        "intention",
+        "intended",
+        "intentional"
+      ],
+      "correctIndex": 1,
+      "explanation": "its 是所有格，後面要名詞 intention。intend、intended 是動詞；intentional 是形容詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Please send us a ___ of your passport.",
-      "options": ["copy", "copies", "copied", "copying"], "correctIndex": 0,
-      "explanation": "a 後面要單數名詞 copy。copies 是複數，不能配 a；copied 是過去式；copying 前面不加 a。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "copy",
+        "copies",
+        "copied",
+        "copying"
+      ],
+      "correctIndex": 0,
+      "explanation": "a 後面要單數名詞 copy。copies 是複數，不能配 a；copied 是過去式；copying 前面不加 a。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The hotel is famous for its ___ service.",
-      "options": ["person", "personally", "persons", "personal"], "correctIndex": 3,
-      "explanation": "its 後面要名詞，但 service 已經是名詞，中間放形容詞，-al 結尾的 personal。person、persons 是名詞；personally 是副詞。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "person",
+        "personally",
+        "persons",
+        "personal"
+      ],
+      "correctIndex": 3,
+      "explanation": "its 後面要名詞，但 service 已經是名詞，中間放形容詞，-al 結尾的 personal。person、persons 是名詞；personally 是副詞。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Mr. Lin's ___ at the meeting surprised everyone.",
-      "options": ["perform", "performance", "performed", "performs"], "correctIndex": 1,
-      "explanation": "Mr. Lin's 是所有格，後面要名詞，-ance 結尾的 performance。perform、performs、performed 都是動詞。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "perform",
+        "performance",
+        "performed",
+        "performs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mr. Lin's 是所有格，後面要名詞，-ance 結尾的 performance。perform、performs、performed 都是動詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The ___ of the building is over there.",
-      "options": ["enter", "entered", "entrance", "entering"], "correctIndex": 2,
-      "explanation": "the 後面要名詞，空格後面是 of，所以空格放名詞 entrance（入口）。enter、entered 是動詞；entering 是動作，不是地方。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "enter",
+        "entered",
+        "entrance",
+        "entering"
+      ],
+      "correctIndex": 2,
+      "explanation": "the 後面要名詞，空格後面是 of，所以空格放名詞 entrance（入口）。enter、entered 是動詞；entering 是動作，不是地方。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "The ___ of the new product was a big success. (introduce)",
-      "answers": ["introduction"],
-      "explanation": "the 後面要名詞，空格後面是 of，所以空格是名詞；introduce 的名詞是 introduction。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "introduction"
+      ],
+      "explanation": "the 後面要名詞，空格後面是 of，所以空格是名詞；introduce 的名詞是 introduction。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "Thank you for your quick ___. (act)",
-      "answers": ["action", "actions"],
-      "explanation": "your 後面要等到名詞，quick 是形容詞不算；act 加 -ion 變成名詞 action。" }
+      "answers": [
+        "action",
+        "actions"
+      ],
+      "explanation": "your 後面要等到名詞，quick 是形容詞不算；act 加 -ion 變成名詞 action。"
+    }
   ]
 }

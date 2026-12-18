@@ -1,73 +1,276 @@
 {
-  "id": "17", "unit": "D", "title": "成對的連接詞",
+  "id": "17",
+  "unit": "D",
+  "title": "成對的連接詞",
   "rule": "成對的字固定搭配，看到一半就找另一半。",
-  "steps": ["找句子裡成對字的其中一半", "both 配 and；either 配 or", "neither 配 nor；not only 配 but"],
+  "steps": [
+    "找句子裡成對字的其中一半",
+    "both 配 and；either 配 or",
+    "neither 配 nor；not only 配 but"
+  ],
   "good": "You can pay either by cash or by card.",
   "bad": "You can pay either by cash and by card.",
+  "quick": [
+    {
+      "see": "or、nor、but also 連兩個主詞",
+      "pick": "動詞跟著 B，就是靠近動詞的那個",
+      "ex": [
+        "Either the manager or his assistants [are] coming.",
+        "Neither the teacher nor the students [were] ready yesterday.",
+        "Either you or Tom [has] the key.",
+        "Neither the printer nor the computers [work].",
+        "Not only the staff but also the manager [was] late yesterday."
+      ]
+    },
+    {
+      "see": "both A and B 當主詞",
+      "pick": "動詞用複數",
+      "ex": [
+        "Both the hotel and the restaurant [are] near the station.",
+        "Both Mr. Lee and his wife [work] at the bank.",
+        "Both my phone and my computer [need] new batteries.",
+        "Both the price and the size [are] right for us."
+      ]
+    },
+    {
+      "see": "成對字後面的 A 和 B",
+      "pick": "兩邊長一樣：同詞性、同形式",
+      "ex": [
+        "The job is both fun and [useful].",
+        "You can either call or [email] us.",
+        "She not only sings well but also [dances] well.",
+        "He likes neither swimming nor [running]."
+      ]
+    },
+    {
+      "see": "between / whether 開頭",
+      "pick": "between…and、whether…or",
+      "ex": [
+        "You can choose between tea [and] coffee.",
+        "I don't know whether he will come [or] not.",
+        "Whether you agree [or] not, we must start.",
+        "The trip takes between three [and] four hours."
+      ]
+    },
+    {
+      "see": "句子沒有 not，要說「兩個都不」",
+      "pick": "用 neither；有 not 改 either",
+      "ex": [
+        "I have [neither] time nor money.",
+        "I don't have [either] time or money.",
+        "He can neither drive [nor] swim.",
+        "Tom can't come, and Amy can't [either]."
+      ]
+    }
+  ],
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The new office is both large ___ bright.",
-      "options": ["or", "and", "nor", "but"], "correctIndex": 1,
-      "explanation": "前面有 both，後面一定配 and。or 是配 either，nor 是配 neither，but 是配 not only。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "or",
+        "and",
+        "nor",
+        "but"
+      ],
+      "correctIndex": 1,
+      "explanation": "前面有 both，後面一定配 and。or 是配 either，nor 是配 neither，but 是配 not only。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "You can either call us ___ send an email.",
-      "options": ["or", "and", "so", "but"], "correctIndex": 0,
-      "explanation": "前面有 either，後面配 or，意思是兩個選一個。and 配 both，but 配 not only，so 不跟 either 成對。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "or",
+        "and",
+        "so",
+        "but"
+      ],
+      "correctIndex": 0,
+      "explanation": "前面有 either，後面配 or，意思是兩個選一個。and 配 both，but 配 not only，so 不跟 either 成對。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Neither the manager ___ the staff knew about the change.",
-      "options": ["and", "but", "so", "nor"], "correctIndex": 3,
-      "explanation": "前面有 Neither，後面配 nor，意思是兩個都沒有。and 配 both，but 配 not only，so 不成對。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "and",
+        "but",
+        "so",
+        "nor"
+      ],
+      "correctIndex": 3,
+      "explanation": "前面有 Neither，後面配 nor，意思是兩個都沒有。and 配 both，but 配 not only，so 不成對。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The product is not only cheap ___ easy to use.",
-      "options": ["and also", "or", "but also", "nor"], "correctIndex": 2,
-      "explanation": "前面有 not only，後面配 but also。nor 配 neither，or 配 either，and also 不跟 not only 成對。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "and also",
+        "or",
+        "but also",
+        "nor"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面有 not only，後面配 but also。nor 配 neither，or 配 either，and also 不跟 not only 成對。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "___ Mr. Lee and Ms. Wang will attend the meeting.",
-      "options": ["Both", "Either", "Neither", "Not only"], "correctIndex": 0,
-      "explanation": "後面有 and，前面配 Both。Either 要配 or，Neither 要配 nor，Not only 要配 but also。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "Both",
+        "Either",
+        "Neither",
+        "Not only"
+      ],
+      "correctIndex": 0,
+      "explanation": "後面有 and，前面配 Both。Either 要配 or，Neither 要配 nor，Not only 要配 but also。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The store is open between 9 a.m. ___ 6 p.m.",
-      "options": ["to", "and", "or", "until"], "correctIndex": 1,
-      "explanation": "between 也是成對的字，固定配 and。to 是配 from（from 9 to 6），or 和 until 都不跟 between 成對。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "to",
+        "and",
+        "or",
+        "until"
+      ],
+      "correctIndex": 1,
+      "explanation": "between 也是成對的字，固定配 and。to 是配 from（from 9 to 6），or 和 until 都不跟 between 成對。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "Not only the price ___ also the quality matters. (and / but)",
-      "answers": ["but"],
-      "explanation": "前面有 Not only，後面配 but also，這裡 also 已經寫好了，只缺 but。and 是配 both。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "but"
+      ],
+      "explanation": "前面有 Not only，後面配 but also，這裡 also 已經寫好了，只缺 but。and 是配 both。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "She speaks ___ English and Japanese at work. (both / either)",
-      "answers": ["both"],
-      "explanation": "後面有 and，講兩種都會，用 both。either 要配 or，是兩個選一個。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "both"
+      ],
+      "explanation": "後面有 and，講兩種都會，用 both。either 要配 or，是兩個選一個。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Visitors can pay ___ by cash or by credit card.",
-      "options": ["both", "either", "neither", "between"], "correctIndex": 1,
-      "explanation": "後面有 or，前面配 either。both 要配 and，neither 要配 nor，between 也是配 and。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "both",
+        "either",
+        "neither",
+        "between"
+      ],
+      "correctIndex": 1,
+      "explanation": "後面有 or，前面配 either。both 要配 and，neither 要配 nor，between 也是配 and。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Neither the email ___ the phone call was answered.",
-      "options": ["nor", "and", "but", "also"], "correctIndex": 0,
-      "explanation": "前面有 Neither，後面配 nor。and 配 both，but 配 not only，also 不能單獨接兩個名詞。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "nor",
+        "and",
+        "but",
+        "also"
+      ],
+      "correctIndex": 0,
+      "explanation": "前面有 Neither，後面配 nor。and 配 both，but 配 not only，also 不能單獨接兩個名詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The hotel is ___ clean and close to the station.",
-      "options": ["either", "neither", "between", "both"], "correctIndex": 3,
-      "explanation": "後面有 and，前面配 both，表示兩個優點都有。either 配 or，neither 配 nor，between 後面要放兩個端點。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "either",
+        "neither",
+        "between",
+        "both"
+      ],
+      "correctIndex": 3,
+      "explanation": "後面有 and，前面配 both，表示兩個優點都有。either 配 or，neither 配 nor，between 後面要放兩個端點。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Ms. Lin not only wrote the report ___ presented it.",
-      "options": ["and", "nor", "but also", "either"], "correctIndex": 2,
-      "explanation": "前面有 not only，後面配 but also。and 配 both，nor 配 neither，either 要放在 or 前面。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "and",
+        "nor",
+        "but also",
+        "either"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面有 not only，後面配 but also。and 配 both，nor 配 neither，either 要放在 or 前面。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The meeting will be held between Monday ___ Wednesday.",
-      "options": ["to", "through", "with", "and"], "correctIndex": 3,
-      "explanation": "between 固定配 and。to 要配 from，through 和 with 都不跟 between 成對。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "to",
+        "through",
+        "with",
+        "and"
+      ],
+      "correctIndex": 3,
+      "explanation": "between 固定配 and。to 要配 from，through 和 with 都不跟 between 成對。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "___ the manager nor her assistant was in the office.",
-      "options": ["Either", "Both", "Neither", "Whether"], "correctIndex": 2,
-      "explanation": "後面有 nor，前面配 Neither。Either 配 or，Both 配 and，Whether 也是配 or。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "Either",
+        "Both",
+        "Neither",
+        "Whether"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面有 nor，前面配 Neither。Either 配 or，Both 配 and，Whether 也是配 or。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "Staff may take either the bus ___ the train. (or / and)",
-      "answers": ["or"],
-      "explanation": "前面有 either，後面配 or，兩種選一種。and 是配 both。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "or"
+      ],
+      "explanation": "前面有 either，後面配 or，兩種選一種。and 是配 both。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "The plan is ___ only cheap but also safe. (not / no)",
-      "answers": ["not"],
-      "explanation": "後面有 but also，前面配 not only。這個組合固定用 not，不用 no。" }
+      "answers": [
+        "not"
+      ],
+      "explanation": "後面有 but also，前面配 not only。這個組合固定用 not，不用 no。"
+    }
   ]
 }

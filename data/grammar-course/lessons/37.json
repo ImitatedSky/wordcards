@@ -1,0 +1,291 @@
+{
+  "id": "37",
+  "unit": "G",
+  "title": "動詞＋人＋to V",
+  "rule": "ask、allow 這類動詞＋人＋to V。",
+  "steps": [
+    "ask、allow、remind + 人 → to V",
+    "avoid、consider、mind → V-ing",
+    "be asked、be allowed 也接 to V"
+  ],
+  "good": "The manager asked us to come early.",
+  "bad": "The manager asked us come early.",
+  "quick": [
+    {
+      "see": "ask、tell、want、remind + 人",
+      "pick": "人後面接 to V",
+      "ex": [
+        "Please remind Mr. Lin [to call] the customer.",
+        "The boss told me [to check] the numbers again.",
+        "We want all workers [to attend] the training.",
+        "Can you ask Amy [to send] me the file?",
+        "The new system allows users [to pay] by phone.",
+        "Ms. Wu invited everyone [to stay] for dinner."
+      ]
+    },
+    {
+      "see": "enable、advise、force",
+      "pick": "也是 + 人 + to V",
+      "ex": [
+        "The new system enables you [to work] from home.",
+        "We advise all guests [to keep] their room keys.",
+        "He persuaded his boss [to try] the new plan.",
+        "The rain forced us [to stay] inside.",
+        "The manager urged everyone [to be] careful."
+      ]
+    },
+    {
+      "see": "be asked、be allowed",
+      "pick": "被動也接 to V",
+      "ex": [
+        "You are required [to show] your ID.",
+        "We were asked [to leave] the room.",
+        "Workers are not allowed [to eat] at their desks.",
+        "All employees are encouraged [to join] the event.",
+        "Guests are reminded [to check] out by noon."
+      ]
+    },
+    {
+      "see": "avoid、consider、mind、risk",
+      "pick": "後面接 V-ing",
+      "ex": [
+        "We are considering [hiring] two more people.",
+        "Please avoid [using] your phone while driving.",
+        "Do you mind [waiting] a few minutes?",
+        "They put off [making] a decision until May.",
+        "Don't risk [losing] your job over this.",
+        "He can't imagine [working] anywhere else."
+      ]
+    },
+    {
+      "see": "let / make / have + 人",
+      "pick": "原形，不加 to（第 15 課）",
+      "ex": [
+        "The boss let us [leave] early today.",
+        "She made me [do] the whole report again.",
+        "I'll have my assistant [call] you.",
+        "Don't let the meeting [run] too long."
+      ]
+    },
+    {
+      "see": "would like、expect + 人",
+      "pick": "也是 + 人 + to V",
+      "ex": [
+        "I'd like you [to meet] our new manager.",
+        "We expect prices [to go] up next year.",
+        "I need you [to sign] here, please.",
+        "Do you want me [to help] you?"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Our boss allowed us ___ home early on Friday.",
+      "options": [
+        "go",
+        "to go",
+        "going",
+        "went"
+      ],
+      "correctIndex": 1,
+      "explanation": "allow + 人後面接 to V，用 to go。go 是 let 才用的；going、went 都不能接在 allow us 後面。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Ms. Chen reminded me ___ the door before I left.",
+      "options": [
+        "to lock",
+        "lock",
+        "locking",
+        "locked"
+      ],
+      "correctIndex": 0,
+      "explanation": "remind + 人後面接 to V，用 to lock。lock 少了 to；locking、locked 不能接在 remind me 後面。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We are considering ___ a new office in Kaohsiung.",
+      "options": [
+        "open",
+        "to open",
+        "opened",
+        "opening"
+      ],
+      "correctIndex": 3,
+      "explanation": "consider 後面接 V-ing，用 opening。consider 不接 to V，也不接原形或過去式。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The company encourages employees ___ the stairs.",
+      "options": [
+        "using",
+        "use",
+        "to use",
+        "used"
+      ],
+      "correctIndex": 2,
+      "explanation": "encourage + 人後面接 to V，用 to use。use 少了 to；using、used 不能接在 encourage employees 後面。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Guests are not allowed ___ in the rooms.",
+      "options": [
+        "smoke",
+        "to smoke",
+        "smoking",
+        "smoked"
+      ],
+      "correctIndex": 1,
+      "explanation": "be allowed 是被動，後面還是接 to V，用 to smoke。smoke 少了 to；smoking、smoked 不能接在 be allowed 後面。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "They invited me ___ their team.",
+      "options": [
+        "joining",
+        "join",
+        "to join",
+        "joined"
+      ],
+      "correctIndex": 2,
+      "explanation": "invite + 人後面接 to V，用 to join。join 少了 to；joining、joined 不能接在 invited me 後面。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The teacher told us ___ quiet. (be)",
+      "answers": [
+        "to be"
+      ],
+      "explanation": "tell + 人後面接 to V，寫 to be。不能只寫 be。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Have you considered ___ to a bigger office? (move)",
+      "answers": [
+        "moving"
+      ],
+      "explanation": "consider 後面接 V-ing，寫 moving，不能寫 to move。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The new rule requires all drivers ___ a seat belt.",
+      "options": [
+        "wear",
+        "to wear",
+        "wearing",
+        "wore"
+      ],
+      "correctIndex": 1,
+      "explanation": "require + 人後面接 to V，用 to wear。wear 少了 to；wearing、wore 不能接在 require all drivers 後面。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Mr. Lin delayed ___ the email until he got more facts.",
+      "options": [
+        "send",
+        "sent",
+        "to send",
+        "sending"
+      ],
+      "correctIndex": 3,
+      "explanation": "delay 後面接 V-ing，用 sending。delay 不接 to V，也不接原形或過去式。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "My doctor advised me ___ less sugar.",
+      "options": [
+        "to eat",
+        "eat",
+        "eating",
+        "ate"
+      ],
+      "correctIndex": 0,
+      "explanation": "advise + 人後面接 to V，用 to eat。eat 少了 to；eating、ate 不能接在 advised me 後面。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Employees are expected ___ their own computers.",
+      "options": [
+        "bringing",
+        "bring",
+        "to bring",
+        "brought"
+      ],
+      "correctIndex": 2,
+      "explanation": "be expected 後面接 to V，用 to bring。bring 少了 to；bringing、brought 不能接在 be expected 後面。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Would you mind ___ the meeting to 3 p.m.?",
+      "options": [
+        "moving",
+        "to move",
+        "move",
+        "moved"
+      ],
+      "correctIndex": 0,
+      "explanation": "mind 後面接 V-ing，用 moving。mind 不接 to V，也不接原形或過去式。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The manager ___ us to finish the report by noon.",
+      "options": [
+        "made",
+        "let",
+        "had",
+        "asked"
+      ],
+      "correctIndex": 3,
+      "explanation": "空格後面是人 + to V，只有 asked 可以。made、let、had + 人後面接原形，不加 to。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Our manager encouraged me ___ for the new job. (apply)",
+      "answers": [
+        "to apply"
+      ],
+      "explanation": "encourage + 人後面接 to V，寫 to apply。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "You should avoid ___ personal calls at work. (make)",
+      "answers": [
+        "making"
+      ],
+      "explanation": "avoid 後面接 V-ing，寫 making，不能寫 to make。"
+    }
+  ]
+}

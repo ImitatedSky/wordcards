@@ -1,73 +1,287 @@
 {
-  "id": "19", "unit": "D", "title": "if / when 子句不用 will",
+  "id": "19",
+  "unit": "D",
+  "title": "if / when 子句不用 will",
   "rule": "if、when 當「如果、等到」用，後面不加 will。",
-  "steps": ["找 if、when、before、after、until", "它後面那句用現在式，不加 will", "另一句講未來才用 will"],
+  "steps": [
+    "找 if、when、before、after、until",
+    "它後面那句用現在式，不加 will",
+    "另一句講未來才用 will"
+  ],
   "good": "If it rains tomorrow, we will stay home.",
   "bad": "If it will rain tomorrow, we will stay home.",
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "If it ___ tomorrow, we will cancel the trip.",
-      "options": ["will rain", "rains", "rained", "raining"], "correctIndex": 1,
-      "explanation": "if 後面講明天的事也用現在式 rains，will 留給另一半。will rain 是最常見的錯；rained 是過去；raining 前面少了 is。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "will rain",
+        "rains",
+        "rained",
+        "raining"
+      ],
+      "correctIndex": 1,
+      "explanation": "if 後面講明天的事也用現在式 rains，will 留給另一半。will rain 是最常見的錯；rained 是過去；raining 前面少了 is。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "When Ms. Chen ___ next Monday, I will give her the report.",
-      "options": ["returns", "will return", "returned", "returning"], "correctIndex": 0,
-      "explanation": "when 那一半用現在式，Ms. Chen 是單數，動詞加 s。will return 錯在 when 後面不加 will；returned 是過去；returning 不是動詞。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "returns",
+        "will return",
+        "returned",
+        "returning"
+      ],
+      "correctIndex": 0,
+      "explanation": "when 那一半用現在式，Ms. Chen 是單數，動詞加 s。will return 錯在 when 後面不加 will；returned 是過去；returning 不是動詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Please wait here until the manager ___ back.",
-      "options": ["will come", "came", "comes", "coming"], "correctIndex": 2,
-      "explanation": "until 後面那句也是用現在式 comes。will come 多了 will；came 是過去；coming 不能單獨當動詞。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "will come",
+        "came",
+        "comes",
+        "coming"
+      ],
+      "correctIndex": 2,
+      "explanation": "until 後面那句也是用現在式 comes。will come 多了 will；came 是過去；coming 不能單獨當動詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "If the price goes down next month, more people ___ this product.",
-      "options": ["buys", "bought", "buying", "will buy"], "correctIndex": 3,
-      "explanation": "if 那半已經用現在式 goes，空格在另一半，講下個月要用 will buy。buys 單複數不對；bought 是過去；buying 不是動詞。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "buys",
+        "bought",
+        "buying",
+        "will buy"
+      ],
+      "correctIndex": 3,
+      "explanation": "if 那半已經用現在式 goes，空格在另一半，講下個月要用 will buy。buys 單複數不對；bought 是過去；buying 不是動詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "As soon as the meeting ___, we will send you the notes.",
-      "options": ["will end", "ended", "ending", "ends"], "correctIndex": 3,
-      "explanation": "as soon as（一…就）跟 when 一樣，後面用現在式 ends。will end 多了 will；ended 是過去；ending 不是動詞。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "will end",
+        "ended",
+        "ending",
+        "ends"
+      ],
+      "correctIndex": 3,
+      "explanation": "as soon as（一…就）跟 when 一樣，後面用現在式 ends。will end 多了 will；ended 是過去；ending 不是動詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Unless the rain ___ soon, we will go home.",
-      "options": ["will stop", "stops", "stopped", "stopping"], "correctIndex": 1,
-      "explanation": "unless（除非）等於 if not，後面一樣用現在式 stops。will stop 多了 will；stopped 是過去；stopping 不是動詞。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "will stop",
+        "stops",
+        "stopped",
+        "stopping"
+      ],
+      "correctIndex": 1,
+      "explanation": "unless（除非）等於 if not，後面一樣用現在式 stops。will stop 多了 will；stopped 是過去；stopping 不是動詞。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "If Mr. Lin ___ late tomorrow, we will start without him. (be)",
-      "answers": ["is"],
-      "explanation": "if 後面講明天也用現在式，Mr. Lin 是單數，be 動詞用 is，不寫 will be。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "is"
+      ],
+      "explanation": "if 後面講明天也用現在式，Mr. Lin 是單數，be 動詞用 is，不寫 will be。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "We will send the bill after the order ___ next week. (arrive)",
-      "answers": ["arrives", "has arrived"],
-      "explanation": "after 後面那句用現在式，order 單數所以是 arrives（寫 has arrived 也對），不能寫 will arrive。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "arrives",
+        "has arrived"
+      ],
+      "explanation": "after 後面那句用現在式，order 單數所以是 arrives（寫 has arrived 也對），不能寫 will arrive。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "If you ___ any questions later, I will answer them.",
-      "options": ["will have", "had", "having", "have"], "correctIndex": 3,
-      "explanation": "if 那一半用現在式 have，will 已經在後半。will have 多了 will；had 是過去；having 不是動詞。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "will have",
+        "had",
+        "having",
+        "have"
+      ],
+      "correctIndex": 3,
+      "explanation": "if 那一半用現在式 have，will 已經在後半。will have 多了 will；had 是過去；having 不是動詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "We will start the meeting when everyone ___.",
-      "options": ["arrives", "will arrive", "arrived", "arriving"], "correctIndex": 0,
-      "explanation": "when 那一半用現在式，everyone 算單數，用 arrives。will arrive 多了 will；arrived 是過去；arriving 不是動詞。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "arrives",
+        "will arrive",
+        "arrived",
+        "arriving"
+      ],
+      "correctIndex": 0,
+      "explanation": "when 那一半用現在式，everyone 算單數，用 arrives。will arrive 多了 will；arrived 是過去；arriving 不是動詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "After Mr. Wu ___ the contract tomorrow, we will begin the work.",
-      "options": ["will sign", "signed", "signs", "signing"], "correctIndex": 2,
-      "explanation": "after 後面那句講明天也用現在式 signs。will sign 多了 will；signed 是過去，和 tomorrow 不合；signing 不是動詞。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "will sign",
+        "signed",
+        "signs",
+        "signing"
+      ],
+      "correctIndex": 2,
+      "explanation": "after 後面那句講明天也用現在式 signs。will sign 多了 will；signed 是過去，和 tomorrow 不合；signing 不是動詞。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "If the weather is good this weekend, we ___ to the beach.",
-      "options": ["goes", "will go", "went", "going"], "correctIndex": 1,
-      "explanation": "if 那半已經是現在式 is，空格在另一半，講這個週末用 will go。goes 單複數不對；went 是過去；going 不是動詞。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "goes",
+        "will go",
+        "went",
+        "going"
+      ],
+      "correctIndex": 1,
+      "explanation": "if 那半已經是現在式 is，空格在另一半，講這個週末用 will go。goes 單複數不對；went 是過去；going 不是動詞。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "I will not leave until the work ___ done.",
-      "options": ["will be", "was", "being", "is"], "correctIndex": 3,
-      "explanation": "until 後面那句用現在式 is。will be 多了 will；was 是過去；being 不能單獨當動詞。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "will be",
+        "was",
+        "being",
+        "is"
+      ],
+      "correctIndex": 3,
+      "explanation": "until 後面那句用現在式 is。will be 多了 will；was 是過去；being 不能單獨當動詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Once the store ___ next month, it will sell fresh bread.",
-      "options": ["will open", "opened", "opens", "open"], "correctIndex": 2,
-      "explanation": "once（一旦）跟 when 一樣，後面用現在式；store 單數所以是 opens。will open 多了 will；opened 是過去；open 少了 s。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "will open",
+        "opened",
+        "opens",
+        "open"
+      ],
+      "correctIndex": 2,
+      "explanation": "once（一旦）跟 when 一樣，後面用現在式；store 單數所以是 opens。will open 多了 will；opened 是過去；open 少了 s。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "If the meeting ___ late tonight, I will take a taxi. (end)",
-      "answers": ["ends"],
-      "explanation": "if 後面講今晚的事也用現在式，meeting 單數，寫 ends，不寫 will end。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "ends"
+      ],
+      "explanation": "if 後面講今晚的事也用現在式，meeting 單數，寫 ends，不寫 will end。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "She will call you when she ___ free tomorrow. (be)",
-      "answers": ["is"],
-      "explanation": "when 那一半用現在式，she 配 is，不寫 will be。" }
+      "answers": [
+        "is"
+      ],
+      "explanation": "when 那一半用現在式，she 配 is，不寫 will be。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "as soon as、once、unless",
+      "pick": "跟 if 一樣，用現在式不加 will",
+      "ex": [
+        "I will call you as soon as I [get] home.",
+        "Once you [finish] the form, give it to Amy.",
+        "We will eat outside unless it [rains].",
+        "Take an umbrella in case it [rains] later.",
+        "I will wait here till the bus [comes]."
+      ]
+    },
+    {
+      "see": "by the time、next time",
+      "pick": "也是時間子句，用現在式",
+      "ex": [
+        "By the time you [arrive], I will be ready.",
+        "The next time you [come], bring your sister.",
+        "Next time it [snows], we will go skiing.",
+        "Every time the boss [calls], I answer at once."
+      ]
+    },
+    {
+      "see": "know、wonder + if / when",
+      "pick": "是「是否、何時」，講未來可以用 will",
+      "ex": [
+        "I don't know if he [will come] tomorrow.",
+        "I am not sure if Amy [will join] us tonight.",
+        "I wonder if it [will rain] this weekend.",
+        "I wonder when he [will reply] to my email."
+      ]
+    },
+    {
+      "see": "另一半是 please、命令句或 can",
+      "pick": "if、when 那半照樣用現在式",
+      "ex": [
+        "If you [see] Tom, please say hello.",
+        "If the printer [breaks], call the IT office.",
+        "When you [finish], you can go home.",
+        "If anyone [asks], tell them I am out."
+      ]
+    },
+    {
+      "see": "主詞單數，選項有 will 和現在式",
+      "pick": "選現在式，記得加 s",
+      "ex": [
+        "When the boss [arrives], we will start.",
+        "If the price [goes] up, we will buy less.",
+        "As soon as the bell [rings], the class will end.",
+        "Unless she [calls] first, I will not wait."
+      ]
+    },
+    {
+      "see": "另一半是 would",
+      "pick": "那是假設，if 用過去式（第 20 課）",
+      "ex": [
+        "If I [had] a car, I would drive to work.",
+        "If it [were] sunny, we would go out.",
+        "If she [knew] the way, she would tell us.",
+        "If we [lived] closer, we would visit more often."
+      ]
+    }
   ]
 }

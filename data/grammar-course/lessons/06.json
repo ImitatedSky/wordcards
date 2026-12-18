@@ -4,6 +4,45 @@
   "steps": ["把空格拿掉，看句子還完不完整", "完整、後面又不是名詞：選 -ly 副詞", "常見位置：動詞前後、be 和 p.p. 中間、句尾"],
   "good": "Please read the contract carefully.",
   "bad": "Please read the contract careful.",
+  "quick": [
+    { "see": "seem / look / feel 後面", "pick": "選形容詞，不選 -ly",
+      "ex": [
+        "The new manager seems [friendly].",
+        "This soup smells [good].",
+        "Everyone looked [tired] after the trip.",
+        "The streets stay [busy] all day.",
+        "The weather turned [cold] last night."
+      ] },
+    { "see": "keep / find＋東西＋___", "pick": "選形容詞，形容前面那個東西",
+      "ex": [
+        "Please keep the office [clean].",
+        "We found the new chairs [comfortable].",
+        "The news made everyone [happy].",
+        "Please keep your answers [short]."
+      ] },
+    { "see": "hard / late 和加 -ly 的", "pick": "-ly 版意思不同：hardly＝幾乎不",
+      "ex": [
+        "She studied [hard] for the test.",
+        "Please don't come [late] tomorrow.",
+        "I could [hardly] hear you on the phone.",
+        "Have you talked to Ms. Lin [lately]?",
+        "He drives too [fast]."
+      ] },
+    { "see": "句首空格＋逗號", "pick": "副詞修飾整句：Unfortunately,",
+      "ex": [
+        "[Unfortunately], the flight was delayed.",
+        "[Fortunately], nobody was hurt.",
+        "[Surprisingly], the old printer still works.",
+        "[Luckily], we found the missing file."
+      ] },
+    { "see": "空格後面是數字", "pick": "副詞：nearly、almost",
+      "ex": [
+        "[Approximately] 200 people came to the event.",
+        "The trip takes [nearly] three hours.",
+        "We have [almost] 50 new orders.",
+        "The meeting lasted [exactly] one hour."
+      ] }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "Mr. Lee ___ answered all the questions.",

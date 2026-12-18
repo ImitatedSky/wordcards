@@ -1,10 +1,12 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import { render, renderHook, screen, act } from '@testing-library/react'
 import type { ReactNode } from 'react'
-import { MemoryRouter } from 'react-router-dom'
+import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { StorageProvider } from '@/storage/StorageProvider'
 import { IndexedDBStorage } from '@/storage/indexedDBStorage'
 import { GrammarPage } from '@/pages/GrammarPage'
+import { CourseLessonPage } from '@/pages/CourseLessonPage'
+import { CoursePart5Page } from '@/pages/CoursePart5Page'
 import { buildPractice, buildReview, isLessonDone, PROGRESS_KEY, toCourse, type Progress } from './course'
 import { useCourseSession } from './useCourseSession'
 
@@ -143,6 +145,70 @@ describe('with storage', () => {
     expect(screen.getByRole('heading', { name: '詞性' })).toBeInTheDocument()
     expect(screen.getAllByLabelText('已完成')).toHaveLength(1)
     expect(screen.getByRole('radio', { name: '課程' })).toBeChecked()
+  })
+
+  it('course page offers a jump to the advanced units while still on the basics', async () => {
+    raw.units = [...UNITS, { id: 'G', title: '多益必考' }]
+    raw.lessons = [rawLesson('01', 'A'), rawLesson('29', 'G'), rawLesson('30', 'G')]
+    await storage.setMeta(PROGRESS_KEY, learnDone('29'))
+    render(<GrammarPage />, { wrapper })
+
+    expect(await screen.findByRole('link', { name: '直接從多益、高中開始' })).toHaveAttribute('href', '/grammar/course/30')
+    expect(screen.getByRole('link', { name: '多益 Part 5 速解' })).toHaveAttribute('href', '/grammar/course/part5')
+  })
+
+  it('lesson page shows quick cues with the answer bold and no brackets', async () => {
+    raw.units = UNITS
+    raw.lessons = [
+      {
+        ...rawLesson('01', 'A'),
+        quick: [{ see: '看到 If + had p.p.', pick: '主句用 would have p.p.', ex: ['If you [had told] me, I would have helped.'] }],
+      },
+    ]
+    render(
+      <MemoryRouter initialEntries={['/grammar/course/01']}>
+        <StorageProvider storage={storage}>
+          <Routes>
+            <Route path="/grammar/course/:lessonId" element={<CourseLessonPage />} />
+          </Routes>
+        </StorageProvider>
+      </MemoryRouter>,
+    )
+
+    expect(await screen.findByRole('heading', { name: '快速解題' })).toBeInTheDocument()
+    expect(screen.getByText('看到 If + had p.p.')).toBeInTheDocument()
+    const answer = screen.getByText('had told')
+    expect(answer.tagName).toBe('STRONG')
+    expect(answer.parentElement).toHaveTextContent('If you had told me, I would have helped.')
+    expect(screen.queryByText(/\[/)).toBeNull()
+    expect(screen.getByRole('link', { name: '練習' })).toBeInTheDocument()
+  })
+
+  it('lesson page renders without quick data', async () => {
+    raw.units = UNITS
+    raw.lessons = [rawLesson('01', 'A')]
+    render(
+      <MemoryRouter initialEntries={['/grammar/course/01']}>
+        <StorageProvider storage={storage}>
+          <Routes>
+            <Route path="/grammar/course/:lessonId" element={<CourseLessonPage />} />
+          </Routes>
+        </StorageProvider>
+      </MemoryRouter>,
+    )
+    expect(await screen.findByRole('link', { name: '練習' })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: '快速解題' })).toBeNull()
+  })
+
+  it('part 5 page links only to lessons that exist', async () => {
+    raw.units = UNITS
+    raw.lessons = [rawLesson('04', 'B')]
+    render(<CoursePart5Page />, { wrapper })
+
+    expect(await screen.findByRole('link', { name: '第 04 課 課名04' })).toHaveAttribute('href', '/grammar/course/04')
+    expect(screen.getByText('05').tagName).toBe('SPAN')
+    expect(screen.queryByRole('link', { name: /第 05 課/ })).toBeNull()
+    expect(screen.getByRole('link', { name: '單字' })).toHaveAttribute('href', '/vocab')
   })
 
   it('course page renders with zero lessons', async () => {

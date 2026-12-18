@@ -69,8 +69,8 @@ export function split(word: string, index: Entry[]): Piece[] {
         if (e.type === 'suffix' && i === 0) continue
         // Short roots match by accident ("a", "it"), so they earn little.
         const rootBonus = e.type === 'root' ? (e.weak ? -0.5 : L >= 3 ? 3 : -1) : 0
-        // 同一拼法有兩個意思（sol 單獨／太陽）時，例字裡有這個字的那筆優先
-        const listed = e.examples.includes(w) ? 0.1 : 0
+        // 例字是查證過的：這個字列在哪個零件底下，就用那個零件（也分得開 sol 單獨／太陽）
+        const listed = e.examples.includes(w) ? 6 : 0
         const gain = L * 2 - 1.5 + rootBonus - (L === 1 && e.type !== 'suffix' ? 2 : 0) + listed
         go(i + L, z, { part: e.form, type: e.type, meaning: e.meaning, examples: e.examples }, gain)
       }

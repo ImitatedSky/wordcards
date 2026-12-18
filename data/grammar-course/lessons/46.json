@@ -1,0 +1,281 @@
+{
+  "id": "46",
+  "unit": "H",
+  "title": "whatever / whoever / no matter",
+  "rule": "-ever 可當主詞受詞，no matter 不行。",
+  "steps": [
+    "後面缺東西 whatever，缺人 whoever",
+    "後面完整：時間 whenever，地方 wherever",
+    "However 後面先接形容詞或副詞，再接句子"
+  ],
+  "good": "However hard he tries, he cannot win.",
+  "bad": "However he tries hard, he cannot win.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "You can take ___ you want from the fridge.",
+      "options": [
+        "whoever",
+        "whatever",
+        "wherever",
+        "no matter what"
+      ],
+      "correctIndex": 1,
+      "explanation": "want 後面缺東西，用 whatever（任何你要的東西），當 take 的受詞。no matter what 不能當受詞；whoever 給人；wherever 後面要完整句。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ breaks the rules will be punished.",
+      "options": [
+        "Whatever",
+        "Wherever",
+        "Whenever",
+        "Whoever"
+      ],
+      "correctIndex": 3,
+      "explanation": "breaks 前面缺主詞，會被處罰的是人，用 Whoever（任何人）。Whatever 給東西；Wherever、Whenever 後面要完整句。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ busy she is, she always calls her mom.",
+      "options": [
+        "However",
+        "No matter",
+        "Whatever",
+        "How"
+      ],
+      "correctIndex": 0,
+      "explanation": "空格後面緊接形容詞 busy，「不管多忙」用 However。No matter 後面要加 how；Whatever 不接形容詞；How 開頭不能當「不管」。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Call me ___ you have a question.",
+      "options": [
+        "whatever",
+        "whoever",
+        "however",
+        "whenever"
+      ],
+      "correctIndex": 3,
+      "explanation": "you have a question 很完整，意思是「每當」，用 whenever。whatever、whoever 後面要缺東西；however 後面要先接形容詞或副詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ you do, never tell her the truth.",
+      "options": [
+        "What",
+        "That",
+        "Whatever",
+        "Which"
+      ],
+      "correctIndex": 2,
+      "explanation": "句首加逗號，意思是「不管你做什麼」，用 Whatever（＝No matter what）。What 只能當「…的東西」，不能當「不管」；That、Which 放進去句子不通。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Give this note to ___ answers the phone.",
+      "options": [
+        "whomever",
+        "whoever",
+        "whatever",
+        "anyone"
+      ],
+      "correctIndex": 1,
+      "explanation": "answers 前面缺主詞，是人，用 whoever。別看到 to 就選 whomever，它不能當主詞；whatever 給東西；anyone 後面還要加 who。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "No matter ___ you say, I won't change my mind. (what / how / where)",
+      "answers": [
+        "what"
+      ],
+      "explanation": "say 後面缺受詞，「不管你說什麼」用 no matter what。how、where 後面要完整句，say 少了受詞。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "You can come ___ you are free. (whenever / whatever / whoever)",
+      "answers": [
+        "whenever"
+      ],
+      "explanation": "you are free 很完整，講時間，「你有空的時候都可以」用 whenever。whatever、whoever 後面要缺東西。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I'll follow you ___ you go.",
+      "options": [
+        "whatever",
+        "wherever",
+        "whoever",
+        "what"
+      ],
+      "correctIndex": 1,
+      "explanation": "you go 很完整，講地方，「你去哪我就跟到哪」用 wherever。whatever、whoever、what 後面都要缺東西。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ calls, tell them I'm in a meeting.",
+      "options": [
+        "Whomever",
+        "Anyone",
+        "Whatever",
+        "Whoever"
+      ],
+      "correctIndex": 3,
+      "explanation": "calls 前面缺主詞，打電話的是人，用 Whoever（不管誰）。Whomever 不能當主詞；Anyone 後面要加 who；Whatever 給東西。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "No matter ___ difficult the job is, we must finish it.",
+      "options": [
+        "what",
+        "which",
+        "when",
+        "how"
+      ],
+      "correctIndex": 3,
+      "explanation": "空格後面緊接形容詞 difficult，「不管多難」用 no matter how。what、which 不接形容詞；when 後面要完整句。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ you buy here comes with a free bag.",
+      "options": [
+        "Whatever",
+        "Whoever",
+        "Wherever",
+        "No matter what"
+      ],
+      "correctIndex": 0,
+      "explanation": "整段 ___ you buy here 是 comes 的主詞，buy 缺東西，用 Whatever。No matter what 不能當主詞；Whoever 給人；Wherever 後面要完整句。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "She gets nervous ___ the boss calls her.",
+      "options": [
+        "whatever",
+        "whoever",
+        "whenever",
+        "what"
+      ],
+      "correctIndex": 2,
+      "explanation": "the boss calls her 很完整，「每次老闆找她」用 whenever。whatever、whoever、what 後面都要缺東西。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ problems you have, you can tell me.",
+      "options": [
+        "However",
+        "Whatever",
+        "Whoever",
+        "What"
+      ],
+      "correctIndex": 1,
+      "explanation": "後面接名詞 problems，「不管你有什麼問題」用 Whatever。However 接形容詞或副詞；Whoever 給人；What 不能當「不管」。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "___ comes late will have to stand. (whoever / whatever / whenever)",
+      "answers": [
+        "whoever"
+      ],
+      "explanation": "comes 前面缺主詞，遲到的是人，用 Whoever。whatever 給東西；whenever 後面要完整句。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Never open the door, no matter ___ knocks. (who / what / when)",
+      "answers": [
+        "who"
+      ],
+      "explanation": "knocks 前面缺主詞，敲門的是人，「不管是誰」用 no matter who。what 給東西；when 後面要完整句。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "No matter ___",
+      "pick": "缺東西 what，缺人 who，接形容詞 how",
+      "ex": [
+        "No matter [what] you say, I will not go.",
+        "No matter [who] calls, do not answer.",
+        "No matter [how] tired I am, I cook dinner.",
+        "No matter [who] you ask, the answer is the same.",
+        "No matter [what] happens, stay calm.",
+        "No matter [how] much it costs, I'll buy it."
+      ]
+    },
+    {
+      "see": "句首「不管…」＋逗號，不用 What",
+      "pick": "Whatever＝No matter what",
+      "ex": [
+        "[Whatever] you do, do not be late.",
+        "[Whatever] happens, I'm on your side.",
+        "[Whatever] they pay you, it's not enough.",
+        "[Whatever] you decide, I will support you.",
+        "[Whatever] you choose, keep the receipt."
+      ]
+    },
+    {
+      "see": "___＋動詞，指「任何人」",
+      "pick": "whoever，不用 whomever",
+      "ex": [
+        "[Whoever] wins will get a prize.",
+        "Give it to [whoever] asks first.",
+        "[Whoever] finishes first can go home.",
+        "The job goes to [whoever] has the best score.",
+        "[Whoever] took my pen, please give it back."
+      ]
+    },
+    {
+      "see": "___＋形容詞／副詞＋主詞＋動詞",
+      "pick": "However（＝No matter how）",
+      "ex": [
+        "[However] hard I try, I can't sleep.",
+        "[However] late it is, call me.",
+        "[However] rich he is, he is not happy.",
+        "[However] busy you are, eat breakfast.",
+        "[However] much it rains, the game goes on."
+      ]
+    },
+    {
+      "see": "完整句，意思是「每次…」",
+      "pick": "whenever",
+      "ex": [
+        "[Whenever] it rains, my knee hurts.",
+        "My dog barks [whenever] the bell rings.",
+        "[Whenever] I'm free, I play games.",
+        "The phone rings [whenever] I take a shower.",
+        "You can ask me [whenever] you have questions."
+      ]
+    }
+  ]
+}

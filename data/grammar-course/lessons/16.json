@@ -4,6 +4,46 @@
   "steps": ["空格後面有沒有「主詞＋動詞」", "有：because、although、while", "沒有：because of、despite、during"],
   "good": "Although it rained, the event went well.",
   "bad": "Despite it rained, the event went well.",
+  "quick": [
+    { "see": "despite / in spite of 後面", "pick": "接名詞、V-ing、the fact that",
+      "ex": [
+        "[Despite] being tired, she kept working.",
+        "We went out [despite] the cold weather.",
+        "[Despite] the fact that prices rose, the store stayed busy.",
+        "[In spite of] the delay, the show began on time.",
+        "He came to work [in spite of] his cold."
+      ] },
+    { "see": "while / when＋V-ing", "pick": "可以直接接 V-ing；during 不行",
+      "ex": [
+        "Please don't talk [while] eating.",
+        "Be careful [when] using this machine.",
+        "Always knock [before] entering the room.",
+        "He hurt his back [while] moving the desks.",
+        "Turn off the lights [after] using the room."
+      ] },
+    { "see": "空格後是 what 開頭的一串", "pick": "那一串算名詞，選介系詞",
+      "ex": [
+        "We changed the plan [because of] what the customer said.",
+        "[Despite] what you heard, the store is open.",
+        "The trip was fun [despite] what happened on day one.",
+        "Prices rose [because of] what happened last year."
+      ] },
+    { "see": "due to / thanks to", "pick": "都是「因為」，後面接名詞",
+      "ex": [
+        "We finished early [thanks to] your help.",
+        "[Owing to] the rain, the game was stopped.",
+        "The flight was late [because of] fog.",
+        "[Thanks to] the new system, we save time.",
+        "The store is closed today [due to] the storm."
+      ] },
+    { "see": "逗號兩邊是兩件相反的事", "pick": "while＝然而、雖然，後面接句子",
+      "ex": [
+        "Tom likes coffee, [while] his wife likes tea.",
+        "[While] I like the color, the size is wrong.",
+        "Some staff drive, [while] others take the bus.",
+        "[While] the job pays well, the hours are long."
+      ] }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "The meeting ended early ___ the manager was sick.",

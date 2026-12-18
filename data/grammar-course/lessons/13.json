@@ -10,6 +10,60 @@
   ],
   "good": "She can speak three languages.",
   "bad": "She can speaks three languages.",
+  "quick": [
+    {
+      "see": "have to、be able to",
+      "pick": "to 後面也是原形",
+      "ex": [
+        "We have to [leave] before five.",
+        "Employees ought to [wear] their ID cards.",
+        "Will you be able to [join] us for dinner?",
+        "She has to [work] late tonight.",
+        "I used to [walk] to school every day."
+      ]
+    },
+    {
+      "see": "had better、would rather",
+      "pick": "原形；否定 had better not＋原形",
+      "ex": [
+        "You had better [take] an umbrella.",
+        "We'd better not [be] late again.",
+        "I would rather [stay] home tonight.",
+        "You'd better [call] the customer back right away.",
+        "I'd rather not [talk] about it."
+      ]
+    },
+    {
+      "see": "助動詞 + 被動",
+      "pick": "can / must + be + p.p.",
+      "ex": [
+        "These forms must [be] signed by Friday.",
+        "The problem can be [solved] easily.",
+        "Tickets should be [booked] two weeks ahead.",
+        "This door must not be [left] open."
+      ]
+    },
+    {
+      "see": "兩個助動詞連在一起",
+      "pick": "第二個改 have to、be able to",
+      "ex": [
+        "We will [have to] work this Saturday.",
+        "You will [be able to] see the results tomorrow.",
+        "He might [have to] stay late.",
+        "She may [be able to] help you."
+      ]
+    },
+    {
+      "see": "do、does、did、didn't 後面",
+      "pick": "原形，s 和 ed 留給 do",
+      "ex": [
+        "Did you [get] my message?",
+        "He doesn't [like] working on weekends.",
+        "Why didn't she [come] to the meeting?",
+        "Does this bus [go] to the airport?"
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "l1",

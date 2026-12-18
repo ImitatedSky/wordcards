@@ -10,12 +10,14 @@ const srcDir = join(root, 'data/grammar-course/lessons')
 const outFile = join(root, 'src/features/grammar/course/course.json')
 
 export const UNITS = [
-  { id: 'A', title: '句子骨架' },
-  { id: 'B', title: '詞性' },
-  { id: 'C', title: '動詞' },
-  { id: 'D', title: '連接' },
-  { id: 'E', title: '子句' },
-  { id: 'F', title: '其他常考' },
+  { id: 'A', title: '基礎 句子骨架' },
+  { id: 'B', title: '基礎 詞性' },
+  { id: 'C', title: '基礎 動詞' },
+  { id: 'D', title: '基礎 連接' },
+  { id: 'E', title: '基礎 子句' },
+  { id: 'F', title: '基礎 其他常考' },
+  { id: 'G', title: '多益必考' },
+  { id: 'H', title: '高中句型' },
 ]
 
 const POOLS = ['learn', 'review']
@@ -29,13 +31,30 @@ export function validateLesson(lesson) {
   const text = (v, max) => typeof v === 'string' && v.trim() !== '' && v.length <= max
 
   if (!/^\d\d$/.test(lesson.id ?? '')) err('id 要是兩位數字')
-  if (!UNITS.some((u) => u.id === lesson.unit)) err('unit 不在 A–F')
+  if (!UNITS.some((u) => u.id === lesson.unit)) err('unit 不在 A–H')
   if (!text(lesson.title, 40)) err('title 空白或超過 40 字')
   if (!text(lesson.rule, 30)) err('rule 空白或超過 30 字')
   if (!Array.isArray(lesson.steps) || lesson.steps.length < 1 || lesson.steps.length > 3) {
     err('steps 要 1–3 步')
   } else if (!lesson.steps.every((s) => text(s, 28))) err('steps 每步最多 28 字')
   if (!text(lesson.good, 80) || !text(lesson.bad, 80)) err('good / bad 要各一句')
+
+  // 快速解題：看到什麼 → 選什麼，每個 cue 附例句，答案用 [ ] 標出
+  const quick = Array.isArray(lesson.quick) ? lesson.quick : []
+  if (quick.length < 3) err(`quick 至少 3 個，現在 ${quick.length}`)
+  const exSeen = new Set()
+  quick.forEach((c, i) => {
+    const at = `quick[${i}]`
+    if (!text(c.see, 24) || !text(c.pick, 24)) err(`${at} see / pick 空白或超過 24 字`)
+    const ex = Array.isArray(c.ex) ? c.ex : []
+    if (ex.length < 4) err(`${at} 例句至少 4 句，現在 ${ex.length}`)
+    for (const e of ex) {
+      if (typeof e !== 'string' || !/^[^[\]]*\[[^[\]]+\][^[\]]*$/.test(e)) err(`${at} 例句要恰好一組 [ ]：${e}`)
+      else if (e.split(/\s+/).length > 16) err(`${at} 例句超過 16 個字：${e}`)
+      if (exSeen.has(e)) err(`${at} 例句重複：${e}`)
+      exSeen.add(e)
+    }
+  })
 
   const questions = Array.isArray(lesson.questions) ? lesson.questions : []
   const ids = new Set()
@@ -82,12 +101,23 @@ function hardWords(lessons) {
       for (const part of (exchange ?? '').split('/')) easy.add(part.split(':')[1])
     }
   }
+  // 內建單字庫（含多益 1000）的字也算常用，多益的課才寫得出 client、invoice 這種辦公室句子
+  const libDir = join(root, 'public/default-library')
+  for (const f of readdirSync(libDir).filter((f) => f !== 'manifest.json')) {
+    for (const c of JSON.parse(readFileSync(join(libDir, f), 'utf8')).data.cards) {
+      easy.add(c.front.replace(/\s*[（(].*$/, '').toLowerCase())
+    }
+  }
   const out = []
   for (const lesson of lessons) {
     const words = new Set()
-    for (const q of lesson.questions) {
-      const all = [q.prompt, ...(q.options ?? []), ...(q.answers ?? [])].join(' ')
-      for (const w of all.match(/[A-Za-z]+/g) ?? []) {
+    const texts = [
+      ...lesson.questions.map((q) => [q.prompt, ...(q.options ?? []), ...(q.answers ?? [])].join(' ')),
+      ...(lesson.quick ?? []).flatMap((c) => c.ex ?? []),
+    ]
+    for (const all of texts) {
+      // 縮寫（don't、isn't）整個跳過，不然會被拆成 don、isn 兩個生字
+      for (const w of all.replace(/\w+['’]\w+/g, '').match(/[A-Za-z]+/g) ?? []) {
         if (w.length > 2 && !easy.has(w.toLowerCase()) && !/^[A-Z]/.test(w)) words.add(w)
       }
     }

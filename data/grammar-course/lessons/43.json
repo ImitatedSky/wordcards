@@ -1,0 +1,309 @@
+{
+  "id": "43",
+  "unit": "H",
+  "title": "倒裝句",
+  "rule": "否定字或 Only 放句首，後面照問句排：助動詞 + 主詞。",
+  "steps": [
+    "句首是 Never、Rarely、Not only…",
+    "後面照問句排：do / have / is + 主詞",
+    "附和別人：So / Neither + 助動詞 + 主詞"
+  ],
+  "good": "Never have I seen such a big fish.",
+  "bad": "Never I have seen such a big fish.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Never ___ such a long meeting.",
+      "options": [
+        "I have attended",
+        "have I attended",
+        "I attended",
+        "attended I"
+      ],
+      "correctIndex": 1,
+      "explanation": "Never 放句首，後面照問句排，助動詞 have 放在主詞前面。I have attended、I attended 沒有倒裝；attended I 是把動詞整個搬到前面，不對。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Rarely ___ late for work.",
+      "options": [
+        "is he",
+        "he is",
+        "he was",
+        "does he be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rarely 放句首要倒裝，be 動詞直接搬到主詞前面：is he。he is、he was 沒倒裝；does he be 不通，be 動詞不用 does。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "A: I like coffee. B: So ___ I.",
+      "options": [
+        "am",
+        "does",
+        "do",
+        "like"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 用一般動詞 like，附和用 do；主詞是 I，用 do 不用 does。am 是配 be 動詞的句子；like 不能放在這裡。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Not only ___ fast, but she also writes well.",
+      "options": [
+        "she types",
+        "she does type",
+        "types she",
+        "does she type"
+      ],
+      "correctIndex": 3,
+      "explanation": "Not only 放句首要倒裝，一般動詞借 does 放主詞前：does she type。she types、she does type 沒倒裝；types she 是動詞直接搬，不對。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "A: I can't swim. B: Neither ___ I.",
+      "options": [
+        "can",
+        "do",
+        "am",
+        "can't"
+      ],
+      "correctIndex": 0,
+      "explanation": "A 用 can't，附和「我也不會」用 Neither can I。Neither 已經是否定，不再加 not，所以不是 can't；do、am 和 A 的助動詞對不上。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "No sooner had we arrived ___ it started to rain.",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 1,
+      "explanation": "No sooner 固定配 than（一…就）。when 是配 Hardly；then、that 都不和 No sooner 搭。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Seldom ___ he eat breakfast. (do)",
+      "answers": [
+        "does"
+      ],
+      "explanation": "Seldom 放句首要倒裝，後面是原形 eat，主詞 he 單數，借 does 放主詞前。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "A: Tom has finished the report. B: So ___ Amy. (have)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "A 用 has finished，附和就用 has；主詞 Amy 單數，寫 has。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Only after the meeting ___ the problem.",
+      "options": [
+        "I understood",
+        "I did understand",
+        "did I understand",
+        "understood I"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only after 那段放句首，後面主要那句要倒裝：did I understand。I understood、I did understand 沒倒裝；understood I 是動詞直接搬，不對。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Hardly had I sat down ___ the phone rang.",
+      "options": [
+        "than",
+        "that",
+        "so",
+        "when"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hardly had … 配 when（一…就）。than 是配 No sooner；that、so 都不和 Hardly 搭。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "A: I didn't see the email. B: Neither ___ I.",
+      "options": [
+        "did",
+        "do",
+        "was",
+        "didn't"
+      ],
+      "correctIndex": 0,
+      "explanation": "A 是過去式 didn't see，附和用 did：Neither did I。do 時態不對；was 是配 be 動詞；Neither 已經否定，不再寫 didn't。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Seldom ___ such good service.",
+      "options": [
+        "we get",
+        "do we get",
+        "we got",
+        "get we"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seldom 放句首要倒裝，一般動詞借 do 放主詞前：do we get。we get、we got 沒倒裝；get we 是動詞直接搬，不對。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "A: Jenny is from Tainan. B: So ___ I.",
+      "options": [
+        "do",
+        "is",
+        "am",
+        "are"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 用 be 動詞 is，附和也用 be 動詞，主詞是 I，所以是 am。do 是配一般動詞；is、are 和 I 對不上。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Not only ___ late, but he also forgot the files.",
+      "options": [
+        "he was",
+        "he is",
+        "did he",
+        "was he"
+      ],
+      "correctIndex": 3,
+      "explanation": "Not only 放句首要倒裝，句子是過去，be 動詞 was 搬到前面：was he。he was、he is 沒倒裝；did he late 少了動詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Never ___ my father been to Japan. (have)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "Never 放句首要倒裝，後面是 been，用 have + p.p.；主詞 my father 單數，寫 has。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "A: Ben doesn't eat meat. B: Neither ___ his sister. (do)",
+      "answers": [
+        "does"
+      ],
+      "explanation": "A 用 doesn't，附和用 Neither + does；his sister 單數，Neither 已經否定，不再加 not。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "Never、Rarely、Seldom 開頭",
+      "pick": "後面 助動詞 + 主詞（像問句）",
+      "ex": [
+        "Never [have I heard] such a sad song.",
+        "Rarely [does she] take a day off.",
+        "Seldom [do we] eat out on weekdays.",
+        "Never [did I think] I would win.",
+        "Rarely [is the office] this quiet."
+      ]
+    },
+    {
+      "see": "Not only 開頭",
+      "pick": "Not only + 助動詞 + 主詞",
+      "ex": [
+        "Not only [did he] lose his job, but he also lost his car.",
+        "Not only [is she] smart, but she is also kind.",
+        "Not only [can Tom] sing, but he can also dance.",
+        "Not only [does the shop] sell food, but it also sells books."
+      ]
+    },
+    {
+      "see": "Not only 在主詞後面",
+      "pick": "不倒裝，照一般句子排",
+      "ex": [
+        "He not only [lost] his job but also broke his leg.",
+        "Tom not only [sings] but also dances.",
+        "The shop not only [sells] food but also rents bikes.",
+        "We not only [met] the goal but also beat it."
+      ]
+    },
+    {
+      "see": "Only after / then 開頭",
+      "pick": "後面主要那句倒裝，Only 那段不倒裝",
+      "ex": [
+        "Only then [did I realize] my mistake.",
+        "Only after he left [did we] find his phone.",
+        "Only when you finish [can you] go home.",
+        "Only after the boss [left] did we take a break."
+      ]
+    },
+    {
+      "see": "No sooner / Hardly had…",
+      "pick": "sooner→than；Hardly→when",
+      "ex": [
+        "No sooner had I left [than] it began to rain.",
+        "Hardly had she closed the door [when] the bell rang.",
+        "No sooner had we eaten [than] the lights went out.",
+        "Hardly had the show started [when] the power went off.",
+        "No sooner [had] he arrived than he fell asleep."
+      ]
+    },
+    {
+      "see": "A 說肯定，B 說「我也是」",
+      "pick": "So + 助動詞 + 主詞，助動詞照 A",
+      "ex": [
+        "A: I am hungry. B: So [am] I.",
+        "A: I like jazz. B: So [do] I.",
+        "A: Lisa went home. B: So [did] Tom.",
+        "A: I have finished. B: So [have] I.",
+        "A: Ken can drive. B: So [can] his wife."
+      ]
+    },
+    {
+      "see": "A 說否定，B 說「我也不」",
+      "pick": "Neither + 助動詞，不加 not",
+      "ex": [
+        "A: I don't like tea. B: Neither [do] I.",
+        "A: I wasn't there. B: Neither [was] I.",
+        "A: Tom can't swim. B: Neither [can] Amy.",
+        "A: I haven't eaten. B: Neither [have] I.",
+        "A: She didn't call. B: Neither [did] he."
+      ]
+    },
+    {
+      "see": "So + 主詞 + 助動詞（So I am）",
+      "pick": "是「真的耶」，不是「我也是」",
+      "ex": [
+        "A: You look tired. B: So I [am].",
+        "A: It's raining! B: So it [is].",
+        "A: You told me already. B: So I [did].",
+        "A: Tom works hard. B: So he [does]."
+      ]
+    }
+  ]
+}

@@ -1,73 +1,297 @@
 {
-  "id": "27", "unit": "F", "title": "比較級和最高級",
-  "rule": "有 than 用比較級，有 the 和範圍用最高級。",
-  "steps": ["有 than：短字加 er，長字前面加 more", "有 the 和範圍：短字加 est，長字加 most", "as … as 中間放原本的字"],
+  "id": "27",
+  "unit": "F",
+  "title": "比較級和最高級",
+  "rule": "有 than 用比較級；三個以上用 the + 最高級。",
+  "steps": [
+    "有 than：短字加 er，長字前面加 more",
+    "三個以上、有範圍：the + est / most",
+    "as … as 中間放原本的字"
+  ],
   "good": "This box is heavier than that one.",
   "bad": "This box is more heavier than that one.",
+  "quick": [
+    {
+      "see": "比較級前面要加強",
+      "pick": "much、far、even，不用 very",
+      "ex": [
+        "The new road is [much] wider than the old one.",
+        "Today is [even] colder than yesterday.",
+        "This hotel is [much] cheaper than that one.",
+        "Prices are [far] higher than last year."
+      ]
+    },
+    {
+      "see": "one of the ___",
+      "pick": "最高級＋複數名詞",
+      "ex": [
+        "He is one of [the best] players on the team.",
+        "This is one of the most popular [songs] this year.",
+        "She is one of the [smartest] students in our class.",
+        "It was one of the worst [days] of my life."
+      ]
+    },
+    {
+      "see": "good、bad、many、little 這類",
+      "pick": "better、worse、more、less",
+      "ex": [
+        "My cold is [worse] than yesterday.",
+        "This is the [worst] movie I've ever seen.",
+        "You should eat [less] sugar than you do now.",
+        "He has [more] friends than I do.",
+        "She sings [better] than her sister."
+      ]
+    },
+    {
+      "see": "-ful、-ous 這類長字，或 -ly 副詞",
+      "pick": "more / most；-y 結尾改 -ier",
+      "ex": [
+        "This chair is [more comfortable] than that one.",
+        "She drives [more carefully] than her husband.",
+        "Today is [busier] than yesterday.",
+        "She is [more famous] than her brother.",
+        "He was the [most nervous] person in the room."
+      ]
+    },
+    {
+      "see": "as ___ as / the same ___",
+      "pick": "as 中間放原本的字；the same as",
+      "ex": [
+        "Run as [fast] as you can.",
+        "My score was not as [high] as yours.",
+        "He has as [many] books as I do.",
+        "Your bag is the same [as] mine."
+      ]
+    },
+    {
+      "see": "ever、in the world、of all",
+      "pick": "the＋最高級",
+      "ex": [
+        "It's the [biggest] fish I've ever caught.",
+        "He is the [richest] man in the world.",
+        "Summer is the [hottest] season of all.",
+        "She is the [youngest] of the three sisters."
+      ]
+    },
+    {
+      "see": "of the two（兩個裡面）",
+      "pick": "考試選 the＋比較級",
+      "ex": [
+        "Tom is [the taller] of the two.",
+        "Of the two bags, this one is [the cheaper].",
+        "Which is [the better] of the two plans?",
+        "Ann is [the older] of the two girls."
+      ]
+    }
+  ],
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "My brother is ___ than me.",
-      "options": ["tall", "taller", "tallest", "more tall"], "correctIndex": 1,
-      "explanation": "有 than 用比較級，tall 是短字加 er。tall 是原本的字；tallest 是最高級，要配 the；短字不寫 more tall。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "correctIndex": 1,
+      "explanation": "有 than 用比較級，tall 是短字加 er。tall 是原本的字；tallest 是最高級，要配 the；短字不寫 more tall。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "This is the ___ building in the city.",
-      "options": ["tall", "taller", "more tall", "tallest"], "correctIndex": 3,
-      "explanation": "前面有 the、後面有範圍 in the city，用最高級 tallest。taller 是兩個比才用；tall 和 more tall 都不是最高級。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "tall",
+        "taller",
+        "more tall",
+        "tallest"
+      ],
+      "correctIndex": 3,
+      "explanation": "前面有 the、後面有範圍 in the city，用最高級 tallest。taller 是兩個比才用；tall 和 more tall 都不是最高級。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "This book is ___ than that one.",
-      "options": ["more interesting", "most interesting", "interesting", "very interesting"], "correctIndex": 0,
-      "explanation": "有 than 用比較級，interesting 是長字，前面加 more。most 是最高級；very 不能和 than 一起用；光寫 interesting 沒有比較。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "more interesting",
+        "most interesting",
+        "interesting",
+        "very interesting"
+      ],
+      "correctIndex": 0,
+      "explanation": "有 than 用比較級，interesting 是長字，前面加 more。most 是最高級；very 不能和 than 一起用；光寫 interesting 沒有比較。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "This bag is as ___ as that one.",
-      "options": ["cheaper", "cheapest", "cheap", "more cheap"], "correctIndex": 2,
-      "explanation": "as … as 中間放原本的字 cheap，不加 er。cheaper、cheapest 是有 than 或 the 才用；more cheap 沒有這種寫法。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "cheaper",
+        "cheapest",
+        "cheap",
+        "more cheap"
+      ],
+      "correctIndex": 2,
+      "explanation": "as … as 中間放原本的字 cheap，不加 er。cheaper、cheapest 是有 than 或 the 才用；more cheap 沒有這種寫法。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Your idea is ___ than mine.",
-      "options": ["good", "best", "more good", "better"], "correctIndex": 3,
-      "explanation": "有 than 用比較級，good 的比較級不規則，是 better。best 是最高級；more good 沒有這種寫法；good 是原本的字。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "good",
+        "best",
+        "more good",
+        "better"
+      ],
+      "correctIndex": 3,
+      "explanation": "有 than 用比較級，good 的比較級不規則，是 better。best 是最高級；more good 沒有這種寫法；good 是原本的字。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The new phone is ___ faster than the old one.",
-      "options": ["very", "more", "much", "most"], "correctIndex": 2,
-      "explanation": "比較級 faster 前面要加強，用 much（快很多）。very 只能加原本的字；faster 已經是比較級，不能再加 more；most 是最高級。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "very",
+        "more",
+        "much",
+        "most"
+      ],
+      "correctIndex": 2,
+      "explanation": "比較級 faster 前面要加強，用 much（快很多）。very 只能加原本的字；faster 已經是比較級，不能再加 more；most 是最高級。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "This is the ___ day of my life. (happy)",
-      "answers": ["happiest"],
-      "explanation": "前面有 the、後面有範圍 of my life，用最高級；happy 字尾 y 改成 i 再加 est。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "happiest"
+      ],
+      "explanation": "前面有 the、後面有範圍 of my life，用最高級；happy 字尾 y 改成 i 再加 est。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "Health is ___ than money. (important)",
-      "answers": ["more important"],
-      "explanation": "有 than 用比較級，important 是長字，前面加 more，寫 more important。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "more important"
+      ],
+      "explanation": "有 than 用比較級，important 是長字，前面加 more，寫 more important。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "February is the ___ month of the year.",
-      "options": ["short", "shorter", "shortest", "most short"], "correctIndex": 2,
-      "explanation": "有 the 和範圍 of the year，用最高級 shortest。shorter 是比較級；short 是原本的字；短字不寫 most short。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "short",
+        "shorter",
+        "shortest",
+        "most short"
+      ],
+      "correctIndex": 2,
+      "explanation": "有 the 和範圍 of the year，用最高級 shortest。shorter 是比較級；short 是原本的字；短字不寫 most short。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "This question is ___ than the first one.",
-      "options": ["easy", "easier", "easiest", "more easy"], "correctIndex": 1,
-      "explanation": "有 than 用比較級，easy 去 y 加 ier。easiest 是最高級；easy 是原本的字；不寫 more easy。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "easy",
+        "easier",
+        "easiest",
+        "more easy"
+      ],
+      "correctIndex": 1,
+      "explanation": "有 than 用比較級，easy 去 y 加 ier。easiest 是最高級；easy 是原本的字；不寫 more easy。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "She is the ___ student in our class.",
-      "options": ["more careful", "carefully", "as careful", "most careful"], "correctIndex": 3,
-      "explanation": "有 the 和範圍 in our class，用最高級；careful 是長字，加 most。more 是比較級；carefully 是副詞；as careful 後面要再有 as。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "more careful",
+        "carefully",
+        "as careful",
+        "most careful"
+      ],
+      "correctIndex": 3,
+      "explanation": "有 the 和範圍 in our class，用最高級；careful 是長字，加 most。more 是比較級；carefully 是副詞；as careful 後面要再有 as。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The weather today is ___ than yesterday.",
-      "options": ["bad", "worst", "worse", "more bad"], "correctIndex": 2,
-      "explanation": "有 than 用比較級，bad 的比較級不規則，是 worse。worst 是最高級；bad 是原本的字；沒有 more bad 這種寫法。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "bad",
+        "worst",
+        "worse",
+        "more bad"
+      ],
+      "correctIndex": 2,
+      "explanation": "有 than 用比較級，bad 的比較級不規則，是 worse。worst 是最高級；bad 是原本的字；沒有 more bad 這種寫法。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "My room is not as ___ as yours.",
-      "options": ["big", "bigger", "biggest", "more big"], "correctIndex": 0,
-      "explanation": "as … as 中間放原本的字 big，前面有 not 也一樣。bigger、biggest 不能放在 as 中間；沒有 more big 這種寫法。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "big",
+        "bigger",
+        "biggest",
+        "more big"
+      ],
+      "correctIndex": 0,
+      "explanation": "as … as 中間放原本的字 big，前面有 not 也一樣。bigger、biggest 不能放在 as 中間；沒有 more big 這種寫法。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "This is ___ expensive watch in the shop.",
-      "options": ["more", "most", "the more", "the most"], "correctIndex": 3,
-      "explanation": "後面有範圍 in the shop，用最高級，而且最高級前面要有 the，所以是 the most。more 是比較級；光寫 most 少了 the。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "more",
+        "most",
+        "the more",
+        "the most"
+      ],
+      "correctIndex": 3,
+      "explanation": "後面有範圍 in the shop，用最高級，而且最高級前面要有 the，所以是 the most。more 是比較級；光寫 most 少了 the。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "The red one is ___ than the blue one. (cheap)",
-      "answers": ["cheaper"],
-      "explanation": "有 than 用比較級，cheap 是短字，加 er。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "cheaper"
+      ],
+      "explanation": "有 than 用比較級，cheap 是短字，加 er。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "He is the ___ player on the team. (good)",
-      "answers": ["best"],
-      "explanation": "有 the 和範圍 on the team，用最高級；good 的最高級不規則，是 best。" }
+      "answers": [
+        "best"
+      ],
+      "explanation": "有 the 和範圍 on the team，用最高級；good 的最高級不規則，是 best。"
+    }
   ]
 }

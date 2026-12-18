@@ -1,0 +1,308 @@
+{
+  "id": "49",
+  "unit": "H",
+  "title": "比較進階",
+  "rule": "越…越…用兩個 the + 比較級；加強用 much。",
+  "steps": [
+    "兩個 the 開頭：兩邊都放比較級",
+    "比較級前加強用 much、far、even",
+    "倍數放前面：twice as big as"
+  ],
+  "good": "The more you practice, the better you get.",
+  "bad": "The more you practice, the best you get.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The harder you work, the ___ you will learn.",
+      "options": [
+        "much",
+        "more",
+        "most",
+        "many"
+      ],
+      "correctIndex": 1,
+      "explanation": "前半是 the harder，越…越…兩邊都用比較級，the more。much、many 不是比較級；most 是最高級。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This phone is ___ cheaper than that one.",
+      "options": [
+        "much",
+        "very",
+        "more",
+        "most"
+      ],
+      "correctIndex": 0,
+      "explanation": "比較級 cheaper 前面加強用 much。very 不能修飾比較級；more cheaper 重複比較；most 是最高級。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "My office is twice ___ as yours.",
+      "options": [
+        "bigger",
+        "big",
+        "as big",
+        "biggest"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面有 as yours，倍數寫 twice as big as。bigger 要配 than；big 少了前面的 as；biggest 是最高級。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Please reply as ___ as possible.",
+      "options": [
+        "sooner",
+        "soonest",
+        "more soon",
+        "soon"
+      ],
+      "correctIndex": 3,
+      "explanation": "as … as possible 中間放原級 soon。sooner、more soon 是比較級；soonest 是最高級。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The ___ the room is, the more it costs.",
+      "options": [
+        "bigger",
+        "big",
+        "biggest",
+        "more big"
+      ],
+      "correctIndex": 0,
+      "explanation": "後半是 the more，越…越…前半也用比較級 bigger。big 是原級；biggest 是最高級；big 是短字，不寫 more big。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Sales this year are three times ___ than last year's.",
+      "options": [
+        "high",
+        "highest",
+        "higher",
+        "as high"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面有 than，倍數 + 比較級：three times higher than。high 少了 er；highest 是最高級；as high 要配 as，不配 than。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The sooner we start, the ___ we will finish. (early)",
+      "answers": [
+        "earlier"
+      ],
+      "explanation": "前半是 the sooner，越…越…後半也用比較級，early 去 y 加 ier，寫 earlier。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "This road is far ___ than the old one. (safe)",
+      "answers": [
+        "safer"
+      ],
+      "explanation": "有 than 用比較級，far 是加強比較級的字，safe 加 r 寫 safer。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The ___ you sleep, the more tired you feel.",
+      "options": [
+        "little",
+        "less",
+        "least",
+        "fewer"
+      ],
+      "correctIndex": 1,
+      "explanation": "後半是 the more，前半也要比較級；sleep 是動詞，用 less（少一點）。little 是原級；least 是最高級；fewer 後面要接可數名詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Today is even ___ than yesterday.",
+      "options": [
+        "hot",
+        "hottest",
+        "very hot",
+        "hotter"
+      ],
+      "correctIndex": 3,
+      "explanation": "有 than 用比較級，even 是加強比較級的字，hot 寫 hotter。hot 是原級；hottest 是最高級；very hot 不能配 than。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The new printer is ___ as fast as the old one.",
+      "options": [
+        "twice",
+        "two",
+        "double times",
+        "second"
+      ],
+      "correctIndex": 0,
+      "explanation": "兩倍放在 as 前面，用 twice。two 後面要接 times；double times 沒有這種寫法；second 是第二，不是倍數。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Please drive as ___ as possible.",
+      "options": [
+        "careful",
+        "more carefully",
+        "carefully",
+        "most carefully"
+      ],
+      "correctIndex": 2,
+      "explanation": "修飾動詞 drive 要用副詞，as … as 中間放原級 carefully。careful 是形容詞；more、most carefully 是比較級和最高級。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "This plan is ___ better than the last one.",
+      "options": [
+        "very",
+        "far",
+        "more",
+        "so"
+      ],
+      "correctIndex": 1,
+      "explanation": "better 是比較級，前面加強用 far。very、so 不能修飾比較級；more better 重複比較。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The more we talked, the ___ we became.",
+      "options": [
+        "close",
+        "closest",
+        "more closer",
+        "closer"
+      ],
+      "correctIndex": 3,
+      "explanation": "前半是 the more，後半也用比較級 closer。close 是原級；closest 是最高級；more closer 重複比較。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Our new office is three times as ___ as the old one. (large)",
+      "answers": [
+        "large"
+      ],
+      "explanation": "倍數放前面，as … as 中間放原級，寫 large，不加 r。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "The ___ the coffee is, the more I like it. (strong)",
+      "answers": [
+        "stronger"
+      ],
+      "explanation": "後半是 the more，越…越…前半也用比較級，strong 加 er 寫 stronger。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "The + 比較級…, ___",
+      "pick": "也放 the + 比較級（越…越…）",
+      "ex": [
+        "The older he gets, [the wiser] he becomes.",
+        "The more I read, [the more] I learn.",
+        "The faster you drive, [the more dangerous] it is.",
+        "The bigger the order, [the lower] the price.",
+        "The earlier we leave, [the less] traffic there is."
+      ]
+    },
+    {
+      "see": "The ___ …, the + 比較級",
+      "pick": "前半也是 the + 比較級",
+      "ex": [
+        "[The more] you eat, the fatter you get.",
+        "[The longer] we wait, the worse it gets.",
+        "[The cheaper] the ticket, the more people come.",
+        "[The less] you spend, the more you save."
+      ]
+    },
+    {
+      "see": "比較級前面空格",
+      "pick": "much、far、even，不用 very",
+      "ex": [
+        "This room is [much] bigger than mine.",
+        "Her English is [far] better than mine.",
+        "It is [even] colder today than yesterday.",
+        "The new phone is [far] lighter than the old one.",
+        "The test was [much] easier than I thought."
+      ]
+    },
+    {
+      "see": "very ___（後面沒有 than）",
+      "pick": "原級，very 不接比較級",
+      "ex": [
+        "This room is very [big].",
+        "She is very [busy] this week.",
+        "The weather is very [nice] today.",
+        "The new manager is very [friendly]."
+      ]
+    },
+    {
+      "see": "倍數 + ___ as",
+      "pick": "倍數 + as + 原級 + as",
+      "ex": [
+        "This box is twice [as heavy as] that one.",
+        "His salary is three times [as high as] mine.",
+        "The new road is twice [as wide as] the old one.",
+        "Our team is half [as big as] theirs."
+      ]
+    },
+    {
+      "see": "倍數 + ___ than",
+      "pick": "倍數 + 比較級 + than",
+      "ex": [
+        "This bag is three times [heavier] than that one.",
+        "The new screen is five times [larger] than the old one.",
+        "Prices are ten times [higher] than before.",
+        "His room is four times [bigger] than mine."
+      ]
+    },
+    {
+      "see": "as ___ as possible",
+      "pick": "中間放原級；修飾動詞用副詞",
+      "ex": [
+        "Please call me as [soon] as possible.",
+        "Run as [fast] as you can.",
+        "Answer as [clearly] as possible.",
+        "Keep the room as [quiet] as possible.",
+        "We will finish as [quickly] as we can."
+      ]
+    },
+    {
+      "see": "the ___ of the two",
+      "pick": "兩個比用 the + 比較級",
+      "ex": [
+        "Ken is the [taller] of the two boys.",
+        "This is the [cheaper] of the two plans.",
+        "Amy is the [better] of the two players.",
+        "Of the two jobs, I chose the [easier] one."
+      ]
+    }
+  ]
+}

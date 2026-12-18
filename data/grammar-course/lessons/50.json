@@ -1,0 +1,286 @@
+{
+  "id": "50",
+  "unit": "H",
+  "title": "so / such … that",
+  "rule": "so 接形容詞，such 接名詞，that 後面接結果。",
+  "steps": [
+    "後面是形容詞、副詞或 many：選 so",
+    "後面有名詞（a + 形容詞 + 名詞）：選 such",
+    "so that + can / will：為了…"
+  ],
+  "good": "It was such a hot day that we stayed home.",
+  "bad": "It was so a hot day that we stayed home.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The box was ___ heavy that I couldn't lift it.",
+      "options": [
+        "such",
+        "so",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "空格後面只有形容詞 heavy，接 that 結果，用 so。such 後面要有名詞；very、too 不和 that 搭配。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "It was ___ a good movie that we watched it twice.",
+      "options": [
+        "such",
+        "so",
+        "much",
+        "too"
+      ],
+      "correctIndex": 0,
+      "explanation": "後面是 a + 形容詞 + 名詞，用 such。so、too 不能直接接 a good movie；much 不修飾這個名詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I left early ___ I could catch the train.",
+      "options": [
+        "such that",
+        "because of",
+        "so that",
+        "in order"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面是 I could，講「為了趕上火車」，用 so that。such that 不這樣用；because of 後面接名詞；in order 後面要接 to V。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "They are ___ kind people that everyone likes them.",
+      "options": [
+        "so",
+        "such a",
+        "so a",
+        "such"
+      ],
+      "correctIndex": 3,
+      "explanation": "people 是複數名詞，用 such，不加 a。so 後面不能接名詞；such a 要配單數名詞；so a 沒有這種寫法。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "He spoke ___ quickly that nobody understood him.",
+      "options": [
+        "so",
+        "such",
+        "such a",
+        "very"
+      ],
+      "correctIndex": 0,
+      "explanation": "空格後面只有副詞 quickly，用 so。such、such a 後面要有名詞；very 不和 that 搭配。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "There were ___ many people that we couldn't get in.",
+      "options": [
+        "such",
+        "so",
+        "such a",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "many、much、few、little 前面用 so，不用 such。such a 要配單數名詞；too many 不和 that 搭配。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "It was ___ a long meeting that I fell asleep. (so / such)",
+      "answers": [
+        "such"
+      ],
+      "explanation": "後面是 a + 形容詞 + 名詞 a long meeting，用 such。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The coffee was ___ hot that I couldn't drink it. (so / such)",
+      "answers": [
+        "so"
+      ],
+      "explanation": "空格後面只有形容詞 hot，用 so。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "She is ___ a fast runner that she always wins.",
+      "options": [
+        "so",
+        "such",
+        "very",
+        "quite"
+      ],
+      "correctIndex": 1,
+      "explanation": "後面是 a + 形容詞 + 名詞，用 such。so 不能直接接 a fast runner；very、quite 不和 that 搭配。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The test was ___ easy that everyone passed.",
+      "options": [
+        "such",
+        "such an",
+        "so",
+        "so an"
+      ],
+      "correctIndex": 2,
+      "explanation": "空格後面只有形容詞 easy，用 so。such、such an 後面要有名詞；so an 沒有這種寫法。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Speak louder ___ everyone can hear you.",
+      "options": [
+        "so that",
+        "such that",
+        "so as",
+        "because"
+      ],
+      "correctIndex": 0,
+      "explanation": "後面是 everyone can，講「為了讓大家聽到」，用 so that。such that 不這樣用；so as 後面要接 to V；because 意思不對。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We had ___ bad weather that the flight was cancelled.",
+      "options": [
+        "so",
+        "such a",
+        "so a",
+        "such"
+      ],
+      "correctIndex": 3,
+      "explanation": "weather 是不可數名詞，前面有形容詞 bad，用 such，不加 a。so 不能直接接名詞；such a 要配單數可數名詞；so a 沒有這種寫法。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "He has ___ little money that he can't buy lunch.",
+      "options": [
+        "so",
+        "such",
+        "such a",
+        "very"
+      ],
+      "correctIndex": 0,
+      "explanation": "little、much、many、few 前面用 so。such、such a 不接 little；very 不和 that 搭配。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Write it down ___ you won't forget it.",
+      "options": [
+        "such as",
+        "so that",
+        "so as",
+        "in case of"
+      ],
+      "correctIndex": 1,
+      "explanation": "後面是 you won't，講「為了不忘記」，用 so that。such as 是「例如」；so as 後面要接 to V；in case of 後面接名詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "It was ___ a nice day that we ate outside. (so / such)",
+      "answers": [
+        "such"
+      ],
+      "explanation": "後面是 a + 形容詞 + 名詞 a nice day，用 such。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "They were ___ good friends that they shared everything. (so / such)",
+      "answers": [
+        "such"
+      ],
+      "explanation": "friends 是複數名詞，前面有形容詞 good，用 such，不加 a。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "___ + 形容詞或副詞 + that",
+      "pick": "so",
+      "ex": [
+        "The room was [so] cold that I wore a coat.",
+        "She talks [so] fast that I can't follow her.",
+        "The bag was [so] cheap that I bought two.",
+        "He was [so] tired that he fell asleep at his desk."
+      ]
+    },
+    {
+      "see": "___ + a + 形容詞 + 名詞",
+      "pick": "such a / such an",
+      "ex": [
+        "It was [such] a long trip that we needed a rest.",
+        "She is [such] a nice boss that nobody leaves.",
+        "It was [such] an easy test that I finished early.",
+        "He made [such] a big mistake that he lost his job."
+      ]
+    },
+    {
+      "see": "___ + 複數或不可數名詞",
+      "pick": "such，不加 a",
+      "ex": [
+        "They are [such] good workers that we pay them well.",
+        "It was [such] bad weather that we stayed in.",
+        "She gave [such] good advice that I took it.",
+        "These are [such] old computers that nobody uses them."
+      ]
+    },
+    {
+      "see": "___ + many、much、few",
+      "pick": "so，不用 such",
+      "ex": [
+        "There were [so] many calls that I missed one.",
+        "I had [so] much work that I skipped lunch.",
+        "[So] few people came that we ended the event early.",
+        "He has [so] little time that he never cooks."
+      ]
+    },
+    {
+      "see": "形容詞後面是 to V，不是 that",
+      "pick": "too…to V（太…而不能）",
+      "ex": [
+        "The box is [too] heavy to lift.",
+        "She is [too] busy to talk now.",
+        "It is [too] late to call him.",
+        "The tea is [too] hot to drink."
+      ]
+    },
+    {
+      "see": "___ + 主詞 + can / will",
+      "pick": "so that＝為了…",
+      "ex": [
+        "Please speak slowly [so that] I can take notes.",
+        "I saved money [so that] I could buy a computer.",
+        "Leave early [so that] you won't be late.",
+        "She wrote it down [so that] she would remember.",
+        "Turn off the light [so that] the baby can sleep."
+      ]
+    }
+  ]
+}

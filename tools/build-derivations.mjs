@@ -32,5 +32,16 @@ for (const line of readFileSync(process.argv[2], 'utf8').split('\n')) {
   if (!dict[base][4] || dict[base][4] > (dict[word][4] || Infinity) * 10) continue
   out[word] = [base, affix, kind[0]]
 }
+// 互相指來指去的（variance ↔ variant）查字時會繞不出來，整組拿掉
+for (const word of Object.keys(out)) {
+  const seen = new Set([word])
+  for (let x = out[word]?.[0]; out[x]; x = out[x][0]) {
+    if (seen.has(x)) {
+      for (const w of seen) delete out[w]
+      break
+    }
+    seen.add(x)
+  }
+}
 writeFileSync(join(LOOKUP, 'derived.json'), JSON.stringify(out) + '\n')
 console.log(`${Object.keys(out).length} 個衍生字`)

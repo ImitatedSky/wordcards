@@ -1,0 +1,303 @@
+{
+  "id": "48",
+  "unit": "H",
+  "title": "被動進階",
+  "rule": "make、see 被動，原形前加 to；據說用 said。",
+  "steps": [
+    "It is said that＋句子",
+    "人＋is said / was made → to V",
+    "get + p.p. 也是被動，多半講意外"
+  ],
+  "good": "He was made to work late.",
+  "bad": "He was made work late.",
+  "quick": [
+    {
+      "see": "It is + 空格 + that + 句子",
+      "pick": "said、believed 這類 p.p.",
+      "ex": [
+        "It is [said] that he speaks five languages.",
+        "It is [believed] that the fire started in the kitchen.",
+        "It is [expected] that prices will rise next year.",
+        "It is [reported] that two people were hurt.",
+        "It was [thought] that the plan would fail."
+      ]
+    },
+    {
+      "see": "人＋is said、is believed",
+      "pick": "to V；講過去用 to have p.p.",
+      "ex": [
+        "She is said [to be] very kind.",
+        "The company is believed [to have lost] money last year.",
+        "He is said [to have worked] in Japan before.",
+        "The new phone is expected [to sell] well.",
+        "The painting is said [to have been] lost in a fire."
+      ]
+    },
+    {
+      "see": "be made + 空格",
+      "pick": "be made to V，要加 to",
+      "ex": [
+        "She was made [to wait] for two hours.",
+        "We were made [to sign] a new contract.",
+        "They were made [to pay] for the damage.",
+        "I was made [to clean] the whole kitchen."
+      ]
+    },
+    {
+      "see": "be seen / be heard + 空格",
+      "pick": "to V 或 V-ing，不接原形",
+      "ex": [
+        "He was seen [leaving] the bank.",
+        "She was heard [singing] in the shower.",
+        "The boy was seen [to run] away.",
+        "He was heard [to say] that he was leaving."
+      ]
+    },
+    {
+      "see": "let 改被動（沒有 be let）",
+      "pick": "allowed / permitted to",
+      "ex": [
+        "Students are not [allowed] to use phones in class.",
+        "We were [allowed] to leave early on Friday.",
+        "Visitors are [allowed] to take photos here.",
+        "Was he [allowed] to bring his dog?"
+      ]
+    },
+    {
+      "see": "get + 空格",
+      "pick": "p.p.，常講意外或變化",
+      "ex": [
+        "He got [fired] for being late too often.",
+        "My shirt got [caught] in the door.",
+        "Don't get [lost] in the big city.",
+        "We got [stuck] in traffic for an hour.",
+        "The window got [broken] during the storm.",
+        "Did your bag get [stolen]?"
+      ]
+    },
+    {
+      "see": "be + p.p. + 介系詞",
+      "pick": "整組背：known for、married to",
+      "ex": [
+        "This town is known [for] its hot springs.",
+        "She is interested [in] art.",
+        "He is known [as] a great cook.",
+        "I'm satisfied [with] the results.",
+        "She is married [to] a doctor.",
+        "The room was filled [with] people."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "It is ___ that the company will hire 100 workers.",
+      "options": [
+        "report",
+        "reported",
+        "reporting",
+        "reports"
+      ],
+      "correctIndex": 1,
+      "explanation": "It is said / reported that 是「據說、據報導」，is 後面用 p.p.：reported。report、reports 不能放在 is 後面；reporting 是它自己在報導。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Mr. Wu is said ___ the best cook in town.",
+      "options": [
+        "be",
+        "being",
+        "to be",
+        "was"
+      ],
+      "correctIndex": 2,
+      "explanation": "人 + is said 後面接 to V，用 to be。be 少了 to；being、was 都不能接在 is said 後面。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The workers were made ___ overtime last week.",
+      "options": [
+        "work",
+        "to work",
+        "working",
+        "worked"
+      ],
+      "correctIndex": 1,
+      "explanation": "make 主動是 make 人 + 原形，改成被動 be made 後面要加 to：to work。work 少了 to；working、worked 不能接在 were made 後面。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The thief was seen ___ out of the window.",
+      "options": [
+        "climbs",
+        "climbed",
+        "climb",
+        "climbing"
+      ],
+      "correctIndex": 3,
+      "explanation": "see 改成被動，後面接 to V 或 V-ing，這裡選 climbing。climb 少了 to；climbs、climbed 不能接在 was seen 後面。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Mr. Lin got ___ in a car accident last month.",
+      "options": [
+        "hurt",
+        "hurting",
+        "to hurt",
+        "hurts"
+      ],
+      "correctIndex": 0,
+      "explanation": "get + p.p. 是被動，常講意外，hurt 的 p.p. 還是 hurt。hurting、to hurt、hurts 都不是 p.p.。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The house is said ___ built in 1900.",
+      "options": [
+        "to be",
+        "to have been",
+        "being",
+        "was"
+      ],
+      "correctIndex": 1,
+      "explanation": "房子是 1900 年蓋的，比「據說」早，用 to have been + p.p.。to be 講現在，和 1900 對不上；being、was 不能接在 is said 後面。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The children were made ___ their rooms before dinner. (clean)",
+      "answers": [
+        "to clean"
+      ],
+      "explanation": "be made 是被動，後面要加 to：to clean。不能只寫 clean。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "It ___ that the price of oil will go up again. (believe)",
+      "answers": [
+        "is believed",
+        "'s believed"
+      ],
+      "explanation": "It is believed that 是「大家相信」，寫 is believed。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "It is believed that Ms. Chen ___ the best person for the job.",
+      "options": [
+        "is",
+        "to be",
+        "being",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "It is believed that 後面是完整的句子，Ms. Chen 後面要一般動詞 is。to be 是 Ms. Chen is believed to be 的寫法；being、be 不能當這句的動詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "He was heard ___ loudly in the meeting room.",
+      "options": [
+        "shout",
+        "to shout",
+        "shouted",
+        "shouts"
+      ],
+      "correctIndex": 1,
+      "explanation": "hear 改成被動，後面要加 to：to shout。shout 少了 to；shouted、shouts 不能接在 was heard 後面。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We were not ___ to use our phones during the test.",
+      "options": [
+        "let",
+        "allowed",
+        "had",
+        "kept"
+      ],
+      "correctIndex": 1,
+      "explanation": "let 沒有被動，要改成 be allowed to：allowed。were let to、were had to、were kept to 都不成句。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The meeting room got ___ before the guests arrived.",
+      "options": [
+        "clean",
+        "cleaning",
+        "to clean",
+        "cleaned"
+      ],
+      "correctIndex": 3,
+      "explanation": "房間是被打掃，get + p.p.：cleaned。clean、cleaning、to clean 都變成房間自己去打掃。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Two men were seen ___ the bank at midnight.",
+      "options": [
+        "entering",
+        "enter",
+        "entered",
+        "enters"
+      ],
+      "correctIndex": 0,
+      "explanation": "see 改成被動，後面接 to V 或 V-ing，這裡選 entering。enter 少了 to；entered、enters 不能接在 were seen 後面。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The company is reported ___ 200 workers last year.",
+      "options": [
+        "to hire",
+        "hiring",
+        "to have hired",
+        "hired"
+      ],
+      "correctIndex": 2,
+      "explanation": "僱人是去年的事，比報導早，用 to have hired。to hire 和 last year 對不上；hiring、hired 不能接在 is reported 後面。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "She was seen ___ the office at 9 p.m. (leave)",
+      "answers": [
+        "to leave",
+        "leaving"
+      ],
+      "explanation": "see 改成被動，後面接 to leave 或 leaving 都對，不能只寫 leave。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Their car ___ damaged in the storm last night. (get)",
+      "answers": [
+        "got"
+      ],
+      "explanation": "get + p.p. 是被動，last night 用過去式 got。"
+    }
+  ]
+}

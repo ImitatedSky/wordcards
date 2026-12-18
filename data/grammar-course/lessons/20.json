@@ -2,10 +2,10 @@
   "id": "20",
   "unit": "D",
   "title": "和事實相反：if + 過去式，would + 原形",
-  "rule": "和事實相反：if 用過去式，另一半用 would。",
+  "rule": "和現在事實相反：if 用過去式，另一半用 would。",
   "steps": [
-    "另一半有 would / could：if 那半用過去式",
-    "if 那半是過去式：另一半用 would + 原形",
+    "先確定是在講現在不可能的事",
+    "if 那半用過去式，另一半 would + 原形",
     "if 那半的 be 動詞用 were，考試不寫 was"
   ],
   "good": "If I had more time, I would help you.",
@@ -206,7 +206,8 @@
       "type": "fill_in_blank",
       "prompt": "If I knew her number, I ___ her now. (will call)",
       "answers": [
-        "would call"
+        "would call",
+        "'d call"
       ],
       "explanation": "if 那半是過去式 knew，是假設（其實不知道），另一半把 will 改成 would，寫 would call。"
     },
@@ -219,6 +220,71 @@
         "had"
       ],
       "explanation": "另一半有 could，和 would 一樣是假設，if 那半用過去式 had。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "另一半 would＋原形講現在",
+      "pick": "if 那半用過去式",
+      "ex": [
+        "If she [lived] here, she could walk to work.",
+        "If we [knew] his address, we might visit him.",
+        "If the room [had] a window, it would feel bigger.",
+        "If he [worked] harder, he could do much better.",
+        "If you [spoke] more slowly, I would understand you."
+      ]
+    },
+    {
+      "see": "if 過去式，另一半空格",
+      "pick": "講現在：would / could + 原形",
+      "ex": [
+        "If I won a lot of money, I [would buy] a house.",
+        "If you asked her, she [would say] yes.",
+        "If it snowed here, the kids [would be] happy.",
+        "If we had more time, we could [visit] Kyoto.",
+        "If the bus came more often, I [would take] it."
+      ]
+    },
+    {
+      "see": "另一半 would，if 缺 be 動詞",
+      "pick": "were（I、he、it 也一樣）",
+      "ex": [
+        "If I [were] you, I would call her.",
+        "If he [were] here, he would help us.",
+        "If the shop [were] open, I would buy bread.",
+        "If it [were] Sunday, I would sleep late."
+      ]
+    },
+    {
+      "see": "I wish / If only + 現在的事",
+      "pick": "過去式；be 用 were",
+      "ex": [
+        "I wish I [had] more time to read.",
+        "I wish it [were] the weekend.",
+        "If only I [could] speak Japanese.",
+        "She wishes she [lived] near the sea.",
+        "If only my boss [were] more patient."
+      ]
+    },
+    {
+      "see": "另一半是 will / can / please",
+      "pick": "真的可能發生，if 用現在式（第 19 課）",
+      "ex": [
+        "If it [rains] tomorrow, we will stay in.",
+        "If you [are] free, please call me.",
+        "If the price [drops], we can buy two.",
+        "If she [comes], I will tell her."
+      ]
+    },
+    {
+      "see": "if 那半 had p.p.，另一半沒有 now",
+      "pick": "would / could have p.p.",
+      "ex": [
+        "If I had seen you, I would [have said] hello.",
+        "If you had asked, I would [have helped].",
+        "If we had left earlier, we could [have caught] the bus.",
+        "If she had known, she would [have come]."
+      ]
     }
   ]
 }

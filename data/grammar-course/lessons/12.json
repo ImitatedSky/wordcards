@@ -10,6 +10,60 @@
   ],
   "good": "The report was written by Ms. Lin.",
   "bad": "The report wrote by Ms. Lin.",
+  "quick": [
+    {
+      "see": "空格前已有 be / been / being",
+      "pick": "被做 → p.p.；自己在做 → V-ing",
+      "ex": [
+        "The new rules were [explained] at the meeting.",
+        "All orders are [shipped] within two days.",
+        "Lunch will be [served] at noon.",
+        "Mr. Lin is [writing] the report now.",
+        "The report is [written] in English."
+      ]
+    },
+    {
+      "see": "被動要換時態",
+      "pick": "時態放在 be 上，p.p. 不動",
+      "ex": [
+        "The meeting [will be held] in Room 5.",
+        "The package [has been delivered] to your office.",
+        "The road [is being repaired] right now.",
+        "The tickets [can be bought] at the station.",
+        "The old printer [was replaced] last week."
+      ]
+    },
+    {
+      "see": "by + 人 / 公司 在句尾",
+      "pick": "通常是被動",
+      "ex": [
+        "This photo [was taken] by my sister.",
+        "The plan was [approved] by the manager.",
+        "These cakes [are made] by a small shop.",
+        "The new office [was designed] by a young team."
+      ]
+    },
+    {
+      "see": "happen、arrive、take place",
+      "pick": "沒有被動，直接用主動",
+      "ex": [
+        "The fire [happened] at midnight.",
+        "Your package [arrived] this morning.",
+        "A strange message [appeared] on my screen.",
+        "The accident [took place] near the station."
+      ]
+    },
+    {
+      "see": "主詞是東西，動詞要人去做",
+      "pick": "東西不會自己做 → be + p.p.",
+      "ex": [
+        "The windows [are checked] once a year.",
+        "Dinner [was cooked] by my father.",
+        "Your car [is being washed] now.",
+        "This song [is sung] at every wedding."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "l1",

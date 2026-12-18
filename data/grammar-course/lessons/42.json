@@ -1,0 +1,312 @@
+{
+  "id": "42",
+  "unit": "H",
+  "title": "助動詞＋have p.p.",
+  "rule": "猜過去或後悔過去：助動詞 + have + p.p.。",
+  "steps": [
+    "講已經過去的事：助動詞後面接 have p.p.",
+    "該做沒做選 should；一定是選 must",
+    "不可能選 can't；其實不必選 needn't"
+  ],
+  "good": "You should have told me earlier.",
+  "bad": "You should had told me earlier.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The street is wet. It ___ last night.",
+      "options": [
+        "must rain",
+        "must have rained",
+        "should have rained",
+        "needn't have rained"
+      ],
+      "correctIndex": 1,
+      "explanation": "地是濕的，推測昨晚一定下過雨，用 must have rained。must rain 講現在；should have rained 是「本來該下」；needn't have rained 是「其實不必下」。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I failed yesterday's test. I ___ harder the night before.",
+      "options": [
+        "should have studied",
+        "should study",
+        "must have studied",
+        "can't have studied"
+      ],
+      "correctIndex": 0,
+      "explanation": "考壞了，後悔沒做，用 should have studied（早該）。should study 講現在或以後；must have studied 是「一定讀過」；can't have studied 是「不可能讀過」。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Tom was in Taipei all day yesterday. He ___ you in Tainan.",
+      "options": [
+        "must have seen",
+        "should have seen",
+        "can't have seen",
+        "needn't have seen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tom 昨天整天在台北，不可能在台南看到你，用 can't have seen。must have seen 是「一定看到」；should have seen 是「本來該看到」；needn't 是「不必」。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We ___ so much food; only three people came.",
+      "options": [
+        "must have cooked",
+        "can't have cooked",
+        "needn't cook",
+        "needn't have cooked"
+      ],
+      "correctIndex": 3,
+      "explanation": "煮了很多，結果只來三個人，其實不必煮那麼多，用 needn't have cooked。must、can't have 是猜測，不合；needn't cook 講現在或以後。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "You ___ hurt on that road. Luckily, you were fine.",
+      "options": [
+        "could have been",
+        "must have been",
+        "should have been",
+        "needn't have been"
+      ],
+      "correctIndex": 0,
+      "explanation": "你沒事，但本來可能受傷，用 could have been。must have been 是「一定受傷了」，和 you were fine 打架；should have been 是「本來該」；needn't have been 不通。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "She must have ___ the bus; she isn't here yet.",
+      "options": [
+        "miss",
+        "missing",
+        "missed",
+        "misses"
+      ],
+      "correctIndex": 2,
+      "explanation": "must have 後面接 p.p.，miss 的 p.p. 是 missed。miss 是原形；missing 是 V-ing；misses 是現在式。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "I left my phone at home. I ___ it in my bag. (should put)",
+      "answers": [
+        "should have put",
+        "should've put"
+      ],
+      "explanation": "把手機忘在家，後悔沒做，講過去用 should have + p.p.，put 的 p.p. 還是 put。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The lights are off. They ___ home already. (must go)",
+      "answers": [
+        "must have gone",
+        "must've gone"
+      ],
+      "explanation": "燈都關了，推測他們一定已經回家，講過去用 must have + p.p.，go 的 p.p. 是 gone。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Ann's desk is empty. She ___ home early.",
+      "options": [
+        "should have gone",
+        "must have gone",
+        "needn't have gone",
+        "must go"
+      ],
+      "correctIndex": 1,
+      "explanation": "桌子空了，推測她一定已經回家，用 must have gone。should have gone 是「本來該走」；needn't have gone 是「其實不必走」；must go 是「現在必須走」。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "You ___ to the boss like that. Now he is angry.",
+      "options": [
+        "shouldn't have talked",
+        "mustn't have talked",
+        "can't have talked",
+        "needn't talk"
+      ],
+      "correctIndex": 0,
+      "explanation": "老闆生氣了，責備做了不該做的事，用 shouldn't have talked。mustn't have 不這樣用；can't have talked 是「不可能說過」；needn't talk 講現在。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "He ___ the whole report; he only got it five minutes ago.",
+      "options": [
+        "must have read",
+        "should have read",
+        "needn't have read",
+        "can't have read"
+      ],
+      "correctIndex": 3,
+      "explanation": "才拿到五分鐘，不可能讀完整份，用 can't have read。must have read 是「一定讀完了」；should have read 是「早該讀」；needn't have read 是「其實不必讀」。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I ___ a taxi. The office was only a short walk away.",
+      "options": [
+        "must have taken",
+        "can't have taken",
+        "needn't have taken",
+        "needn't take"
+      ],
+      "correctIndex": 2,
+      "explanation": "辦公室走路就到，搭了計程車其實不必，用 needn't have taken。must、can't have 是猜別人，不合；needn't take 講現在或以後。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We lost by only one point. We ___ the game with a little luck.",
+      "options": [
+        "can't have won",
+        "could have won",
+        "must have won",
+        "needn't have won"
+      ],
+      "correctIndex": 1,
+      "explanation": "只差一分，運氣好一點本來可以贏，用 could have won。can't have won、must have won 和「輸了」打架；needn't have won 不通。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "They should have ___ earlier.",
+      "options": [
+        "leave",
+        "leaving",
+        "leaves",
+        "left"
+      ],
+      "correctIndex": 3,
+      "explanation": "should have 後面接 p.p.，leave 的 p.p. 是 left。leave 是原形；leaving 是 V-ing；leaves 是現在式。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Mary isn't answering. She ___ her phone at home. (must leave)",
+      "answers": [
+        "must have left",
+        "must've left"
+      ],
+      "explanation": "她沒接，推測一定是把手機留在家了，講過去用 must have + p.p.，leave 的 p.p. 是 left。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Sorry, I ___ you yesterday. I forgot. (should call)",
+      "answers": [
+        "should have called",
+        "should've called"
+      ],
+      "explanation": "昨天忘了打，後悔沒做，講過去用 should have + p.p.，寫 should have called。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "現在看到證據，猜過去「一定是」",
+      "pick": "must have p.p.",
+      "ex": [
+        "Amy looks happy. She [must have passed] the test.",
+        "The door is open. Someone [must have left] it open.",
+        "Tom knows the news. Ken [must have told] him.",
+        "The light is on. Mom [must have come] home.",
+        "His eyes are red. He [must have slept] badly."
+      ]
+    },
+    {
+      "see": "該做沒做、後悔、責備",
+      "pick": "should have p.p.＝早該…",
+      "ex": [
+        "I am so tired. I [should have slept] earlier.",
+        "You [should have asked] me before you used my car.",
+        "The hotel is full. We [should have booked] it earlier.",
+        "He made a mistake. He [should have checked] the numbers.",
+        "The store is closed. We [should have come] earlier."
+      ]
+    },
+    {
+      "see": "做了才後悔",
+      "pick": "shouldn't have p.p.＝不該…",
+      "ex": [
+        "I feel sick. I [shouldn't have eaten] so much.",
+        "Now everyone knows. You [shouldn't have told] her.",
+        "We [shouldn't have stayed] up so late.",
+        "He got a ticket. He [shouldn't have driven] so fast."
+      ]
+    },
+    {
+      "see": "當時不在場、不可能",
+      "pick": "can't/couldn't have p.p.",
+      "ex": [
+        "Ben was with me. He [can't have broken] the window.",
+        "She was asleep. She [can't have called] you.",
+        "He [can't have seen] the movie; it opens next week.",
+        "The shop was closed. You couldn't [have bought] it there."
+      ]
+    },
+    {
+      "see": "本來可以或差點發生，但沒有",
+      "pick": "could / might have p.p.",
+      "ex": [
+        "That was close! You [could have been] hurt.",
+        "The ball nearly hit me. It [could have broken] my glasses.",
+        "Why did you walk? I could [have driven] you home.",
+        "You were lucky. The fire [could have spread] to the next room."
+      ]
+    },
+    {
+      "see": "做了才發現不必做",
+      "pick": "needn't have p.p.＝其實不必",
+      "ex": [
+        "You [needn't have brought] a gift, but thank you.",
+        "I [needn't have hurried]; the train was late.",
+        "We [needn't have worried]; the test was easy.",
+        "She [needn't have printed] it; we had copies."
+      ]
+    },
+    {
+      "see": "助動詞後面空格，講過去",
+      "pick": "have + p.p.，不寫 had 或過去式",
+      "ex": [
+        "He must have [forgotten] the meeting.",
+        "You should [have] called first.",
+        "They can't have [known] the answer.",
+        "She might [have taken] the wrong bus.",
+        "I should have [gone] to bed earlier."
+      ]
+    },
+    {
+      "see": "講現在或以後（now、tomorrow）",
+      "pick": "助動詞 + 原形，不加 have",
+      "ex": [
+        "It is late. You [should go] home now.",
+        "His car is here. Ken [must be] at home now.",
+        "That [can't be] Amy; she is in Japan this week.",
+        "The store opens at ten. We [needn't hurry]."
+      ]
+    }
+  ]
+}

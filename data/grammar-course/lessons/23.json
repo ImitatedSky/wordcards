@@ -1,5 +1,7 @@
 {
-  "id": "23", "unit": "E", "title": "-ing 和 -ed 當形容詞",
+  "id": "23",
+  "unit": "E",
+  "title": "-ing 和 -ed 當形容詞",
   "rule": "名詞自己做用 -ing，被做或人的感覺用 -ed。",
   "steps": [
     "找出它在形容哪個名詞",
@@ -9,69 +11,272 @@
   "good": "The movie was boring, so I was bored.",
   "bad": "The movie was bored, so I was boring.",
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The news was very ___, and nobody believed it at first.",
-      "options": ["surprised", "surprising", "surprise", "surprises"], "correctIndex": 1,
-      "explanation": "形容 the news，是消息讓人驚訝，用 surprising。surprised 是人自己的感覺；surprise、surprises 不是形容詞，very 後面不能放。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "surprised",
+        "surprising",
+        "surprise",
+        "surprises"
+      ],
+      "correctIndex": 1,
+      "explanation": "形容 the news，是消息讓人驚訝，用 surprising。surprised 是人自己的感覺；surprise、surprises 不是形容詞，very 後面不能放。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "I am very ___ in Japanese history.",
-      "options": ["interesting", "interest", "interests", "interested"], "correctIndex": 3,
-      "explanation": "形容 I，是人自己的感覺，用 interested。interesting 是「讓人有興趣的」；interest、interests 不是形容詞，very 後面不能放。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "interesting",
+        "interest",
+        "interests",
+        "interested"
+      ],
+      "correctIndex": 3,
+      "explanation": "形容 I，是人自己的感覺，用 interested。interesting 是「讓人有興趣的」；interest、interests 不是形容詞，very 後面不能放。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Please be careful with the ___ glass on the floor.",
-      "options": ["break", "breaking", "broken", "broke"], "correctIndex": 2,
-      "explanation": "形容 glass，玻璃是被打破的，用 broken。breaking 是玻璃自己去打破東西；break、broke 是動詞，不能放在名詞前面形容它。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "break",
+        "breaking",
+        "broken",
+        "broke"
+      ],
+      "correctIndex": 2,
+      "explanation": "形容 glass，玻璃是被打破的，用 broken。breaking 是玻璃自己去打破東西；break、broke 是動詞，不能放在名詞前面形容它。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The girl ___ next to Tom is my cousin.",
-      "options": ["sitting", "sits", "sit", "is sitting"], "correctIndex": 0,
-      "explanation": "句子的動詞是後面的 is，前面用 sitting 形容 the girl（她自己坐著）。sits、sit、is sitting 都是動詞，一句會有兩個動詞。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "sitting",
+        "sits",
+        "sit",
+        "is sitting"
+      ],
+      "correctIndex": 0,
+      "explanation": "句子的動詞是後面的 is，前面用 sitting 形容 the girl（她自己坐著）。sits、sit、is sitting 都是動詞，一句會有兩個動詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The books ___ by this writer are very popular.",
-      "options": ["writing", "written", "wrote", "write"], "correctIndex": 1,
-      "explanation": "形容 the books，書是被寫的（有 by），用 written。writing 是書自己在寫；wrote、write 是動詞，句子已經有 are。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "writing",
+        "written",
+        "wrote",
+        "write"
+      ],
+      "correctIndex": 1,
+      "explanation": "形容 the books，書是被寫的（有 by），用 written。writing 是書自己在寫；wrote、write 是動詞，句子已經有 are。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Everyone fell asleep in his class. He is a ___ teacher.",
-      "options": ["bored", "bore", "bores", "boring"], "correctIndex": 3,
-      "explanation": "大家都睡著，是他讓人無聊，用 boring。形容人不一定用 -ed：bored 是他自己覺得無聊；bore、bores 是動詞。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "bored",
+        "bore",
+        "bores",
+        "boring"
+      ],
+      "correctIndex": 3,
+      "explanation": "大家都睡著，是他讓人無聊，用 boring。形容人不一定用 -ed：bored 是他自己覺得無聊；bore、bores 是動詞。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "The students were very ___ about the school trip. (excite)",
-      "answers": ["excited"],
-      "explanation": "形容 the students，是人自己的感覺，用 excited。exciting 是「讓人興奮的」，要拿來形容 trip。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "excited"
+      ],
+      "explanation": "形容 the students，是人自己的感覺，用 excited。exciting 是「讓人興奮的」，要拿來形容 trip。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "Who is the man ___ to your father over there? (talk)",
-      "answers": ["talking"],
-      "explanation": "形容 the man，他自己在講話，用 talking。句子已經有動詞 is，不能再寫 talks 或 talked。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "talking",
+        "who is talking",
+        "who's talking"
+      ],
+      "explanation": "形容 the man，他自己在講話，用 talking。句子已經有動詞 is，不能再寫 talks 或 talked。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The long trip was very ___, so we went to bed early.",
-      "options": ["tiring", "tired", "tire", "tires"], "correctIndex": 0,
-      "explanation": "形容 the trip，是旅行讓人累，用 tiring。tired 是人自己的感覺；tire、tires 不是形容詞，very 後面不能放。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "tiring",
+        "tired",
+        "tire",
+        "tires"
+      ],
+      "correctIndex": 0,
+      "explanation": "形容 the trip，是旅行讓人累，用 tiring。tired 是人自己的感覺；tire、tires 不是形容詞，very 後面不能放。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "She felt very ___ when she heard the good news.",
-      "options": ["exciting", "excite", "excited", "excites"], "correctIndex": 2,
-      "explanation": "形容 she，是人自己的感覺，用 excited。exciting 是「讓人興奮的」；excite、excites 是動詞，very 後面不能放。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "exciting",
+        "excite",
+        "excited",
+        "excites"
+      ],
+      "correctIndex": 2,
+      "explanation": "形容 she，是人自己的感覺，用 excited。exciting 是「讓人興奮的」；excite、excites 是動詞，very 後面不能放。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "He bought a ___ car because new ones cost too much.",
-      "options": ["using", "use", "uses", "used"], "correctIndex": 3,
-      "explanation": "形容 car，車是被用過的，used car 就是二手車。using 是車自己在用東西；use、uses 不能放在名詞前面形容它。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "using",
+        "use",
+        "uses",
+        "used"
+      ],
+      "correctIndex": 3,
+      "explanation": "形容 car，車是被用過的，used car 就是二手車。using 是車自己在用東西；use、uses 不能放在名詞前面形容它。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The woman ___ a red hat is our new manager.",
-      "options": ["wears", "wearing", "wore", "worn"], "correctIndex": 1,
-      "explanation": "句子的動詞是 is，前面用 wearing 形容 the woman（她自己戴）。wears、wore 是動詞，會變兩個動詞；worn 是被戴，人不會被戴。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "wears",
+        "wearing",
+        "wore",
+        "worn"
+      ],
+      "correctIndex": 1,
+      "explanation": "句子的動詞是 is，前面用 wearing 形容 the woman（她自己戴）。wears、wore 是動詞，會變兩個動詞；worn 是被戴，人不會被戴。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Most of the people ___ to the party came late.",
-      "options": ["inviting", "invite", "invited", "invites"], "correctIndex": 2,
-      "explanation": "形容 the people，人是被邀請的，用 invited。inviting 是他們去邀請別人，後面要有受詞；invite、invites 是動詞，句子已經有 came。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "inviting",
+        "invite",
+        "invited",
+        "invites"
+      ],
+      "correctIndex": 2,
+      "explanation": "形容 the people，人是被邀請的，用 invited。inviting 是他們去邀請別人，後面要有受詞；invite、invites 是動詞，句子已經有 came。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The noise ___ from the kitchen woke me up.",
-      "options": ["comes", "coming", "came", "is coming"], "correctIndex": 1,
-      "explanation": "句子的動詞是 woke，前面用 coming 形容 the noise（聲音自己傳來）。comes、came、is coming 都是動詞，一句會有兩個動詞。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "comes",
+        "coming",
+        "came",
+        "is coming"
+      ],
+      "correctIndex": 1,
+      "explanation": "句子的動詞是 woke，前面用 coming 形容 the noise（聲音自己傳來）。comes、came、is coming 都是動詞，一句會有兩個動詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "I was very ___ to see him at the party. (surprise)",
-      "answers": ["surprised"],
-      "explanation": "形容 I，是人自己的感覺，用 surprised。surprising 是「讓人驚訝的」，拿來形容事情。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "surprised"
+      ],
+      "explanation": "形容 I，是人自己的感覺，用 surprised。surprising 是「讓人驚訝的」，拿來形容事情。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "This is a picture ___ by my little sister. (draw)",
-      "answers": ["drawn"],
-      "explanation": "形容 a picture，畫是被畫的（有 by），用 drawn。drawing 是畫自己在畫；drew 是過去式，不是 p.p.。" }
+      "answers": [
+        "drawn",
+        "that was drawn",
+        "which was drawn"
+      ],
+      "explanation": "形容 a picture，畫是被畫的（有 by），用 drawn。drawing 是畫自己在畫；drew 是過去式，不是 p.p.。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "形容事情（movie、news、job）",
+      "pick": "-ing：讓人覺得…",
+      "ex": [
+        "The game was really [exciting].",
+        "This job is so [tiring].",
+        "The test results were [disappointing].",
+        "His speech was [boring].",
+        "The news is [shocking]."
+      ]
+    },
+    {
+      "see": "形容人的感覺（I、she、students）",
+      "pick": "-ed：人自己覺得…",
+      "ex": [
+        "I'm [interested] in cooking.",
+        "She was [confused] by the map.",
+        "We were [disappointed] with the hotel.",
+        "Are you [worried] about the test?",
+        "He looked [tired] after work."
+      ]
+    },
+    {
+      "see": "人讓別人有這種感覺",
+      "pick": "人也用 -ing：a boring person",
+      "ex": [
+        "Everyone loves her. She is an [amazing] singer.",
+        "He tells the same joke again. He's so [annoying].",
+        "Nobody listens to him. He is a [boring] speaker.",
+        "She always makes us laugh. She is so [amusing]."
+      ]
+    },
+    {
+      "see": "名詞＋___＋by / 受詞 / 地方",
+      "pick": "被做 p.p.，自己做 V-ing",
+      "ex": [
+        "The bike [parked] by the door is Amy's.",
+        "The man [selling] fruit is my uncle.",
+        "Toys [made] in Taiwan are good.",
+        "The kids [playing] in the park are loud.",
+        "The letter [sent] by Amy never came."
+      ]
+    },
+    {
+      "see": "名詞前面放 broken / lost 這類",
+      "pick": "p.p.：被打破、走失、煮過",
+      "ex": [
+        "There's a [broken] window in the kitchen.",
+        "We found a [lost] dog.",
+        "Please drink [boiled] water.",
+        "I love [fried] chicken."
+      ]
+    }
   ]
 }

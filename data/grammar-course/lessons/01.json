@@ -4,6 +4,72 @@
   "steps": ["找動詞：to V 和單獨的 V-ing 不算", "沒動詞要補；有了又沒 and 連接就不能再放", "要再放一個：加 to 或改成 -ing"],
   "good": "I want to buy a new phone.",
   "bad": "I want buy a new phone.",
+  "quick": [
+    {
+      "see": "名詞後面有空格，後面還有 is / was",
+      "pick": "放 V-ing（自己做）或 p.p.（被做）",
+      "ex": [
+        "The boy [sitting] next to me is my cousin.",
+        "The car [parked] outside is mine.",
+        "The people [waiting] in line looked tired.",
+        "The letter [written] in red is from Amy.",
+        "The dog [barking] all night was ours."
+      ]
+    },
+    {
+      "see": "句首空格，後面還有動詞",
+      "pick": "V-ing 當主詞，後面動詞用單數",
+      "ex": [
+        "[Swimming] in the sea is fun in summer.",
+        "[Learning] a new language takes time.",
+        "Eating vegetables [is] good for you.",
+        "Reading books [makes] me happy.",
+        "[Getting] up early is hard for me."
+      ]
+    },
+    {
+      "see": "and / but / or 後面的動詞",
+      "pick": "和前面的動詞用同一種時態",
+      "ex": [
+        "She got up and [made] breakfast.",
+        "He usually walks to work and [takes] the bus home.",
+        "We sang songs and [danced] all night.",
+        "Close the door and [turn] off the light.",
+        "I called him, but he [didn't] answer."
+      ]
+    },
+    {
+      "see": "want、hope、decide、plan 後面",
+      "pick": "to V",
+      "ex": [
+        "We decided [to stay] home.",
+        "I plan [to visit] my aunt next week.",
+        "She needs [to finish] this today.",
+        "They agreed [to help] us."
+      ]
+    },
+    {
+      "see": "enjoy、finish、mind 後面",
+      "pick": "V-ing",
+      "ex": [
+        "He finished [cleaning] his room.",
+        "I don't mind [waiting] here.",
+        "She practices [playing] the piano every day.",
+        "Do you enjoy [cooking]?"
+      ]
+    },
+    {
+      "see": "介系詞（for、without、at）後面",
+      "pick": "V-ing，不放原形",
+      "ex": [
+        "Thanks for [helping] me.",
+        "He left without [saying] goodbye.",
+        "She is good at [drawing].",
+        "How about [going] out tonight?",
+        "Wash your hands before [eating]."
+      ]
+    }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "I want ___ a cup of coffee.",

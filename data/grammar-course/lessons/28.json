@@ -2,14 +2,77 @@
   "id": "28",
   "unit": "F",
   "title": "many / much / each / every",
-  "rule": "看名詞：有 s 用 many，不能數用 much。",
+  "rule": "可數複數用 many，不能數用 much。",
   "steps": [
-    "名詞是複數（多半有 s）：many / few",
+    "可數複數（people 也算）：many / few",
     "沒加 s、不能數：much / little",
     "each / every 接單數名詞和單數動詞"
   ],
   "good": "We do not have much time.",
   "bad": "We do not have many time.",
+  "quick": [
+    {
+      "see": "news、advice、traffic 當主詞",
+      "pick": "不能數：不加 s，動詞用單數",
+      "ex": [
+        "The news [is] good.",
+        "We need more [furniture] for the new office.",
+        "There [is] a lot of traffic today.",
+        "She gave me a piece of [advice].",
+        "All the equipment [was] checked."
+      ]
+    },
+    {
+      "see": "each of / one of＋the＋名詞",
+      "pick": "名詞用複數，動詞用單數",
+      "ex": [
+        "Each of my friends [lives] nearby.",
+        "One of my teachers [is] from Canada.",
+        "Each of the [boxes] is heavy.",
+        "One of the [players] got hurt."
+      ]
+    },
+    {
+      "see": "every＋數字（every two days）",
+      "pick": "＝每隔，名詞用複數",
+      "ex": [
+        "The bus comes every ten [minutes].",
+        "I visit my grandma every two [weeks].",
+        "Take this medicine every six [hours].",
+        "The Olympics are held every four [years]."
+      ]
+    },
+    {
+      "see": "主詞是複數，each 放在後面",
+      "pick": "動詞照主詞用複數",
+      "ex": [
+        "They each [have] a car.",
+        "We each [have] our own room.",
+        "My sisters each [have] a bike.",
+        "The tickets cost $10 [each]."
+      ]
+    },
+    {
+      "see": "兩個裡的每一個，或後面接 of",
+      "pick": "用 each；every 不接 of",
+      "ex": [
+        "She had a bag in [each] hand.",
+        "[Each] of us got a gift.",
+        "There are trees on [each] side of the road.",
+        "[Each] of them has a key."
+      ]
+    },
+    {
+      "see": "How ___ 問多少",
+      "pick": "可數 many；不能數和錢 much",
+      "ex": [
+        "How [much] is this shirt?",
+        "How [many] people came?",
+        "How [much] water do you drink a day?",
+        "How [many] times have you been there?"
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "l1",

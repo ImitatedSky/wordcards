@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom'
-import { Check, Play, RotateCcw } from 'lucide-react'
+import { Check, ChevronRight, Play, RotateCcw } from 'lucide-react'
 import { buildReview, isLessonDone } from './course'
 import { useCourse } from './useCourse'
 
 const FOCUS = 'outline-none focus-visible:ring-2 focus-visible:ring-ring'
+const ROW = `flex min-h-14 items-center justify-between gap-3 rounded-xl bg-secondary px-4 font-medium transition-colors hover:bg-accent ${FOCUS}`
+const ADVANCED = ['G', 'H']
 
 export function CourseHome() {
   const data = useCourse()
@@ -12,6 +14,11 @@ export function CourseHome() {
 
   const nextLesson = course.lessons.find((l) => !isLessonDone(l, progress))
   const reviewCount = buildReview(course, progress).length
+  // 還在基礎課時，給會的人一個跳過去的入口
+  const nextAdvanced =
+    nextLesson && !ADVANCED.includes(nextLesson.unit)
+      ? course.lessons.find((l) => ADVANCED.includes(l.unit) && !isLessonDone(l, progress))
+      : undefined
 
   return (
     <div className="space-y-4">
@@ -28,11 +35,22 @@ export function CourseHome() {
         </Link>
       )}
 
+      {nextAdvanced && (
+        <Link to={`/grammar/course/${nextAdvanced.id}`} className={ROW}>
+          直接從多益、高中開始
+          <ChevronRight className="size-5 shrink-0 text-muted-foreground" aria-hidden="true" />
+        </Link>
+      )}
+
+      {course.lessons.length > 0 && (
+        <Link to="/grammar/course/part5" className={ROW}>
+          多益 Part 5 速解
+          <ChevronRight className="size-5 shrink-0 text-muted-foreground" aria-hidden="true" />
+        </Link>
+      )}
+
       {reviewCount > 0 && (
-        <Link
-          to="/grammar/course/review"
-          className={`flex min-h-14 items-center justify-between gap-3 rounded-xl bg-secondary px-4 font-medium transition-colors hover:bg-accent ${FOCUS}`}
-        >
+        <Link to="/grammar/course/review" className={ROW}>
           <span className="flex items-center gap-2">
             <RotateCcw className="size-4" aria-hidden="true" />
             複習

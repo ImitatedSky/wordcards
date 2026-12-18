@@ -10,6 +10,70 @@
   ],
   "good": "I called him yesterday.",
   "bad": "I call him yesterday.",
+  "quick": [
+    {
+      "see": "tomorrow、next、soon、later",
+      "pick": "will + 原形",
+      "ex": [
+        "I [will call] you back tomorrow morning.",
+        "Ms. Wang [will send] the price list next week.",
+        "Our team [will finish] the plan in two days.",
+        "Don't worry. I [will help] you with the boxes later."
+      ]
+    },
+    {
+      "see": "ago、last、just now",
+      "pick": "過去式",
+      "ex": [
+        "Mr. Chen [moved] to Taipei in 2019.",
+        "I [saw] your message just now.",
+        "When I was young, I [lived] near the sea.",
+        "The meeting [ended] an hour ago.",
+        "We [had] a big party last Friday."
+      ]
+    },
+    {
+      "see": "usually、often、every",
+      "pick": "現在式，主詞單數加 s",
+      "ex": [
+        "Mr. Wu usually [takes] the bus to work.",
+        "We often [eat] lunch together on Fridays.",
+        "She always [checks] her email before lunch.",
+        "The bus [comes] every fifteen minutes.",
+        "My boss never [drinks] coffee after 3 p.m."
+      ]
+    },
+    {
+      "see": "Look!、at the moment",
+      "pick": "am / is / are + V-ing",
+      "ex": [
+        "Listen! The phone [is ringing].",
+        "Please wait. Mr. Lin [is talking] on the phone at the moment.",
+        "Look! The bus [is coming].",
+        "Be quiet, please. Dad [is working] in his room."
+      ]
+    },
+    {
+      "see": "when / while + 過去式的另一件事",
+      "pick": "正在做的那件：was/were + V-ing",
+      "ex": [
+        "I [was taking] a shower when you called.",
+        "While we [were having] lunch, the boss came in.",
+        "We [were watching] TV when the lights went out.",
+        "The phone rang while I [was driving]."
+      ]
+    },
+    {
+      "see": "and 連兩個動作，時間詞在前半",
+      "pick": "後半照前半的時態",
+      "ex": [
+        "He came in, sat down, and [opened] his bag.",
+        "I got up early yesterday and [went] to the gym.",
+        "She usually gets up at six and [goes] jogging.",
+        "Tomorrow we will meet the customer and [show] her the plan."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "l1",

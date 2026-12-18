@@ -1,0 +1,289 @@
+{
+  "id": "45",
+  "unit": "H",
+  "title": "介系詞＋which / whom",
+  "rule": "介系詞後面只能接 whom / which，不接 that。",
+  "steps": [
+    "介系詞跟著後面的動詞：talk to → to whom",
+    "逗號＋some of 這類：人 whom，物 which",
+    "有 and / but 就用 them，不用 whom"
+  ],
+  "good": "He has two sons, both of whom are doctors.",
+  "bad": "He has two sons, both of them are doctors.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This is the person ___ whom we depend.",
+      "options": [
+        "on",
+        "at",
+        "for",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "動詞是 depend on（依靠），介系詞 on 搬到 whom 前面。at、for、to 都不和 depend 搭配。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "He has three sisters, all of ___ live in Taipei.",
+      "options": [
+        "them",
+        "who",
+        "whom",
+        "which"
+      ],
+      "correctIndex": 2,
+      "explanation": "逗號後面沒有 and，要用 whom 把兩句接起來；姊妹是人，of 後面用 whom。them 會變成兩句直接相連；who 不能放 of 後面；which 給東西。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "He has three sisters, and all of ___ live in Taipei.",
+      "options": [
+        "whom",
+        "them",
+        "which",
+        "they"
+      ],
+      "correctIndex": 1,
+      "explanation": "已經有 and 接兩句，後面是一般句子，用 them。and 和 whom、which 不能同時用來接；of 後面要受格，they 不行。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "This is the house in ___ I was born.",
+      "options": [
+        "that",
+        "where",
+        "whom",
+        "which"
+      ],
+      "correctIndex": 3,
+      "explanation": "介系詞 in 後面，東西用 which，I was born 很完整。in 後面不能用 that；where 前面不能再放 in；whom 給人。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "She failed the test, ___ made her parents sad.",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "it"
+      ],
+      "correctIndex": 1,
+      "explanation": "讓爸媽難過的是「她考不及格」這整件事，逗號後用 which 指前面整句。逗號後不能用 that；what 前面不能有句子；it 會變成兩句直接相連。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "We bought ten boxes, some of ___ were damaged.",
+      "options": [
+        "which",
+        "them",
+        "whom",
+        "what"
+      ],
+      "correctIndex": 0,
+      "explanation": "逗號後沒有 and，箱子是東西，用 some of which。them 會變成兩句直接相連；whom 給人；what 不能放 of 後面接在名詞後。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The woman with ___ I work is from Japan. (who / whom / which)",
+      "answers": [
+        "whom"
+      ],
+      "explanation": "介系詞 with 後面，人用 whom。who 不能放在介系詞後面；which 給東西。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "I have many books, most of ___ are about history. (which / whom / them)",
+      "answers": [
+        "which"
+      ],
+      "explanation": "逗號後沒有 and，書是東西，用 most of which。whom 給人；them 會變成兩句直接相連。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The topic ___ which we talked was boring.",
+      "options": [
+        "about",
+        "with",
+        "at",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "talk about a topic（談論一個話題），about 搬到 which 前面。with 後面接人；at、for 不和 talk 搭配談話題。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The friend ___ whom I borrowed the money is Amy.",
+      "options": [
+        "to",
+        "from",
+        "at",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "borrow from 某人（跟某人借），from 搬到 whom 前面。to 是 lend to（借給別人）；at、of 不和 borrow 搭配。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We interviewed ten people, none of ___ was qualified.",
+      "options": [
+        "them",
+        "who",
+        "which",
+        "whom"
+      ],
+      "correctIndex": 3,
+      "explanation": "逗號後沒有 and，ten people 是人，用 none of whom。them 會變成兩句直接相連；who 不能放 of 後面；which 給東西。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The meeting ran late, ___ meant I missed the bus.",
+      "options": [
+        "this",
+        "that",
+        "which",
+        "what"
+      ],
+      "correctIndex": 2,
+      "explanation": "害我沒搭上車的是「會議拖太久」這整件事，逗號後用 which。this 會變成兩句直接相連；逗號後不能用 that；what 前面不能有句子。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "Ms. Lin, ___ I spoke on the phone, will call back.",
+      "options": [
+        "to whom",
+        "whom",
+        "who",
+        "to which"
+      ],
+      "correctIndex": 0,
+      "explanation": "speak to 某人，to 要跟著搬到 whom 前面。whom、who 少了 to，spoke 接不到人；to which 給東西。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "That is the reason ___ which he left the company.",
+      "options": [
+        "of",
+        "by",
+        "for",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "for this reason（因為這個原因），所以是 the reason for which，等於 the reason why。of、by、at 不和 reason 搭配。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "There are 30 students in the class, half of ___ are girls. (whom / them / who)",
+      "answers": [
+        "whom"
+      ],
+      "explanation": "逗號後沒有 and，學生是人，of 後面用 whom。them 會變成兩句直接相連；who 不能放 of 後面。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "The chair on ___ you are sitting is very old. (that / which / whom)",
+      "answers": [
+        "which"
+      ],
+      "explanation": "介系詞 on 後面，椅子是東西，用 which。on 後面不能用 that；whom 給人。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "介系詞＋___＋完整句",
+      "pick": "人 whom，東西 which，不用 that",
+      "ex": [
+        "The girl with [whom] I danced is Amy.",
+        "The knife with [which] he cut the bread was sharp.",
+        "The customer to [whom] we sent the bill has paid.",
+        "This is the box in [which] I keep my keys.",
+        "The manager for [whom] I work is very strict."
+      ]
+    },
+    {
+      "see": "選介系詞：___ which / whom",
+      "pick": "看後面動詞平常和哪個介系詞連用",
+      "ex": [
+        "The music [to] which we listened was nice.",
+        "The man [on] whom we rely is our boss.",
+        "The test [for] which I studied was easy.",
+        "The friend [from] whom I learned this is Ken.",
+        "The people [with] whom I live are nice."
+      ]
+    },
+    {
+      "see": "地方時間名詞＋in / at / on ___",
+      "pick": "which，不選 where / that",
+      "ex": [
+        "The town in [which] I grew up is small.",
+        "The day on [which] we met was rainy.",
+        "The hotel at [which] we stayed was cheap.",
+        "The year in [which] he was born was 2001."
+      ]
+    },
+    {
+      "see": "逗號＋some / all of ___",
+      "pick": "人 whom，東西 which，不用 them",
+      "ex": [
+        "I have two brothers, both of [whom] are tall.",
+        "She wrote three books, all of [which] sold well.",
+        "We met many people, some of [whom] spoke English.",
+        "He gave me ten apples, half of [which] were bad.",
+        "There were 20 guests, most of [whom] came late.",
+        "I sent five letters, none of [which] got a reply."
+      ]
+    },
+    {
+      "see": "逗號後已經有 and / but",
+      "pick": "用 them，不用 whom / which",
+      "ex": [
+        "I have two cats, and both of [them] are white.",
+        "We got many letters, but none of [them] were useful.",
+        "He bought five shirts, and most of [them] were blue.",
+        "I met three new workers, and all of [them] were friendly."
+      ]
+    },
+    {
+      "see": "逗號＋___＋動詞，指前面整件事",
+      "pick": "which，不用 that / it",
+      "ex": [
+        "He passed the test, [which] surprised everyone.",
+        "The train was late, [which] made me angry.",
+        "She never called back, [which] was strange.",
+        "Prices went up again, [which] hurt our business."
+      ]
+    }
+  ]
+}

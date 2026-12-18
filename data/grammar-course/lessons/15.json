@@ -10,6 +10,78 @@
   ],
   "good": "My boss let me go home early.",
   "bad": "My boss let me to go home early.",
+  "quick": [
+    {
+      "see": "help + 人 + 空格",
+      "pick": "原形或 to V，不能 V-ing",
+      "ex": [
+        "Can you help me [carry] these boxes?",
+        "This tool helps you [save] time.",
+        "She helped me [find] a new apartment.",
+        "The training will help new workers [learn] the system."
+      ]
+    },
+    {
+      "see": "get + 人 + 空格",
+      "pick": "get 要加 to，意思和 have 一樣",
+      "ex": [
+        "I'll get Tom [to call] you back.",
+        "Can you get someone [to fix] the light?",
+        "She got her brother [to drive] her to work.",
+        "We finally got the boss [to agree]."
+      ]
+    },
+    {
+      "see": "get / have + 東西 + 空格",
+      "pick": "東西被做 → p.p.",
+      "ex": [
+        "I need to get my hair [cut].",
+        "Where did you get your phone [repaired]?",
+        "We had the office [cleaned] last weekend.",
+        "She got her report [checked] by her boss."
+      ]
+    },
+    {
+      "see": "ask、tell、want、allow + 人",
+      "pick": "要加 to；只有 let 不加",
+      "ex": [
+        "The boss allowed us [to leave] early.",
+        "My mother wants me [to be] a doctor.",
+        "He told me [to wait] outside.",
+        "Our manager asked us [to work] on Saturday."
+      ]
+    },
+    {
+      "see": "make + 人 + 空格（沒有動作）",
+      "pick": "接形容詞，不接副詞",
+      "ex": [
+        "The long meeting made everyone [tired].",
+        "His joke made the boss [angry].",
+        "The news made her very [happy].",
+        "Good lights make the office more [comfortable]."
+      ]
+    },
+    {
+      "see": "hear / see + 東西被做",
+      "pick": "p.p.",
+      "ex": [
+        "I heard my name [called] from behind.",
+        "I heard the song [played] on the radio.",
+        "We saw the boxes [loaded] onto the truck.",
+        "We saw the old tree [cut] down."
+      ]
+    },
+    {
+      "see": "watch、feel、notice + 人",
+      "pick": "和 see 一樣：原形或 V-ing",
+      "ex": [
+        "I felt the building [shake] last night.",
+        "We watched the sun [go] down.",
+        "I noticed a man [standing] at the door.",
+        "Did you notice anyone [enter] the room?"
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "l1",

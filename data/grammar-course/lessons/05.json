@@ -4,6 +4,39 @@
   "steps": ["看空格後面：是名詞，就選形容詞", "a / the / my 和名詞中間也選形容詞", "形容詞字尾：-ful、-ous、-ive、-al"],
   "good": "We had a successful meeting.",
   "bad": "We had a successfully meeting.",
+  "quick": [
+    { "see": "___ 後面是「形容詞＋名詞」", "pick": "選副詞，它修飾後面的形容詞",
+      "ex": [
+        "This is a [surprisingly] cheap hotel.",
+        "We need a [totally] different plan.",
+        "It was an [unusually] hot day.",
+        "He gave a [fairly] short speech.",
+        "They make [extremely] strong boxes."
+      ] },
+    { "see": "something / nothing 後面", "pick": "形容詞放後面：something new",
+      "ex": [
+        "Is there anything [wrong] with the printer?",
+        "Let's try something [different] this year.",
+        "I have nothing [important] to add.",
+        "Did you hear anything [strange] last night?",
+        "We need someone [honest] for this job."
+      ] },
+    { "see": "名詞前用 and / but 連兩個字", "pick": "兩個都選形容詞",
+      "ex": [
+        "The hotel has [clean] and quiet rooms.",
+        "We want a [simple] and cheap plan.",
+        "She is a [careful] and honest worker.",
+        "Thank you for your fast and [helpful] reply.",
+        "It was a long but [useful] meeting."
+      ] },
+    { "see": "選項同時有 -ful 和 -less", "pick": "-ful＝有，-less＝沒有，看意思選",
+      "ex": [
+        "Sorry, it was a [careless] mistake.",
+        "This broken pen is [useless].",
+        "The staff were very [helpful] today.",
+        "She never has accidents; she is a [careful] driver."
+      ] }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "We had a ___ meeting this morning.",

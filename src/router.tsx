@@ -12,6 +12,7 @@ import { QuizSessionPage } from './pages/QuizSessionPage'
 import { CourseLessonPage } from './pages/CourseLessonPage'
 import { CoursePracticePage } from './pages/CoursePracticePage'
 import { CourseReviewPage } from './pages/CourseReviewPage'
+import { CoursePart5Page } from './pages/CoursePart5Page'
 import { SettingsPage } from './pages/SettingsPage'
 import { NotificationsPage } from './pages/NotificationsPage'
 import { NotFoundPage } from './pages/NotFoundPage'
@@ -34,6 +35,7 @@ export const router = createBrowserRouter(
       { path: 'vocab/:id/practice', element: <PracticePage /> },
       { path: 'grammar', element: <GrammarPage /> },
       { path: 'grammar/course/review', element: <CourseReviewPage /> },
+      { path: 'grammar/course/part5', element: <CoursePart5Page /> },
       { path: 'grammar/course/:lessonId', element: <CourseLessonPage /> },
       { path: 'grammar/course/:lessonId/practice', element: <CoursePracticePage /> },
       { path: 'grammar/:id', element: <QuizPage /> },

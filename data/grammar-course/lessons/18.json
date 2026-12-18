@@ -1,73 +1,275 @@
 {
-  "id": "18", "unit": "D", "title": "轉折詞 however / therefore",
+  "id": "18",
+  "unit": "D",
+  "title": "轉折詞 however / therefore",
   "rule": "空格前是句點或分號、後有逗號，選轉折詞。",
-  "steps": ["前面句點或分號＋後面逗號：轉折詞", "前面只有逗號：but / so / although", "前後相反 however，因果 therefore"],
+  "steps": [
+    "前面句點或分號＋後面逗號：轉折詞",
+    "前面只有逗號：but / so / although",
+    "前後相反 however，因果 therefore"
+  ],
   "good": "The price is high. However, the phone sells well.",
   "bad": "The price is high, however the phone sells well.",
+  "quick": [
+    {
+      "see": "前後意思相反",
+      "pick": "However、Still＝然而",
+      "ex": [
+        "The hotel was full. [However], they found us a room.",
+        "Sales fell. [Nevertheless], we hired five people.",
+        "The room was small. [Still], we liked it.",
+        "The car is fast. [On the other hand], it uses a lot of gas."
+      ]
+    },
+    {
+      "see": "前面是原因，後面是結果",
+      "pick": "As a result、Thus＝所以",
+      "ex": [
+        "The road was closed. [As a result], we were late.",
+        "The printer broke. [Consequently], the report was late.",
+        "He worked hard. [Thus], he got the job.",
+        "Sales rose; [therefore], we hired more staff."
+      ]
+    },
+    {
+      "see": "後面再補一個優點或理由",
+      "pick": "In addition、Moreover＝而且",
+      "ex": [
+        "The room is big. [In addition], it has a nice view.",
+        "The job pays well. [Moreover], the hours are short.",
+        "The bus is cheap. [Furthermore], it is fast.",
+        "It is too late. [Besides], I am tired."
+      ]
+    },
+    {
+      "see": "前面是要求，後面是壞結果",
+      "pick": "Otherwise＝不然、否則",
+      "ex": [
+        "Please hurry. [Otherwise], we will miss the train.",
+        "Save your file; [otherwise], you may lose it.",
+        "Bring an umbrella. [Otherwise], you will get wet.",
+        "Sign in first. [Otherwise], you can't see the report."
+      ]
+    },
+    {
+      "see": "前面說不做 A，後面說改做 B",
+      "pick": "Instead＝改成、反而",
+      "ex": [
+        "We didn't take the bus. [Instead], we walked.",
+        "Don't call him. [Instead], send an email.",
+        "He didn't go home; [instead], he stayed late.",
+        "We didn't stay home. [Instead], we went to the park."
+      ]
+    }
+  ],
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The price is high. ___, the phone sells well.",
-      "options": ["Despite", "Although", "However", "Because"], "correctIndex": 2,
-      "explanation": "前面是句點、後面有逗號，要放轉折詞；前後意思相反，用 However。Despite 接名詞，Although、Because 後面不能加逗號。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "Despite",
+        "Although",
+        "However",
+        "Because"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面是句點、後面有逗號，要放轉折詞；前後意思相反，用 However。Despite 接名詞，Although、Because 後面不能加逗號。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "We lost money last month. ___, we need a new plan.",
-      "options": ["Therefore", "Because", "Although", "Since"], "correctIndex": 0,
-      "explanation": "前面句點、後面逗號，放轉折詞；賠錢所以要新計畫，是因果，用 Therefore。Because、Although、Since 後面不能直接加逗號。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "Therefore",
+        "Because",
+        "Although",
+        "Since"
+      ],
+      "correctIndex": 0,
+      "explanation": "前面句點、後面逗號，放轉折詞；賠錢所以要新計畫，是因果，用 Therefore。Because、Although、Since 後面不能直接加逗號。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The hotel is old, ___ the rooms are clean.",
-      "options": ["however", "therefore", "despite", "but"], "correctIndex": 3,
-      "explanation": "前面只有逗號，要用能接兩句的連接詞 but。however、therefore 前面要句點或分號；despite 後面只能接名詞。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "however",
+        "therefore",
+        "despite",
+        "but"
+      ],
+      "correctIndex": 3,
+      "explanation": "前面只有逗號，要用能接兩句的連接詞 but。however、therefore 前面要句點或分號；despite 後面只能接名詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "The train was late; ___, Mr. Wu arrived on time.",
-      "options": ["therefore", "however", "because", "so"], "correctIndex": 1,
-      "explanation": "分號加逗號，放轉折詞。車晚到人卻準時，意思相反，用 however。therefore 是因果；because、so 不放在分號和逗號中間。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "therefore",
+        "however",
+        "because",
+        "so"
+      ],
+      "correctIndex": 1,
+      "explanation": "分號加逗號，放轉折詞。車晚到人卻準時，意思相反，用 however。therefore 是因果；because、so 不放在分號和逗號中間。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "It rained all day. ___, the event was moved inside.",
-      "options": ["However", "Although", "Therefore", "Because"], "correctIndex": 2,
-      "explanation": "句點加逗號，放轉折詞。下雨所以移到室內，是因果，用 Therefore。However 是相反；Although、Because 後面不加逗號。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "However",
+        "Although",
+        "Therefore",
+        "Because"
+      ],
+      "correctIndex": 2,
+      "explanation": "句點加逗號，放轉折詞。下雨所以移到室內，是因果，用 Therefore。However 是相反；Although、Because 後面不加逗號。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Most staff agreed. The manager, ___, said no.",
-      "options": ["but", "however", "although", "so"], "correctIndex": 1,
-      "explanation": "however 也可以夾在句子中間，前後各一個逗號。but、although、so 是連接詞，不能這樣被兩個逗號夾住。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "but",
+        "however",
+        "although",
+        "so"
+      ],
+      "correctIndex": 1,
+      "explanation": "however 也可以夾在句子中間，前後各一個逗號。but、although、so 是連接詞，不能這樣被兩個逗號夾住。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "The plan is cheap. ___, it is not safe. (However / Although)",
-      "answers": ["However"],
-      "explanation": "前面是句點、後面有逗號，用 However。Although 後面不加逗號，而且要再接另一半句子才完整。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "However"
+      ],
+      "explanation": "前面是句點、後面有逗號，用 However。Although 後面不加逗號，而且要再接另一半句子才完整。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "The plan is cheap, ___ it is not safe. (however / but)",
-      "answers": ["but"],
-      "explanation": "前面只有逗號，要用連接詞 but 把兩句接起來。however 前面要句點或分號，後面還要逗號。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "but"
+      ],
+      "explanation": "前面只有逗號，要用連接詞 but 把兩句接起來。however 前面要句點或分號，後面還要逗號。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The store was closed, ___ we went home.",
-      "options": ["therefore", "however", "so", "because of"], "correctIndex": 2,
-      "explanation": "前面只有逗號，用連接詞 so（所以）。therefore、however 前面要句點或分號；because of 只能接名詞。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "therefore",
+        "however",
+        "so",
+        "because of"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面只有逗號，用連接詞 so（所以）。therefore、however 前面要句點或分號；because of 只能接名詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Our income grew this year. ___, our costs also went up.",
-      "options": ["However", "Although", "Despite", "Because"], "correctIndex": 0,
-      "explanation": "句點加逗號，放轉折詞。收入成長但成本也漲，意思相反，用 However。Although、Because 後面不加逗號，Despite 接名詞。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "However",
+        "Although",
+        "Despite",
+        "Because"
+      ],
+      "correctIndex": 0,
+      "explanation": "句點加逗號，放轉折詞。收入成長但成本也漲，意思相反，用 However。Although、Because 後面不加逗號，Despite 接名詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The printer is broken; ___, nobody can print the report.",
-      "options": ["however", "but", "although", "therefore"], "correctIndex": 3,
-      "explanation": "分號加逗號，放轉折詞。印表機壞了所以不能印，是因果，用 therefore。however 是相反；but、although 不這樣用。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "however",
+        "but",
+        "although",
+        "therefore"
+      ],
+      "correctIndex": 3,
+      "explanation": "分號加逗號，放轉折詞。印表機壞了所以不能印，是因果，用 therefore。however 是相反；but、although 不這樣用。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "___ the room is small, it is very bright.",
-      "options": ["However", "Although", "Therefore", "Despite"], "correctIndex": 1,
-      "explanation": "空格後面沒有逗號，直接接句子，後面還有另一半，用連接詞 Although。However、Therefore 後面要逗號，Despite 接名詞。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "However",
+        "Although",
+        "Therefore",
+        "Despite"
+      ],
+      "correctIndex": 1,
+      "explanation": "空格後面沒有逗號，直接接句子，後面還有另一半，用連接詞 Although。However、Therefore 後面要逗號，Despite 接名詞。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The work was hard. The team, ___, finished it early.",
-      "options": ["although", "but", "however", "despite"], "correctIndex": 2,
-      "explanation": "夾在兩個逗號中間的是 however。工作難卻提早做完，意思相反。although、but 是連接詞，despite 接名詞，都不能這樣夾。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "although",
+        "but",
+        "however",
+        "despite"
+      ],
+      "correctIndex": 2,
+      "explanation": "夾在兩個逗號中間的是 however。工作難卻提早做完，意思相反。although、but 是連接詞，despite 接名詞，都不能這樣夾。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Mr. Chen missed the bus. ___, he was late for the meeting.",
-      "options": ["However", "Therefore", "Although", "Because"], "correctIndex": 1,
-      "explanation": "句點加逗號，放轉折詞。沒搭上公車所以遲到，是因果，用 Therefore。However 是相反；Although、Because 後面不加逗號。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "However",
+        "Therefore",
+        "Although",
+        "Because"
+      ],
+      "correctIndex": 1,
+      "explanation": "句點加逗號，放轉折詞。沒搭上公車所以遲到，是因果，用 Therefore。However 是相反；Although、Because 後面不加逗號。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "The test was hard, ___ everyone passed. (but / however)",
-      "answers": ["but"],
-      "explanation": "前面只有逗號，用連接詞 but。however 前面要句點或分號。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "but"
+      ],
+      "explanation": "前面只有逗號，用連接詞 but。however 前面要句點或分號。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "Prices went up. ___, many people stopped coming. (Therefore / Because)",
-      "answers": ["Therefore"],
-      "explanation": "前面是句點、後面有逗號，用 Therefore。Because 後面不加逗號，而且要再接另一半句子。" }
+      "answers": [
+        "Therefore"
+      ],
+      "explanation": "前面是句點、後面有逗號，用 Therefore。Because 後面不加逗號，而且要再接另一半句子。"
+    }
   ]
 }

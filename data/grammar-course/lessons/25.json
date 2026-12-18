@@ -1,5 +1,7 @@
 {
-  "id": "25", "unit": "E", "title": "句中問句不倒裝",
+  "id": "25",
+  "unit": "E",
+  "title": "句中問句不倒裝",
   "rule": "句子裡的問句：疑問詞 + 主詞 + 動詞。",
   "steps": [
     "疑問詞後面先放主詞，再放動詞",
@@ -9,69 +11,266 @@
   "good": "I don't know where he lives.",
   "bad": "I don't know where does he live.",
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Do you know where ___?",
-      "options": ["does she work", "she works", "works she", "she work"], "correctIndex": 1,
-      "explanation": "where 後面先主詞再動詞：she works。does she work 是直接問句的寫法；works she 順序反了；she work 少了 s。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "does she work",
+        "she works",
+        "works she",
+        "she work"
+      ],
+      "correctIndex": 1,
+      "explanation": "where 後面先主詞再動詞：she works。does she work 是直接問句的寫法；works she 順序反了；she work 少了 s。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Please tell me what time ___.",
-      "options": ["is it", "it be", "is", "it is"], "correctIndex": 3,
-      "explanation": "what time 後面先主詞 it 再動詞 is。is it 是直接問句的順序；it be 動詞沒變化；只寫 is 少了主詞。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "is it",
+        "it be",
+        "is",
+        "it is"
+      ],
+      "correctIndex": 3,
+      "explanation": "what time 後面先主詞 it 再動詞 is。is it 是直接問句的順序；it be 動詞沒變化；只寫 is 少了主詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "I don't know ___ he will come tomorrow.",
-      "options": ["what", "who", "if", "does"], "correctIndex": 2,
-      "explanation": "「他會不會來」沒有疑問詞，用 if（是否）。後面句子已經完整，what、who 放不進去；does 後面不能接一整句。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "what",
+        "who",
+        "if",
+        "does"
+      ],
+      "correctIndex": 2,
+      "explanation": "「他會不會來」沒有疑問詞，用 if（是否）。後面句子已經完整，what、who 放不進去；does 後面不能接一整句。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Can you tell me how much ___?",
-      "options": ["this bag costs", "does this bag cost", "this bag cost", "costs this bag"], "correctIndex": 0,
-      "explanation": "how much 後面先主詞再動詞，does 拿掉，動詞自己加 s。does this bag cost 是直接問句；this bag cost 少了 s；costs this bag 順序反了。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "this bag costs",
+        "does this bag cost",
+        "this bag cost",
+        "costs this bag"
+      ],
+      "correctIndex": 0,
+      "explanation": "how much 後面先主詞再動詞，does 拿掉，動詞自己加 s。does this bag cost 是直接問句；this bag cost 少了 s；costs this bag 順序反了。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Nobody knows who ___ the window yesterday.",
-      "options": ["he broke", "broke", "breaking", "break"], "correctIndex": 1,
-      "explanation": "who 自己就是主詞，後面直接接動詞。yesterday 是過去，用 broke。he broke 多了一個主詞；breaking 不能當動詞；break 不是過去式。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "he broke",
+        "broke",
+        "breaking",
+        "break"
+      ],
+      "correctIndex": 1,
+      "explanation": "who 自己就是主詞，後面直接接動詞。yesterday 是過去，用 broke。he broke 多了一個主詞；breaking 不能當動詞；break 不是過去式。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "I wonder why ___ so late last night.",
-      "options": ["did he come home", "he comes home", "he came home", "came he home"], "correctIndex": 2,
-      "explanation": "why 後面先主詞再動詞，did 拿掉，動詞自己變過去式。did he come home 是直接問句；comes 和 last night 對不上；came he 順序反了。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "did he come home",
+        "he comes home",
+        "he came home",
+        "came he home"
+      ],
+      "correctIndex": 2,
+      "explanation": "why 後面先主詞再動詞，did 拿掉，動詞自己變過去式。did he come home 是直接問句；comes 和 last night 對不上；came he 順序反了。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "I don't know where she ___ every Sunday. (go)",
-      "answers": ["goes"],
-      "explanation": "where 後面是主詞 she 加動詞，不加 does。every Sunday 是習慣，主詞 she，動詞加 es。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "goes"
+      ],
+      "explanation": "where 後面是主詞 she 加動詞，不加 does。every Sunday 是習慣，主詞 she，動詞加 es。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "Do you remember what he ___ yesterday? (say)",
-      "answers": ["said"],
-      "explanation": "what 後面是主詞 he 加動詞，不加 did。yesterday 是過去，用過去式 said。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "said"
+      ],
+      "explanation": "what 後面是主詞 he 加動詞，不加 did。yesterday 是過去，用過去式 said。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Could you tell me where ___?",
-      "options": ["is the station", "the station is", "the station be", "does the station"], "correctIndex": 1,
-      "explanation": "where 後面先主詞再動詞：the station is。is the station 是直接問句的順序；be 沒變化；does the station 沒有動詞。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "is the station",
+        "the station is",
+        "the station be",
+        "does the station"
+      ],
+      "correctIndex": 1,
+      "explanation": "where 後面先主詞再動詞：the station is。is the station 是直接問句的順序；be 沒變化；does the station 沒有動詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "I am not sure ___ the store is open today.",
-      "options": ["what", "who", "do", "whether"], "correctIndex": 3,
-      "explanation": "「店有沒有開」沒有疑問詞，用 whether（是否）。後面句子已經完整，what、who 放不進去；do 後面不能接一整句。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "what",
+        "who",
+        "do",
+        "whether"
+      ],
+      "correctIndex": 3,
+      "explanation": "「店有沒有開」沒有疑問詞，用 whether（是否）。後面句子已經完整，what、who 放不進去；do 後面不能接一整句。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Do you know when ___?",
-      "options": ["the movie starts", "does the movie start", "starts the movie", "the movie start"], "correctIndex": 0,
-      "explanation": "when 後面先主詞再動詞，動詞自己加 s。有 does 的是直接問句的寫法；starts the movie 順序反了；the movie start 少了 s。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "the movie starts",
+        "does the movie start",
+        "starts the movie",
+        "the movie start"
+      ],
+      "correctIndex": 0,
+      "explanation": "when 後面先主詞再動詞，動詞自己加 s。有 does 的是直接問句的寫法；starts the movie 順序反了；the movie start 少了 s。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "He asked me what ___ for dinner.",
-      "options": ["did I want", "do I want", "I wanted", "wanted I"], "correctIndex": 2,
-      "explanation": "what 後面先主詞再動詞：I wanted。did I want、do I want 是直接問句的寫法；wanted I 順序反了。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "did I want",
+        "do I want",
+        "I wanted",
+        "wanted I"
+      ],
+      "correctIndex": 2,
+      "explanation": "what 後面先主詞再動詞：I wanted。did I want、do I want 是直接問句的寫法；wanted I 順序反了。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Tell me what ___ to your phone last night.",
-      "options": ["it happened", "happen", "happening", "happened"], "correctIndex": 3,
-      "explanation": "what 自己就是主詞，後面直接接動詞。last night 是過去，用 happened。it happened 多了主詞；happen 不是過去式；happening 不能當動詞。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "it happened",
+        "happen",
+        "happening",
+        "happened"
+      ],
+      "correctIndex": 3,
+      "explanation": "what 自己就是主詞，後面直接接動詞。last night 是過去，用 happened。it happened 多了主詞；happen 不是過去式；happening 不能當動詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Nobody knows why ___ so angry.",
-      "options": ["is she", "she is", "she be", "does she"], "correctIndex": 1,
-      "explanation": "why 後面先主詞再動詞：she is。is she 是直接問句的順序；she be 動詞沒變化；does she 後面不能接 angry。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "is she",
+        "she is",
+        "she be",
+        "does she"
+      ],
+      "correctIndex": 1,
+      "explanation": "why 後面先主詞再動詞：she is。is she 是直接問句的順序；she be 動詞沒變化；does she 後面不能接 angry。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "Can you tell me what time the bank ___ every day? (open)",
-      "answers": ["opens"],
-      "explanation": "what time 後面是主詞 the bank 加動詞，不加 does。every day 是習慣，動詞加 s。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "opens"
+      ],
+      "explanation": "what time 後面是主詞 the bank 加動詞，不加 does。every day 是習慣，動詞加 s。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "She asked me where I ___ those shoes last week. (buy)",
-      "answers": ["bought", "had bought"],
-      "explanation": "where 後面是主詞 I 加動詞，不加 did。last week 是過去，用過去式 bought。" }
+      "answers": [
+        "bought",
+        "had bought"
+      ],
+      "explanation": "where 後面是主詞 I 加動詞，不加 did。last week 是過去，用過去式 bought。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "Do you know＋疑問詞",
+      "pick": "疑問詞＋主詞＋動詞",
+      "ex": [
+        "Do you know where [the bank is]?",
+        "Can you tell me how [I can get] there?",
+        "I wonder what [she is doing] now.",
+        "Do you know what time [the store closes]?"
+      ]
+    },
+    {
+      "see": "疑問詞本身就是主詞（who / what）",
+      "pick": "直接接動詞，順序不用改",
+      "ex": [
+        "Do you know who [called] me?",
+        "I wonder what [is] in the box.",
+        "Tell me who [is coming] tonight.",
+        "Nobody knows what [caused] the fire."
+      ]
+    },
+    {
+      "see": "沒有疑問詞（會不會、有沒有）",
+      "pick": "if / whether＋主詞＋動詞",
+      "ex": [
+        "Ask him if [he needs] help.",
+        "Do you know if [the store is] open?",
+        "I'm not sure whether [she likes] it.",
+        "Can you check if [the printer works]?"
+      ]
+    },
+    {
+      "see": "直接問句裡有 do / does / did",
+      "pick": "拿掉它，動詞自己變",
+      "ex": [
+        "I don't know where [he lives].",
+        "Do you know what time [the bus left]?",
+        "Tell me what [you want].",
+        "I asked her why [she cried]."
+      ]
+    },
+    {
+      "see": "how old / what color 開頭",
+      "pick": "整組當疑問詞，再接主詞動詞",
+      "ex": [
+        "Do you know how old [she is]?",
+        "Tell me what color [you like].",
+        "Do you know how long [the trip takes]?",
+        "Can you tell me how far [the station is]?"
+      ]
+    }
   ]
 }

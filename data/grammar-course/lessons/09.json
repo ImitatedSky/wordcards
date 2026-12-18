@@ -10,6 +10,113 @@
   ],
   "good": "The list of items is on the desk.",
   "bad": "The list of items are on the desk.",
+  "quick": [
+    {
+      "see": "each、every、everyone 當主詞",
+      "pick": "單數：is / has / 動詞加 s",
+      "ex": [
+        "Each of the new computers [comes] with a free bag.",
+        "Everybody in our team [knows] the new rules.",
+        "Each employee [has] a key to the office.",
+        "Nobody in our office [wants] to work on Sunday.",
+        "Every one of the rooms [has] a TV."
+      ]
+    },
+    {
+      "see": "one of + 複數名詞",
+      "pick": "主詞是 one，單數動詞",
+      "ex": [
+        "One of the new workers [is] from Japan.",
+        "One of the printers [is] broken again.",
+        "One of our customers [wants] a lower price.",
+        "One of the reasons [was] the high cost."
+      ]
+    },
+    {
+      "see": "the / a number of",
+      "pick": "the 配單數；a 配複數",
+      "ex": [
+        "The number of complaints [has] dropped this year.",
+        "A number of customers [have] asked about the new price.",
+        "The number of orders from Japan [is] rising.",
+        "A number of problems [were] found in the report.",
+        "The number of workers in our company [is] about 300."
+      ]
+    },
+    {
+      "see": "V-ing 開頭當主詞",
+      "pick": "整件事算一個：單數",
+      "ex": [
+        "Answering phone calls [takes] most of my morning.",
+        "Getting enough sleep [is] important.",
+        "Checking the numbers twice [helps] us avoid mistakes.",
+        "Meeting new people [makes] her nervous."
+      ]
+    },
+    {
+      "see": "who / that 子句裡的動詞",
+      "pick": "看 who / that 前面的名詞",
+      "ex": [
+        "Customers who [buy] two items get a free gift.",
+        "The man who [lives] next to us is a doctor.",
+        "We need a printer that [works] faster.",
+        "Employees who [work] late can take a taxi home."
+      ]
+    },
+    {
+      "see": "A and B 當主詞",
+      "pick": "複數；A as well as B 看 A",
+      "ex": [
+        "The manager and his assistant [are] in a meeting.",
+        "Tom and Amy [work] in the same office.",
+        "The manager, as well as his two assistants, [is] on the way.",
+        "Mr. Lin, together with his team, [has] finished the plan.",
+        "Ms. Chen, with her two children, [is] waiting outside."
+      ]
+    },
+    {
+      "see": "either…or、neither…nor",
+      "pick": "動詞看靠近的 B",
+      "ex": [
+        "Either you or your manager [needs] to sign this form.",
+        "Neither the boss nor the workers [were] happy with the plan.",
+        "Neither the printers nor the phone [is] working today.",
+        "Either Tom or his parents [are] coming to pick him up."
+      ]
+    },
+    {
+      "see": "There is、are、has been",
+      "pick": "看後面名詞；不可數用單數",
+      "ex": [
+        "There [is] some water on the floor.",
+        "There [has] been a change in the meeting time.",
+        "There [have] been many calls from customers today.",
+        "There [is] a lot of work to do this week.",
+        "There [are] a few problems with this plan."
+      ]
+    },
+    {
+      "see": "news、information 當主詞",
+      "pick": "不可數，單數動詞",
+      "ex": [
+        "The news about the new boss [was] a surprise.",
+        "All the information on this page [is] correct.",
+        "The equipment in this room [needs] to be checked.",
+        "Your advice [was] very helpful.",
+        "The furniture in the new office [looks] great."
+      ]
+    },
+    {
+      "see": "金錢、時間、距離當主詞",
+      "pick": "當成一個量：單數",
+      "ex": [
+        "Ten dollars [is] too much for a cup of coffee.",
+        "Two hours [is] enough for this meeting.",
+        "Five kilometers [is] a long way to walk.",
+        "Three days [is] not enough time to finish it."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "l1",

@@ -1,4 +1,4 @@
-import { describe, it, expect, afterEach } from 'vitest'
+import { describe, it, expect, afterEach, vi } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { WordCardDialog } from './WordCardDialog'
@@ -54,5 +54,25 @@ describe('WordCardDialog display prefs', () => {
     const dialog = screen.getByRole('dialog', { name: '單字卡：Circumscribe' })
     expect(dialog.className).toContain('max-w-2xl')
     expect(screen.getByRole('heading', { name: 'Circumscribe' }).className).toContain('text-4xl')
+  })
+})
+
+describe('WordCardDialog 帶入字典', () => {
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('顯示字根色塊、字典音標和查字典入口，筆記裡重複的字根行拿掉', async () => {
+    const shard = { transport: ["'trænspɔ:t", 'n. 運輸', '', '', 1] }
+    vi.stubGlobal('fetch', async () => new Response(JSON.stringify(shard)))
+    const notes = '字根：trans（穿越）+ port（搬運）\n【同義詞】carry'
+    render(
+      <MemoryRouter>
+        <WordCardDialog card={newCard({ front: 'transport', back: '運輸', notes })} onClose={() => {}} />
+      </MemoryRouter>,
+    )
+    expect(await screen.findByRole('link', { name: '查字典' })).toHaveAttribute('href', '/lookup?q=transport')
+    expect(screen.getByText("/'trænspɔ:t/")).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /trans/ })).toHaveAttribute('href', '/lookup/roots?tab=prefixes&f=trans')
+    expect(screen.queryByText(/字根：/)).not.toBeInTheDocument()
+    expect(screen.getByText('【同義詞】carry')).toBeInTheDocument()
   })
 })

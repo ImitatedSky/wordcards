@@ -87,6 +87,12 @@ ECDICT 原檔 66 MB 不進 repo，要更新字典時下載 `ecdict.csv` 再跑
 [MorphyNet](https://github.com/kbatsuren/MorphyNet) 的英文衍生表產生。MorphyNet 取自 Wiktionary，
 以 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 授權，`derived.json` 也以同一授權釋出。
 
+`src/features/lookup/etymology.json`（哪些字在字源上真的來自哪個字根，擋掉 absent 被拆成 ab + sent 這類碰巧同拼法的）由
+[`tools/build-etymology.mjs`](tools/build-etymology.mjs) 從 [etymology-db](https://github.com/droher/etymology-db)
+（2023-12 版 `etymology.csv.gz`，約 140 MB，不進 repo）產生。etymology-db 的資料取自 Wiktionary，
+以 [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) 授權，`etymology.json` 也以同一授權釋出。
+重建字典或改字根表後跑 `node tools/build-etymology.mjs path/to/etymology.csv.gz`。
+
 ## 內建文法課程
 
 一課一個檔，放在 `data/grammar-course/lessons/NN.json`。改完跑 `node tools/build-grammar-course.mjs`，

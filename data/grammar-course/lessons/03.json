@@ -4,6 +4,70 @@
   "steps": ["有 be / can / will：加 not 或搬句首", "一般動詞：找 do，單數 does，過去 did", "用了 do / does / did，後面動詞用原形"],
   "good": "She doesn't eat fish.",
   "bad": "She not eat fish.",
+  "quick": [
+    {
+      "see": "有 yesterday、ago 的否定問句",
+      "pick": "did / didn't＋原形",
+      "ex": [
+        "I [didn't] sleep well last night.",
+        "[Did] you see the game yesterday?",
+        "When [did] they arrive last night?",
+        "We [didn't] go out two days ago."
+      ]
+    },
+    {
+      "see": "主詞是 he、she、it 或單數名詞",
+      "pick": "現在式用 does / doesn't",
+      "ex": [
+        "[Does] your brother play the guitar?",
+        "My cat [doesn't] like fish.",
+        "What [does] this word mean?",
+        "How often [does] the bus come?"
+      ]
+    },
+    {
+      "see": "do、does、did、didn't 後面",
+      "pick": "原形：不加 s、不加 ed",
+      "ex": [
+        "Does she [speak] Japanese?",
+        "He didn't [know] the answer.",
+        "Did they [win] the game?",
+        "Why did he [leave] early?"
+      ]
+    },
+    {
+      "see": "後面是形容詞、地點或 V-ing",
+      "pick": "用 be 的否定或問句，不用 do",
+      "ex": [
+        "[Are] you ready?",
+        "He [isn't] at home now.",
+        "[Was] the test hard?",
+        "I [wasn't] hungry, so I didn't eat.",
+        "[Is] she working today?"
+      ]
+    },
+    {
+      "see": "後面有回答（Yes, I can）",
+      "pick": "問句就用回答裡那個字",
+      "ex": [
+        "[Can] you swim? — Yes, I can.",
+        "[Will] she come? — No, she won't.",
+        "[Did] you call her? — Yes, I did.",
+        "[Is] it far? — No, it isn't.",
+        "[Have] you eaten? — Yes, I have."
+      ]
+    },
+    {
+      "see": "Who / What 後面直接是空格（問誰做）",
+      "pick": "不加 do，直接放動詞",
+      "ex": [
+        "Who [broke] the cup?",
+        "Who [wants] some cake?",
+        "What [happened] to your car?",
+        "Which bus [goes] to the airport?"
+      ]
+    }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "She ___ eat fish.",

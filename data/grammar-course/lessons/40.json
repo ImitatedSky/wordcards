@@ -1,0 +1,293 @@
+{
+  "id": "40",
+  "unit": "H",
+  "title": "過去假設和混合假設",
+  "rule": "if 講過去用 had p.p.，另一半看講過去還現在。",
+  "steps": [
+    "if 那半講過去沒發生的事：用 had p.p.",
+    "另一半講過去：助動詞 + have p.p.",
+    "另一半講現在（有 now）：would + 原形"
+  ],
+  "good": "If I had left earlier, I would have caught the train.",
+  "bad": "If I had left earlier, I will catch the train.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If he had studied harder, he ___ the exam last month.",
+      "options": [
+        "would pass",
+        "would have passed",
+        "will pass",
+        "passed"
+      ],
+      "correctIndex": 1,
+      "explanation": "if 那半是 had studied，講上個月沒發生的事，另一半用 would have passed。would pass 講現在或未來；will pass 是未來；passed 少了 would。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If I ___ about yesterday's meeting, I would have come.",
+      "options": [
+        "had known",
+        "knew",
+        "have known",
+        "know"
+      ],
+      "correctIndex": 0,
+      "explanation": "另一半是 would have come，講昨天的事，if 那半用 had known。knew 是講現在的假設；have known、know 不能配 would have。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If I had taken that job, I ___ in Tokyo now.",
+      "options": [
+        "would have lived",
+        "will live",
+        "would live",
+        "lived"
+      ],
+      "correctIndex": 2,
+      "explanation": "後面有 now，講的是現在的結果，用 would + 原形。would have lived 講過去，和 now 不合；will live 是未來；lived 少了 would。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If the bus had come on time, we ___ the meeting yesterday.",
+      "options": [
+        "could join",
+        "can join",
+        "joined",
+        "could have joined"
+      ],
+      "correctIndex": 3,
+      "explanation": "if 那半是 had come，句尾 yesterday 是過去，用 could have joined。could join、can join 講現在或未來；joined 少了 could。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "I wish I ___ harder in high school.",
+      "options": [
+        "had studied",
+        "studied",
+        "study",
+        "would study"
+      ],
+      "correctIndex": 0,
+      "explanation": "in high school 是過去的事，wish 講過去的遺憾用 had studied。studied 是講現在的願望；study 是現在式；would study 不放在 wish 後面講過去。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "If we ___ more staff last year, we would have finished the project.",
+      "options": [
+        "hired",
+        "would have hired",
+        "had hired",
+        "have hired"
+      ],
+      "correctIndex": 2,
+      "explanation": "last year 是過去，另一半是 would have finished，if 那半用 had hired。hired 是講現在的假設；would have 不放在 if 那半；have hired 不能配 last year。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "If I had known the answer, I ___ you. (will tell)",
+      "answers": [
+        "would have told",
+        "would've told"
+      ],
+      "explanation": "if 那半是 had known，講過去沒發生的事，把 will tell 改成 would have told。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "She wishes she ___ the job offer last year. (accept)",
+      "answers": [
+        "had accepted"
+      ],
+      "explanation": "last year 是過去，wish 講過去的遺憾用 had + p.p.，寫 had accepted。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If the team had worked faster, they ___ the deadline last Friday.",
+      "options": [
+        "would meet",
+        "will meet",
+        "met",
+        "would have met"
+      ],
+      "correctIndex": 3,
+      "explanation": "if 那半是 had worked，last Friday 是過去，用 would have met。would meet 講現在或未來；will meet 是未來；met 少了 would。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If I ___ the news, I would have called you last night.",
+      "options": [
+        "had heard",
+        "heard",
+        "have heard",
+        "would hear"
+      ],
+      "correctIndex": 0,
+      "explanation": "另一半是 would have called，講昨晚，if 那半用 had heard。heard 是講現在的假設；have heard 不能配 last night；would 不放在 if 那半。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If she had not missed the flight, she ___ in Paris now.",
+      "options": [
+        "would have been",
+        "will be",
+        "would be",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "句尾有 now，講現在的結果，用 would be。would have been 講過去，和 now 不合；will be 是未來；is 是事實，不是假設。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If we had left earlier this morning, we ___ the traffic.",
+      "options": [
+        "might avoid",
+        "might have avoided",
+        "may avoid",
+        "avoided"
+      ],
+      "correctIndex": 1,
+      "explanation": "if 那半是 had left，講今天早上已經過去的事，用 might have avoided。might avoid、may avoid 講現在或未來；avoided 少了 might。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "I wish you ___ me about the problem yesterday.",
+      "options": [
+        "told",
+        "had told",
+        "tell",
+        "would tell"
+      ],
+      "correctIndex": 1,
+      "explanation": "yesterday 是過去，wish 講過去的遺憾用 had told。told 是講現在的願望；tell 是現在式；would tell 是希望對方以後會做。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "If only I ___ my umbrella this morning!",
+      "options": [
+        "brought",
+        "bring",
+        "will bring",
+        "had brought"
+      ],
+      "correctIndex": 3,
+      "explanation": "If only 跟 wish 一樣，this morning 已經過去，用 had brought。brought 是講現在的願望；bring 是現在式；will bring 是未來。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "If he had checked the report last week, he ___ the mistake. (will find)",
+      "answers": [
+        "would have found",
+        "would've found"
+      ],
+      "explanation": "if 那半是 had checked，講上週沒發生的事，把 will find 改成 would have found。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "If I had gone to bed earlier, I ___ so tired now. (not be)",
+      "answers": [
+        "would not be",
+        "wouldn't be"
+      ],
+      "explanation": "句尾有 now，講現在的結果，用 would + 原形，否定寫 would not be。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "if had p.p.，另一半空格",
+      "pick": "助動詞 + have p.p.，常是 would",
+      "ex": [
+        "If she had asked, I would [have helped] her.",
+        "If we had booked early, we could [have saved] money.",
+        "If the printer had worked, I might [have finished] on time.",
+        "If you had called, we would [have waited] for you.",
+        "If he had read the email, he would not [have missed] the meeting.",
+        "If it had not rained, we could [have played] tennis."
+      ]
+    },
+    {
+      "see": "另一半是 would have p.p.",
+      "pick": "if 那半用 had p.p.，不寫 would",
+      "ex": [
+        "If I [had known] his number, I would have called him.",
+        "If you [had come] yesterday, you would have met Amy.",
+        "If the shop [had been] open, we could have bought milk.",
+        "If they [had not lost] the map, they might have found the hotel.",
+        "If she [had left] at six, she would have caught the bus."
+      ]
+    },
+    {
+      "see": "if had p.p.，另一半有 now",
+      "pick": "would / could + 原形（混合假設）",
+      "ex": [
+        "If I had taken the train, I [would be] home now.",
+        "If he had studied law, he [would be] a lawyer now.",
+        "If you had eaten lunch, you [would not feel] hungry now.",
+        "If we had fixed the roof, the room [would be] dry now.",
+        "If she had saved money, she [would not worry] so much now."
+      ]
+    },
+    {
+      "see": "if 過去式講現在，另一半有 yesterday",
+      "pick": "would / could have p.p.",
+      "ex": [
+        "If I were not so busy, I [would have gone] to the party last night.",
+        "If she spoke French, she [would have understood] the guide yesterday.",
+        "If I knew Tom well, I [would have invited] him last week.",
+        "If he were more careful, he [would not have lost] his keys yesterday."
+      ]
+    },
+    {
+      "see": "wish / If only + 過去的事",
+      "pick": "had p.p.",
+      "ex": [
+        "I wish I [had brought] a jacket yesterday.",
+        "She wishes she [had taken] the job last year.",
+        "If only we [had left] home earlier this morning!",
+        "I wish you [had told] me the truth last week.",
+        "He wishes he [had not said] that at the meeting."
+      ]
+    },
+    {
+      "see": "wish 講現在（now、這幾天）",
+      "pick": "過去式，be 用 were（第 20 課）",
+      "ex": [
+        "I wish I [were] at home now.",
+        "I wish I [knew] the answer right now.",
+        "She wishes she [had] more free time these days.",
+        "I wish my boss [were] here right now."
+      ]
+    }
+  ]
+}

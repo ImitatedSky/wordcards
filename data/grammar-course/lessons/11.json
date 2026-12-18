@@ -4,6 +4,81 @@
   "steps": ["since、so far、yet：have + p.p.", "yesterday、ago、last week：過去式", "主詞是 he / she / it 或單數名詞用 has"],
   "good": "I have worked here since 2020.",
   "bad": "I work here since 2020.",
+  "quick": [
+    {
+      "see": "since + 過去時間點",
+      "pick": "have / has + p.p.",
+      "ex": [
+        "We [have used] this system since 2021.",
+        "I [have known] Amy since we were children.",
+        "Prices [have gone] up since last year.",
+        "The shop [has been] closed since Monday."
+      ]
+    },
+    {
+      "see": "for 一段時間，但事情已經結束",
+      "pick": "過去式，不用 have",
+      "ex": [
+        "She [lived] in Tokyo for two years, and then moved home.",
+        "Last year, he [stayed] in the hospital for a month.",
+        "We [waited] for an hour yesterday.",
+        "He [was] our manager for six years, but now he works in Tokyo."
+      ]
+    },
+    {
+      "see": "ever、never、already、yet",
+      "pick": "have + p.p.，注意 p.p. 拼法",
+      "ex": [
+        "[Have] you ever been to Japan?",
+        "I haven't [seen] the new movie yet.",
+        "She has already [written] the report.",
+        "We have just [heard] the good news.",
+        "[Has] the package arrived yet?",
+        "I have never [ridden] a horse."
+      ]
+    },
+    {
+      "see": "When 問句、ago、in 2020",
+      "pick": "問「什麼時候」用過去式",
+      "ex": [
+        "When [did] you finish the report?",
+        "I [met] Mr. Wu two weeks ago.",
+        "Our team [won] the prize in 2022.",
+        "She [called] you a few minutes ago.",
+        "What time [did] the meeting end?"
+      ]
+    },
+    {
+      "see": "so far、over the past",
+      "pick": "have + p.p.",
+      "ex": [
+        "Over the past five years, the company [has grown] fast.",
+        "So far, ten people [have signed] up for the class.",
+        "Up to now, we [have had] no problems with it.",
+        "Sales [have increased] in recent years."
+      ]
+    },
+    {
+      "see": "has been to、has gone to",
+      "pick": "been 去過回來了；gone 去了還沒回",
+      "ex": [
+        "Mr. Lin isn't here. He [has gone] to Tainan.",
+        "I [have been] to Kyoto twice.",
+        "Amy [has been] to that restaurant before. She loves it.",
+        "My parents [have gone] to Japan and will be back next week."
+      ]
+    },
+    {
+      "see": "the first time、最高級…ever",
+      "pick": "後面用 have + p.p.",
+      "ex": [
+        "This is the first time I [have tried] this food.",
+        "It's the first time she [has visited] Taipei.",
+        "This is the third time he [has called] today.",
+        "It is the best movie I have ever [seen]."
+      ]
+    }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "Ms. Lee ___ here since 2019.",

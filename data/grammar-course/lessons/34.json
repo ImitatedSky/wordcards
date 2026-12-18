@@ -1,0 +1,292 @@
+{
+  "id": "34",
+  "unit": "G",
+  "title": "要求句後面用原形",
+  "rule": "建議、要求的 that 後面，考試選主詞＋原形。",
+  "steps": [
+    "前面是建議、要求、必要的 that",
+    "that + 主詞 + 原形：不加 s、不用過去式",
+    "suggest 後面直接接動作 → V-ing"
+  ],
+  "good": "The manager suggested that he take a break.",
+  "bad": "The manager suggested that he takes a break.",
+  "quick": [
+    {
+      "see": "suggest、demand that",
+      "pick": "主詞後面用原形，不加 s",
+      "ex": [
+        "I suggest that she [call] the customer first.",
+        "The boss demanded that Tom [finish] it today.",
+        "We recommend that each guest [arrive] before 3 p.m.",
+        "He asked that the meeting [start] on time.",
+        "The customer requested that we [send] a sample.",
+        "The manager proposed that we [meet] every Monday.",
+        "Ms. Lin advised that we [book] the hotel early."
+      ]
+    },
+    {
+      "see": "It is necessary that",
+      "pick": "主詞＋原形",
+      "ex": [
+        "It is necessary that he [sign] the form today.",
+        "It is vital that the numbers [be] correct.",
+        "It is essential that you [keep] this a secret.",
+        "It is important that she [rest] for a few days."
+      ]
+    },
+    {
+      "see": "要求句 + 否定或被動",
+      "pick": "not + 原形；be + p.p.",
+      "ex": [
+        "The boss asked that we [not] use our phones.",
+        "I suggest that the plan [be] changed.",
+        "It is essential that the doors [be] locked at night.",
+        "They required that the money [be] paid in cash.",
+        "The doctor recommended that he [not] go back to work yet."
+      ]
+    },
+    {
+      "see": "suggest、recommend＋動作",
+      "pick": "V-ing，不能接 to V",
+      "ex": [
+        "He suggested [meeting] at the coffee shop.",
+        "I recommend [booking] your tickets early.",
+        "Did she suggest [taking] the bus?",
+        "The guide recommends [visiting] the museum in the morning."
+      ]
+    },
+    {
+      "see": "suggestion、request that",
+      "pick": "名詞後面的 that 也用原形",
+      "ex": [
+        "Her suggestion that we [work] from home was accepted.",
+        "The request that he [leave] early was refused.",
+        "My advice is that you [take] the job.",
+        "We agreed to his demand that the office [be] closed."
+      ]
+    },
+    {
+      "see": "suggest＝顯示、insist＝堅稱事實",
+      "pick": "照正常時態，不用原形",
+      "ex": [
+        "The report suggests that prices [are] going down.",
+        "He insisted that he [was] at home that night.",
+        "Her smile suggested that she [was] happy.",
+        "The study suggests that coffee [is] good for you.",
+        "She insists that she [didn't] take the money."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The doctor suggested that Mr. Lin ___ more water.",
+      "options": [
+        "drinks",
+        "drink",
+        "drank",
+        "drinking"
+      ],
+      "correctIndex": 1,
+      "explanation": "suggest that 後面，不管主詞是誰都用原形 drink。drinks 加了 s；drank 是過去式；drinking 前面少了 be。考試這裡選原形。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Our company requires that every visitor ___ in at the front desk.",
+      "options": [
+        "signs",
+        "signed",
+        "sign",
+        "signing"
+      ],
+      "correctIndex": 2,
+      "explanation": "require that 後面用原形 sign。every visitor 是單數也不加 s，所以 signs 錯；signed 是過去式；signing 不能當動詞。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "It is essential that the report ___ finished by Monday.",
+      "options": [
+        "be",
+        "is",
+        "was",
+        "been"
+      ],
+      "correctIndex": 0,
+      "explanation": "It is essential that 後面用原形，被動就是 be + p.p.，選 be。is、was 不是原形；been 前面要有 have。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Ms. Wu suggested ___ the meeting to Friday.",
+      "options": [
+        "to move",
+        "moving",
+        "move",
+        "moved"
+      ],
+      "correctIndex": 1,
+      "explanation": "suggest 後面沒有 that 和主詞，直接接動作，用 V-ing：moving。suggest 不接 to V；move、moved 不能直接放在 suggested 後面。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The doctor recommended that she ___ coffee at night.",
+      "options": [
+        "doesn't drink",
+        "didn't drink",
+        "not drinking",
+        "not drink"
+      ],
+      "correctIndex": 3,
+      "explanation": "recommend that 後面用原形，否定直接在原形前面加 not：not drink。doesn't、didn't 都多了 do；not drinking 不能當動詞。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "It is important that every employee ___ the safety rules.",
+      "options": [
+        "follow",
+        "to follow",
+        "followed",
+        "following"
+      ],
+      "correctIndex": 0,
+      "explanation": "It is important that 後面考試選原形 follow，every employee 是單數也不加 s。to follow、following 不能當動詞；followed 是過去式。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "The teacher asked that every student ___ on time. (be)",
+      "answers": [
+        "be",
+        "should be"
+      ],
+      "explanation": "ask that 是要求，後面用原形 be，不用 is。寫 should be 也對。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "He suggested ___ a taxi because it was raining. (take)",
+      "answers": [
+        "taking"
+      ],
+      "explanation": "suggest 後面直接接動作，用 V-ing：taking。不能寫 to take。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The boss insisted that Amy ___ the meeting tomorrow.",
+      "options": [
+        "joins",
+        "join",
+        "joined",
+        "to join"
+      ],
+      "correctIndex": 1,
+      "explanation": "老闆堅持要 Amy 明天去開會，是要求，用原形 join。joins 加了 s；joined 是過去，和 tomorrow 不合；to join 不能放在主詞後面當動詞。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "It is necessary that all workers ___ safety shoes.",
+      "options": [
+        "wear",
+        "wears",
+        "wore",
+        "wearing"
+      ],
+      "correctIndex": 0,
+      "explanation": "It is necessary that 後面用原形 wear。wears 主詞是複數本來就不加 s；wore 是過去式；wearing 不能當動詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We recommend ___ your car every six months.",
+      "options": [
+        "to check",
+        "check",
+        "checking",
+        "checked"
+      ],
+      "correctIndex": 2,
+      "explanation": "recommend 後面直接接動作，用 V-ing：checking。recommend 不接 to V；check、checked 不能直接放在 recommend 後面。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The manager requested that the room ___ before the meeting.",
+      "options": [
+        "is cleaned",
+        "be cleaned",
+        "cleans",
+        "was cleaned"
+      ],
+      "correctIndex": 1,
+      "explanation": "房間是被打掃，request that 後面用原形，被動就是 be cleaned。is、was 不是原形；cleans 是房間自己打掃。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The customer demanded that the store ___ her money back.",
+      "options": [
+        "gives",
+        "gave",
+        "giving",
+        "give"
+      ],
+      "correctIndex": 3,
+      "explanation": "demand that 是要求，後面用原形 give。gives 加了 s；gave 是過去式；giving 不能當動詞。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The rule requires that employees ___ food into the meeting room.",
+      "options": [
+        "not bring",
+        "don't bring",
+        "didn't bring",
+        "not bringing"
+      ],
+      "correctIndex": 0,
+      "explanation": "require that 後面用原形，否定是 not + 原形：not bring。don't、didn't 多了 do；not bringing 不能當動詞。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "The manager recommended that Tom ___ a few days off. (take)",
+      "answers": [
+        "take",
+        "should take"
+      ],
+      "explanation": "recommend that 後面用原形 take，Tom 是單數也不加 s。寫 should take 也對。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "I suggest ___ early to avoid traffic. (leave)",
+      "answers": [
+        "leaving"
+      ],
+      "explanation": "suggest 後面直接接動作，用 V-ing：leaving。不能寫 to leave。"
+    }
+  ]
+}

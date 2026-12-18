@@ -1,5 +1,7 @@
 {
-  "id": "22", "unit": "E", "title": "what 和 where / when",
+  "id": "22",
+  "unit": "E",
+  "title": "what 和 where / when",
   "rule": "前面沒名詞 what；後面完整 where / when。",
   "steps": [
     "空格前沒名詞、後面缺主詞或受詞：what",
@@ -9,69 +11,268 @@
   "good": "This is the restaurant where we had dinner.",
   "bad": "This is the restaurant which we had dinner.",
   "questions": [
-    { "id": "l1", "pool": "learn", "type": "multiple_choice",
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "___ you said made her very angry.",
-      "options": ["What", "Which", "Where", "That"], "correctIndex": 0,
-      "explanation": "空格前沒有名詞，後面 said 又缺受詞，用 What（你說的話）。Which 前面要有名詞；Where、That 後面要完整句子。" },
-    { "id": "l2", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "What",
+        "Which",
+        "Where",
+        "That"
+      ],
+      "correctIndex": 0,
+      "explanation": "空格前沒有名詞，後面 said 又缺受詞，用 What（你說的話）。Which 前面要有名詞；Where、That 後面要完整句子。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "This is the shop ___ I buy bread every morning.",
-      "options": ["which", "what", "where", "who"], "correctIndex": 2,
-      "explanation": "前面有 the shop，後面 I buy bread 很完整，地方用 where。which 後面要缺主詞或受詞；what 前面不能有名詞；who 給人用。" },
-    { "id": "l3", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "which",
+        "what",
+        "where",
+        "who"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面有 the shop，後面 I buy bread 很完整，地方用 where。which 後面要缺主詞或受詞；what 前面不能有名詞；who 給人用。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "I still remember the day ___ we first met.",
-      "options": ["what", "where", "which", "when"], "correctIndex": 3,
-      "explanation": "前面有 the day，後面 we first met 很完整，時間用 when。where 給地方；which 後面要缺主詞或受詞；what 前面不能有名詞。" },
-    { "id": "l4", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "what",
+        "where",
+        "which",
+        "when"
+      ],
+      "correctIndex": 3,
+      "explanation": "前面有 the day，後面 we first met 很完整，時間用 when。where 給地方；which 後面要缺主詞或受詞；what 前面不能有名詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "This is the park ___ I visited last week.",
-      "options": ["where", "which", "what", "whose"], "correctIndex": 1,
-      "explanation": "visited 後面缺受詞，所以用 which。別看到地方就選 where，where 後面要完整句子；what 前面不能有名詞；whose 後面要接名詞。" },
-    { "id": "l5", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "where",
+        "which",
+        "what",
+        "whose"
+      ],
+      "correctIndex": 1,
+      "explanation": "visited 後面缺受詞，所以用 which。別看到地方就選 where，where 後面要完整句子；what 前面不能有名詞；whose 後面要接名詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "I did not hear ___ the teacher said.",
-      "options": ["that", "why", "what", "where"], "correctIndex": 2,
-      "explanation": "空格前沒有名詞，said 缺受詞，用 what（老師說的話）。that、why、where 後面都要完整句子。" },
-    { "id": "l6", "pool": "learn", "type": "multiple_choice",
+      "options": [
+        "that",
+        "why",
+        "what",
+        "where"
+      ],
+      "correctIndex": 2,
+      "explanation": "空格前沒有名詞，said 缺受詞，用 what（老師說的話）。that、why、where 後面都要完整句子。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
       "prompt": "Summer is the season ___ I like best.",
-      "options": ["when", "who", "what", "which"], "correctIndex": 3,
-      "explanation": "like 後面缺受詞，用 which。別看到時間就選 when，when 後面要完整句子；what 前面不能有名詞；who 給人用。" },
-    { "id": "l7", "pool": "learn", "type": "fill_in_blank",
+      "options": [
+        "when",
+        "who",
+        "what",
+        "which"
+      ],
+      "correctIndex": 3,
+      "explanation": "like 後面缺受詞，用 which。別看到時間就選 when，when 後面要完整句子；what 前面不能有名詞；who 給人用。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "___ I need now is a cup of coffee. (what / where / when)",
-      "answers": ["what"],
-      "explanation": "空格前沒有名詞，need 缺受詞，用 what（我需要的東西）。where、when 後面要完整句子。" },
-    { "id": "l8", "pool": "learn", "type": "fill_in_blank",
+      "answers": [
+        "what"
+      ],
+      "explanation": "空格前沒有名詞，need 缺受詞，用 what（我需要的東西）。where、when 後面要完整句子。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
       "prompt": "Sunday is the day ___ most people rest. (what / where / when)",
-      "answers": ["when", "that"],
-      "explanation": "前面有 the day，後面 most people rest 很完整，時間用 when。what 前面不能有名詞；where 給地方。" },
-    { "id": "r1", "pool": "review", "type": "multiple_choice",
+      "answers": [
+        "when",
+        "that"
+      ],
+      "explanation": "前面有 the day，後面 most people rest 很完整，時間用 when。what 前面不能有名詞；where 給地方。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "___ he told me was not true.",
-      "options": ["That", "What", "Which", "When"], "correctIndex": 1,
-      "explanation": "空格前沒有名詞，told me 後面缺受詞，用 What（他告訴我的事）。Which 前面要有名詞；That、When 後面要完整句子。" },
-    { "id": "r2", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "That",
+        "What",
+        "Which",
+        "When"
+      ],
+      "correctIndex": 1,
+      "explanation": "空格前沒有名詞，told me 後面缺受詞，用 What（他告訴我的事）。Which 前面要有名詞；That、When 後面要完整句子。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Is this the store ___ you bought your shoes?",
-      "options": ["which", "whom", "what", "where"], "correctIndex": 3,
-      "explanation": "前面有 the store，後面 you bought your shoes 很完整，地方用 where。which、whom 後面要缺受詞；what 前面不能有名詞。" },
-    { "id": "r3", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "which",
+        "whom",
+        "what",
+        "where"
+      ],
+      "correctIndex": 3,
+      "explanation": "前面有 the store，後面 you bought your shoes 很完整，地方用 where。which、whom 後面要缺受詞；what 前面不能有名詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "I will never forget the year ___ I lived in Japan.",
-      "options": ["when", "whose", "which", "where"], "correctIndex": 0,
-      "explanation": "前面有 the year，後面 I lived in Japan 很完整，時間用 when。which 後面要缺主詞或受詞；where 給地方；whose 後面要接名詞。" },
-    { "id": "r4", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "when",
+        "whose",
+        "which",
+        "where"
+      ],
+      "correctIndex": 0,
+      "explanation": "前面有 the year，後面 I lived in Japan 很完整，時間用 when。which 後面要缺主詞或受詞；where 給地方；whose 後面要接名詞。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "The thing ___ worries me most is the price.",
-      "options": ["what", "who", "that", "where"], "correctIndex": 2,
-      "explanation": "前面已經有名詞 the thing，不能用 what，用 that。who 給人用；where 後面要完整句子，這裡 worries 缺主詞。" },
-    { "id": "r5", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "what",
+        "who",
+        "that",
+        "where"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面已經有名詞 the thing，不能用 what，用 that。who 給人用；where 後面要完整句子，這裡 worries 缺主詞。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "This is the city ___ my parents love most.",
-      "options": ["where", "which", "who", "when"], "correctIndex": 1,
-      "explanation": "love 後面缺受詞，用 which。別看到地方就選 where，where、when 後面要完整句子；who 給人用。" },
-    { "id": "r6", "pool": "review", "type": "multiple_choice",
+      "options": [
+        "where",
+        "which",
+        "who",
+        "when"
+      ],
+      "correctIndex": 1,
+      "explanation": "love 後面缺受詞，用 which。別看到地方就選 where，where、when 後面要完整句子；who 給人用。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
       "prompt": "Please tell me ___ you want for your birthday.",
-      "options": ["that", "where", "when", "what"], "correctIndex": 3,
-      "explanation": "want 缺受詞，前面的 me 也不是它要說明的名詞，用 what（你想要的東西）。that、where、when 後面都要完整句子。" },
-    { "id": "r7", "pool": "review", "type": "fill_in_blank",
+      "options": [
+        "that",
+        "where",
+        "when",
+        "what"
+      ],
+      "correctIndex": 3,
+      "explanation": "want 缺受詞，前面的 me 也不是它要說明的名詞，用 what（你想要的東西）。that、where、when 後面都要完整句子。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "That is not ___ I meant. (what / where / when)",
-      "answers": ["what"],
-      "explanation": "空格前沒有名詞，meant 缺受詞，用 what（我的意思）。where、when 後面要完整句子。" },
-    { "id": "r8", "pool": "review", "type": "fill_in_blank",
+      "answers": [
+        "what"
+      ],
+      "explanation": "空格前沒有名詞，meant 缺受詞，用 what（我的意思）。where、when 後面要完整句子。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
       "prompt": "This is the room ___ we have our meetings. (what / where / when)",
-      "answers": ["where"],
-      "explanation": "前面有 the room，後面 we have our meetings 很完整，地方用 where。what 前面不能有名詞；when 給時間。" }
+      "answers": [
+        "where"
+      ],
+      "explanation": "前面有 the room，後面 we have our meetings 很完整，地方用 where。what 前面不能有名詞；when 給時間。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "地方名詞＋___＋完整句",
+      "pick": "where",
+      "ex": [
+        "This is the gym [where] I work out.",
+        "I found a park [where] we can talk.",
+        "That's the hospital [where] I was born.",
+        "We need a room [where] we can rest.",
+        "Is there a store [where] I can buy stamps?"
+      ]
+    },
+    {
+      "see": "地方名詞, ___＋缺受詞或主詞",
+      "pick": "which，不是 where",
+      "ex": [
+        "Kaohsiung, [which] I visited last year, is nice.",
+        "Taipei 101, [which] we saw at night, looked great.",
+        "The museum, [which] opened in May, is free.",
+        "Kenting, [which] my parents love, is in the south."
+      ]
+    },
+    {
+      "see": "時間名詞＋___＋完整句",
+      "pick": "when",
+      "ex": [
+        "Do you remember the night [when] we got lost?",
+        "There are days [when] nothing goes right.",
+        "I miss the days [when] we were kids.",
+        "Winter is the time [when] people get sick."
+      ]
+    },
+    {
+      "see": "句首 ___＋缺東西的句子＋is / was",
+      "pick": "What（…的東西）",
+      "ex": [
+        "[What] I want is some sleep.",
+        "[What] she cooked was delicious.",
+        "[What] you need is a good map.",
+        "[What] matters most is your health."
+      ]
+    },
+    {
+      "see": "動詞或介系詞後＋___＋缺受詞",
+      "pick": "what；前面有名詞才用 which",
+      "ex": [
+        "I'm sorry for [what] I said.",
+        "She gave me [what] I needed.",
+        "Don't believe [what] he says.",
+        "Do [what] the doctor tells you.",
+        "This is [what] I was looking for."
+      ]
+    }
   ]
 }

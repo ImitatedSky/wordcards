@@ -1,0 +1,323 @@
+{
+  "id": "44",
+  "unit": "H",
+  "title": "名詞子句和 It is … that",
+  "rule": "完整句 that，缺東西 what，是否 whether。",
+  "steps": [
+    "「是否」當主詞、在介系詞後、接 to V：whether",
+    "It is 形容詞 that＋完整句：It 是虛主詞",
+    "只拿掉 It is 和 that 還通順：強調句"
+  ],
+  "good": "Whether he will come is still unknown.",
+  "bad": "If he will come is still unknown.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ he will accept the offer is still not clear.",
+      "options": [
+        "If",
+        "Whether",
+        "What",
+        "Which"
+      ],
+      "correctIndex": 1,
+      "explanation": "「他會不會接受」放句首當主詞，只能用 Whether。If 不能當主詞；後面 he will accept the offer 很完整，What、Which 放不進去。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "It is surprising ___ he quit his job so suddenly.",
+      "options": [
+        "what",
+        "which",
+        "that",
+        "whether"
+      ],
+      "correctIndex": 2,
+      "explanation": "It is 形容詞，後面 he quit his job 很完整，用 that。It 只是代替後面那句（虛主詞）。what、which 後面要缺東西；whether 是「是否」，意思不通。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "It was Linda ___ found the mistake in the report.",
+      "options": [
+        "who",
+        "which",
+        "what",
+        "whom"
+      ],
+      "correctIndex": 0,
+      "explanation": "只拿掉 It was 和空格，Linda found the mistake 還通順，是強調句。強調人用 who（that 也可以）。which 給東西；what 前面不能有名詞；whom 不能當主詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ you need is a good rest.",
+      "options": [
+        "That",
+        "Whether",
+        "If",
+        "What"
+      ],
+      "correctIndex": 3,
+      "explanation": "前面沒名詞，need 後面缺受詞，用 What（你需要的）。That、Whether 後面要完整句；If 不能放句首當主詞。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "The fact ___ she was late again made the boss angry.",
+      "options": [
+        "whose",
+        "what",
+        "that",
+        "which"
+      ],
+      "correctIndex": 2,
+      "explanation": "she was late again 很完整，是在說明 the fact 的內容，用 that。whose 後面要接名詞；what 前面不能有名詞；which 後面要缺東西。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "It was at this station ___ they first met.",
+      "options": [
+        "where",
+        "that",
+        "which",
+        "when"
+      ],
+      "correctIndex": 1,
+      "explanation": "只拿掉 It was 和空格，At this station they first met 還通順，是強調句，地點時間都用 that。前面已經有 at，不能再用 where；which 後面要缺東西；when 給時間。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "We are still talking about ___ we should hold the party or not. (whether / if)",
+      "answers": [
+        "whether"
+      ],
+      "explanation": "介系詞 about 後面的「是否」只能用 whether，if 不能放在介系詞後面。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "It is a pity ___ you can't come to the party. (that / what / whether)",
+      "answers": [
+        "that"
+      ],
+      "explanation": "只拿掉 It is 和空格，變成 A pity you can't come，不通，所以不是強調句。It 是虛主詞，代替後面那句，用 that。what 後面要缺東西；whether 意思不通。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "She can't decide ___ to take the job or not.",
+      "options": [
+        "if",
+        "whether",
+        "what",
+        "that"
+      ],
+      "correctIndex": 1,
+      "explanation": "後面接 to V，「是否」只能用 whether。if、that 後面不能接 to V；what 後面要缺東西，take the job 不缺。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "It was the new manager ___ suggested the change.",
+      "options": [
+        "which",
+        "whose",
+        "what",
+        "who"
+      ],
+      "correctIndex": 3,
+      "explanation": "只拿掉 It was 和空格，The new manager suggested the change 還通順，是強調句，強調人用 who（that 也可以）。which 給東西；whose 後面要接名詞；what 前面不能有名詞。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ the project failed was clear to everyone.",
+      "options": [
+        "That",
+        "What",
+        "Which",
+        "If"
+      ],
+      "correctIndex": 0,
+      "explanation": "整句 the project failed 當主詞，後面很完整，用 That。What、Which 後面要缺東西；If 不能放句首當主詞。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ is necessary that we check every number twice.",
+      "options": [
+        "This",
+        "That",
+        "It",
+        "What"
+      ],
+      "correctIndex": 2,
+      "explanation": "真正的主詞是後面的 that 那句，太長放後面，前面用虛主詞 It 佔位。This、That 不能這樣佔位；What 放進去句子不通。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "His idea ___ we should work from home was accepted.",
+      "options": [
+        "which",
+        "what",
+        "that",
+        "where"
+      ],
+      "correctIndex": 2,
+      "explanation": "we should work from home 很完整，是在說明 his idea 的內容，用 that。which 後面要缺東西；what 前面不能有名詞；where 給地方。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "We discussed ___ the customer had asked for.",
+      "options": [
+        "that",
+        "whether",
+        "what",
+        "if"
+      ],
+      "correctIndex": 2,
+      "explanation": "前面沒名詞，asked for 後面缺受詞，用 what（客戶要的東西）。that、whether、if 後面都要完整句。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "It was in 2018 ___ the company moved to Taipei. (that / which / where)",
+      "answers": [
+        "that"
+      ],
+      "explanation": "只拿掉 It was 和空格，In 2018 the company moved to Taipei 還通順，是強調句，時間也用 that（前面有 in，不用 when）。which 後面要缺東西；where 給地方。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "___ to invite him is up to you. (whether / that / what)",
+      "answers": [
+        "whether"
+      ],
+      "explanation": "「要不要邀他」放句首，又接 to V，只能用 whether。that 不能接 to V；what 後面要缺東西，invite him 不缺。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "前面沒名詞，後面是完整句",
+      "pick": "that（不是 what）",
+      "ex": [
+        "[That] he is honest is clear to everyone.",
+        "I believe [that] the price will go up.",
+        "The problem is [that] we have no time.",
+        "She told me [that] the store was closed.",
+        "We all know [that] smoking is bad for you."
+      ]
+    },
+    {
+      "see": "前面沒名詞，後面缺主詞或受詞",
+      "pick": "what＝…的東西",
+      "ex": [
+        "[What] he wants is a new phone.",
+        "I can't believe [what] she bought.",
+        "This is exactly [what] I need.",
+        "Show me [what] you found in the box.",
+        "[What] happened yesterday was not your fault."
+      ]
+    },
+    {
+      "see": "「是否」在句首、介系詞後、to V 前",
+      "pick": "只能 whether，不能 if",
+      "ex": [
+        "[Whether] she likes it is not important.",
+        "We are worried about [whether] the plan will work.",
+        "I am not sure [whether] to call him.",
+        "It depends on [whether] the boss agrees.",
+        "[Whether] we win or lose does not matter."
+      ]
+    },
+    {
+      "see": "whether / if 緊接 or not",
+      "pick": "whether，不用 if",
+      "ex": [
+        "Let me know [whether] or not you can come.",
+        "Tell me [whether] or not the bus is late.",
+        "I wonder [whether] or not he got the email.",
+        "Please check [whether] or not the door is locked."
+      ]
+    },
+    {
+      "see": "___ is 形容詞 that＋完整句",
+      "pick": "It（虛主詞），不用 This / What",
+      "ex": [
+        "[It] is clear that she is upset.",
+        "[It] was lucky that nobody got hurt.",
+        "[It] is possible that the train is late.",
+        "[It] is strange that nobody called me.",
+        "[It] is sad that the shop closed."
+      ]
+    },
+    {
+      "see": "It is 形容詞或名詞 ___＋完整句",
+      "pick": "that（虛主詞句）",
+      "ex": [
+        "It is true [that] he broke the rule.",
+        "It is clear [that] we need more help.",
+        "It's a shame [that] you missed the show.",
+        "It is a good thing [that] you came early.",
+        "It was surprising [that] the shop was empty."
+      ]
+    },
+    {
+      "see": "It was＋介系詞片語＋___",
+      "pick": "強調句：地點時間也用 that",
+      "ex": [
+        "It was in Tainan [that] I grew up.",
+        "It was on Friday [that] the order arrived.",
+        "It was at the station [that] I lost my wallet.",
+        "It was by bus [that] she came to work.",
+        "It was because of the rain [that] we stayed home."
+      ]
+    },
+    {
+      "see": "the fact / news ___＋完整句",
+      "pick": "that（說明內容），不用 which",
+      "ex": [
+        "The news [that] he quit shocked us.",
+        "I like the idea [that] we work from home.",
+        "There is no proof [that] he took the money.",
+        "Despite the fact [that] it was raining, we went out.",
+        "We heard a rumor [that] the boss is leaving."
+      ]
+    },
+    {
+      "see": "That、Whether、How 子句當主詞",
+      "pick": "動詞用單數",
+      "ex": [
+        "That he left early [makes] me angry.",
+        "Whether they come or not [does] not matter.",
+        "How he did it [is] still a mystery.",
+        "Why she left [was] never clear.",
+        "When the meeting starts [depends] on the boss."
+      ]
+    }
+  ]
+}

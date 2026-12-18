@@ -1,0 +1,302 @@
+{
+  "id": "47",
+  "unit": "H",
+  "title": "分詞構句進階",
+  "rule": "動作在前用 Having p.p.；with 看受詞選分詞。",
+  "steps": [
+    "主詞自己先做完那件事：Having p.p.",
+    "with＋受詞：受詞自己做 V-ing，被做 p.p.",
+    "After / Before 後沒主詞：用 V-ing"
+  ],
+  "good": "Having finished the report, she went home.",
+  "bad": "Finished the report, she went home.",
+  "questions": [
+    {
+      "id": "l1",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ the report, she sent it to her boss.",
+      "options": [
+        "Written",
+        "Having written",
+        "Write",
+        "Having been written"
+      ],
+      "correctIndex": 1,
+      "explanation": "先寫完才寄出，主詞 she 自己寫，用 Having written。Written、Having been written 是被寫，她不是被寫的；Write 是動詞，沒有連接詞不能放。"
+    },
+    {
+      "id": "l2",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "He listened to the music with his arms ___.",
+      "options": [
+        "crossing",
+        "cross",
+        "crossed",
+        "crosses"
+      ],
+      "correctIndex": 2,
+      "explanation": "看 with 後面的 his arms，手臂是被他交叉起來的，用 crossed。crossing 是手臂自己去交叉別的東西；cross、crosses 是動詞，不能放這裡。"
+    },
+    {
+      "id": "l3",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "After ___ lunch, we went back to work.",
+      "options": [
+        "had",
+        "have",
+        "has",
+        "having"
+      ],
+      "correctIndex": 3,
+      "explanation": "After 在這裡是介系詞，後面接 V-ing：having。had、have、has 是動詞，前面又沒有主詞。"
+    },
+    {
+      "id": "l4",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "___ the movie before, I did not want to see it again.",
+      "options": [
+        "Having seen",
+        "Seeing",
+        "Seen",
+        "Have seen"
+      ],
+      "correctIndex": 0,
+      "explanation": "有 before，看電影是更早的事，用 Having seen。Seeing 是同一時間；Seen 是被看，主詞 I 不是被看的；Have seen 是動詞，沒有連接詞不能放。"
+    },
+    {
+      "id": "l5",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "With the price of oil ___, many people drive less.",
+      "options": [
+        "rose",
+        "rising",
+        "risen",
+        "rises"
+      ],
+      "correctIndex": 1,
+      "explanation": "看 with 後面的 the price，油價自己在漲，用 rising。rise 不能被做，沒有 risen 這種被動用法；rose、rises 是動詞，不能放這裡。"
+    },
+    {
+      "id": "l6",
+      "pool": "learn",
+      "type": "multiple_choice",
+      "prompt": "Not ___ the email, he missed the meeting.",
+      "options": [
+        "read",
+        "reads",
+        "having been read",
+        "having read"
+      ],
+      "correctIndex": 3,
+      "explanation": "主詞 he 自己沒讀信，信是更早的事，用 Not having read，not 放最前面。read 當 p.p. 是被讀；reads 是動詞；having been read 也是被讀。"
+    },
+    {
+      "id": "l7",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "With the work ___, we went home. (finish)",
+      "answers": [
+        "finished"
+      ],
+      "explanation": "看 with 後面的 the work，工作是被做完的，用 finished。finishing 是工作自己去完成別的東西，不通。"
+    },
+    {
+      "id": "l8",
+      "pool": "learn",
+      "type": "fill_in_blank",
+      "prompt": "Before ___ the office, please turn off the lights. (leave)",
+      "answers": [
+        "leaving"
+      ],
+      "explanation": "Before 後面沒有主詞，當介系詞用，接 V-ing：leaving。不能寫 leave 或 left。"
+    },
+    {
+      "id": "r1",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ the tickets already, we did not wait in line.",
+      "options": [
+        "Buying",
+        "Bought",
+        "Having bought",
+        "Buy"
+      ],
+      "correctIndex": 2,
+      "explanation": "有 already，買票比不用排隊更早，主詞 we 自己買，用 Having bought。Buying 是同一時間；Bought 當 p.p. 是被買；Buy 是動詞，沒有連接詞不能放。"
+    },
+    {
+      "id": "r2",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "She stood there with tears ___ down her face.",
+      "options": [
+        "ran",
+        "running",
+        "run",
+        "runs"
+      ],
+      "correctIndex": 1,
+      "explanation": "看 with 後面的 tears，眼淚自己流下來，用 running。run 當 p.p. 是被做，眼淚不會被流；ran、runs 是動詞，不能放這裡。"
+    },
+    {
+      "id": "r3",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "When ___ by the police, he told the truth.",
+      "options": [
+        "asking",
+        "ask",
+        "to ask",
+        "asked"
+      ],
+      "correctIndex": 3,
+      "explanation": "主詞 he 是被警察問的（有 by），用 asked。When 後面可以接 p.p.，不像 After / Before 只接 V-ing。asking 是他去問別人；ask 少了主詞；to ask 不能接在 When 後。"
+    },
+    {
+      "id": "r4",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "___ the last bus, I had to take a taxi.",
+      "options": [
+        "Having missed",
+        "Missed",
+        "Miss",
+        "Having been missed"
+      ],
+      "correctIndex": 0,
+      "explanation": "先錯過公車，才要搭計程車，主詞 I 自己錯過，用 Having missed。Missed、Having been missed 是被錯過；Miss 是動詞，沒有連接詞不能放。"
+    },
+    {
+      "id": "r5",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "On ___ the news, she called her mother.",
+      "options": [
+        "hear",
+        "heard",
+        "hearing",
+        "to hear"
+      ],
+      "correctIndex": 2,
+      "explanation": "On 是介系詞，後面接 V-ing，On hearing＝一聽到就。hear 是原形；heard 是被聽到；to hear 不能放介系詞後面。"
+    },
+    {
+      "id": "r6",
+      "pool": "review",
+      "type": "multiple_choice",
+      "prompt": "The meeting ___ over, we all went home.",
+      "options": [
+        "was",
+        "being",
+        "been",
+        "be"
+      ],
+      "correctIndex": 1,
+      "explanation": "逗號前主詞是 the meeting，後面是 we，主詞不同，前面留下自己的主詞，再接 being。was 會變成兩句直接用逗號相連；been、be 不能這樣用。"
+    },
+    {
+      "id": "r7",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "After ___ the contract, he felt much better. (sign)",
+      "answers": [
+        "signing",
+        "having signed"
+      ],
+      "explanation": "After 後面沒有主詞，當介系詞用，接 V-ing：signing（寫 having signed 也可以）。不能寫 signed。"
+    },
+    {
+      "id": "r8",
+      "pool": "review",
+      "type": "fill_in_blank",
+      "prompt": "Do not leave the car with the engine ___. (run)",
+      "answers": [
+        "running"
+      ],
+      "explanation": "看 with 後面的 the engine，引擎自己在運轉，用 running。run 當 p.p. 是被做，不通。"
+    }
+  ],
+  "quick": [
+    {
+      "see": "already / before / 先後兩件事",
+      "pick": "先做完的那件用 Having p.p.",
+      "ex": [
+        "[Having visited] Japan twice, she wants to try Korea.",
+        "[Having seen] the doctor already, I feel better.",
+        "[Having been] to Paris before, he was our guide.",
+        "[Having lost] my keys, I waited outside for hours.",
+        "[Having spent] all his money, he could not buy food."
+      ]
+    },
+    {
+      "see": "否定的分詞構句",
+      "pick": "Not 放最前面：Not＋V-ing",
+      "ex": [
+        "[Not] knowing the way, we asked a police officer.",
+        "[Not] having a car, she takes the bus.",
+        "[Not] wanting to wake him, I left the room.",
+        "[Not] having finished the report, he stayed late."
+      ]
+    },
+    {
+      "see": "with＋受詞＋___，受詞自己動",
+      "pick": "V-ing",
+      "ex": [
+        "He came home with his dog [following] him.",
+        "With the deadline [coming], we worked late.",
+        "She sat there with her heart [beating] fast.",
+        "With prices [going] up, we buy less.",
+        "He fell asleep with the radio [playing]."
+      ]
+    },
+    {
+      "see": "with＋受詞＋___，受詞是被做的",
+      "pick": "p.p.",
+      "ex": [
+        "He sat with his legs [crossed].",
+        "She left with the lights [turned] off.",
+        "With all the tickets [sold], the show was full.",
+        "He spoke with his eyes [closed].",
+        "With the door [locked], nobody could get in."
+      ]
+    },
+    {
+      "see": "After / Before / On＋___",
+      "pick": "介系詞後接 V-ing，不接 p.p. 或原形",
+      "ex": [
+        "After [finishing] the call, she left.",
+        "Read every line before [signing].",
+        "On [arriving] at the hotel, call me.",
+        "He left without [saying] goodbye.",
+        "Wash your hands before [eating]."
+      ]
+    },
+    {
+      "see": "連接詞＋___，主詞是被做的",
+      "pick": "p.p.（When asked、If used）",
+      "ex": [
+        "When [asked], he said nothing.",
+        "If [used] the right way, this tool is safe.",
+        "Once [opened], the milk must be kept cold.",
+        "When [compared] with last year, prices are higher.",
+        "Unless [told] otherwise, start at nine."
+      ]
+    },
+    {
+      "see": "逗號前後主詞不一樣",
+      "pick": "前面留自己的主詞：名詞＋V-ing / p.p.",
+      "ex": [
+        "The rain [having] stopped, we went out.",
+        "The weather [being] nice, we had a picnic.",
+        "Weather [permitting], we will go camping tomorrow.",
+        "All things [considered], it was a good year.",
+        "Dinner [finished], we washed the dishes."
+      ]
+    }
+  ]
+}

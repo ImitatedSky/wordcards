@@ -4,6 +4,71 @@
   "steps": ["空格後面是名詞：his / their / our", "動詞前面當主詞：he / they / we", "動詞或介系詞後面：him / them / us"],
   "good": "Mr. Wang left his umbrella in the office.",
   "bad": "Mr. Wang left him umbrella in the office.",
+  "quick": [
+    {
+      "see": "空格在句尾，後面沒有名詞",
+      "pick": "mine、yours、hers、theirs",
+      "ex": [
+        "This seat is [mine].",
+        "Our car is old, but [theirs] is new.",
+        "Your idea is better than [mine].",
+        "A friend of [mine] lives in Japan.",
+        "Whose phone is this? Is it [hers]?"
+      ]
+    },
+    {
+      "see": "主詞對自己做（hurt、enjoy、teach）",
+      "pick": "-self（himself、ourselves）",
+      "ex": [
+        "I hurt [myself] playing soccer.",
+        "We enjoyed [ourselves] at the party.",
+        "I taught [myself] to cook.",
+        "Help [yourself] to some cake.",
+        "Did Tom fix it by [himself]?"
+      ]
+    },
+    {
+      "see": "動詞或介系詞後面（含 you and ___）",
+      "pick": "me、him、us，不用 I、he、we",
+      "ex": [
+        "This gift is for you and [me].",
+        "Mr. Lee asked Amy and [me] to help.",
+        "Between you and [me], I don't like it.",
+        "Please let [us] know by Friday."
+      ]
+    },
+    {
+      "see": "its 還是 it's",
+      "pick": "後面是名詞用 its；it's＝it is",
+      "ex": [
+        "The hotel is famous for [its] food.",
+        "[It's] raining again.",
+        "The bird hurt [its] wing.",
+        "[It's] time to go home."
+      ]
+    },
+    {
+      "see": "比較句 than 後面代替前面的名詞",
+      "pick": "單數 that、複數 those",
+      "ex": [
+        "The weather here is warmer than [that] in Japan.",
+        "The price of rice is higher than [that] of bread.",
+        "The rooms on this floor are bigger than [those] upstairs.",
+        "The students in Class A are taller than [those] in Class B."
+      ]
+    },
+    {
+      "see": "同一個東西還是同一種的另一個",
+      "pick": "同一個用 it，同一種用 one / ones",
+      "ex": [
+        "I don't like this shirt. Do you have a blue [one]?",
+        "I need a pen. Do you have [one]?",
+        "I lost my key, but I found [it] later.",
+        "These apples are better than the green [ones].",
+        "Which cake do you want? The big [one]?"
+      ]
+    }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "Mr. Wang left ___ umbrella in the office.",

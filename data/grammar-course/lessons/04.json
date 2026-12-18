@@ -4,6 +4,39 @@
   "steps": ["a / the 後面要名詞，very 後面要形容詞", "名詞字尾：-tion、-ment、-ness、-ity", "形容詞：-ful、-ous、-ive；副詞：-ly"],
   "good": "Please send me the information.",
   "bad": "Please send me the informative.",
+  "quick": [
+    { "see": "-al 結尾不一定是形容詞", "pick": "proposal、arrival 是名詞",
+      "ex": [
+        "We are still waiting for the bank's [approval].",
+        "The [arrival] of the new manager is next Monday.",
+        "The customer accepted our [proposal] yesterday.",
+        "Their [refusal] to pay surprised everyone.",
+        "The [removal] of the old desks took two hours."
+      ] },
+    { "see": "-ly 結尾不一定是副詞", "pick": "friendly、costly 是形容詞",
+      "ex": [
+        "Our new boss is a [friendly] person.",
+        "Fixing the old machine would be [costly].",
+        "It is [likely] to rain this afternoon.",
+        "We had a [lovely] time at your party."
+      ] },
+    { "see": "空格當主詞，做的是人才會做的事", "pick": "選人：-er、-or、-ant、-ee",
+      "ex": [
+        "Every [applicant] must bring a photo.",
+        "Two [assistants] will help you with the forms.",
+        "The new [employees] start on Monday.",
+        "Each [player] will get a free T-shirt.",
+        "Our [visitors] can park behind the building."
+      ] },
+    { "see": "to / will / can 後面的空格", "pick": "動詞：-ize、-ify、-en 結尾",
+      "ex": [
+        "We need to [simplify] the process.",
+        "Can you [shorten] the report to two pages?",
+        "We must [strengthen] our team.",
+        "The city will [widen] this road next year.",
+        "Let's [organize] the files by date."
+      ] }
+  ],
   "questions": [
     { "id": "l1", "pool": "learn", "type": "multiple_choice",
       "prompt": "The manager made a ___ this morning.",
