@@ -4,6 +4,7 @@ import { X } from 'lucide-react'
 import { McQuestionView } from '../session/McQuestionView'
 import { FibQuestionView } from '../session/FibQuestionView'
 import type { SessionItem } from './course'
+import { FindErrorView } from './FindErrorView'
 import { useCourseSession } from './useCourseSession'
 
 type Props = {
@@ -68,7 +69,20 @@ export function CourseSession({ items, done }: Props) {
       </div>
 
       {/* key 帶位置：排回尾巴的同一題要重新掛載，輸入框才會重新聚焦 */}
-      {question.type === 'multiple_choice' ? (
+      {current.find ? (
+        <FindErrorView
+          key={state.index}
+          question={question}
+          find={current.find}
+          phase={state.phase}
+          selected={selected}
+          onSubmit={(i) => {
+            setSelected(i)
+            void submit({ kind: 'mc', optionIndex: i })
+          }}
+          onNext={goNext}
+        />
+      ) : question.type === 'multiple_choice' ? (
         <McQuestionView
           key={state.index}
           question={question}

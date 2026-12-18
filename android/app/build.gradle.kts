@@ -71,8 +71,8 @@ android {
         applicationId = "com.routina.words"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
-        versionCode = 8
-        versionName = "0.6.0"
+        versionCode = 9
+        versionName = "0.7.0"
     }
 
     sourceSets["main"].assets.srcDir(webAssetsDir)

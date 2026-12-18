@@ -13,7 +13,8 @@ export function CoursePracticePage() {
   const at = lessons.findIndex((l) => l.id === lessonId)
   const lesson = lessons[at]
   const next = lessons[at + 1]
-  const items = useMemo(() => (lesson ? buildPractice(lesson) : []), [lesson])
+  const progress = data?.progress
+  const items = useMemo(() => (lesson ? buildPractice(lesson, progress) : []), [lesson, progress])
 
   return (
     <div className="mx-auto max-w-2xl p-4 sm:p-6">

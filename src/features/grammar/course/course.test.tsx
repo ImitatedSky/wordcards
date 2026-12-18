@@ -51,14 +51,37 @@ describe('course rules', () => {
     expect(isLessonDone(lesson, { '01:r1': 'correct' })).toBe(false)
   })
 
-  it('practice is the 8 learn questions with options shuffled but the answer kept', () => {
-    const items = buildPractice(course.lessons[0])
-    expect(items.map((i) => i.key)).toEqual([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `01:l${n}`))
-    for (const [i, item] of items.entries()) {
-      const q = item.question
-      if (q.type !== 'multiple_choice') continue
-      expect([...q.options].sort()).toEqual(['a', 'b', 'c', 'd'])
-      expect(q.options[q.correctIndex]).toBe(['a', 'b', 'c', 'd'][i % 4])
+  it('practice is the 8 learn questions in random order; a done lesson draws 8 of all 16', () => {
+    const lesson = course.lessons[0]
+    const keys = buildPractice(lesson).map((i) => i.key)
+    expect([...keys].sort()).toEqual([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `01:l${n}`))
+    const again = buildPractice(lesson, learnDone('01')).map((i) => i.key)
+    expect(new Set(again).size).toBe(8)
+    expect(again.every((k) => k.startsWith('01:'))).toBe(true)
+  })
+
+  it('multiple choice comes as 4 options, right-or-wrong, or find-the-error, always with a matching answer', () => {
+    // l2：選項 a–d、答案 b、題目 '01 learn 2 ___'
+    const rand = vi.spyOn(Math, 'random')
+    try {
+      rand.mockReturnValue(0.1)
+      const mc = buildPractice(course.lessons[0]).find((i) => i.key === '01:l2')!.question
+      expect(mc.type === 'multiple_choice' && mc.options[mc.correctIndex]).toBe('b')
+
+      rand.mockReturnValue(0.6) // 判斷對錯，0.6 ≥ 0.5 填錯的選項
+      const judge = buildPractice(course.lessons[0]).find((i) => i.key === '01:l2')!.question
+      expect(judge.type === 'multiple_choice' && judge.options).toEqual(['對', '錯'])
+      expect(judge.type === 'multiple_choice' && judge.correctIndex).toBe(1)
+      expect(judge.prompt).toMatch(/^這句對嗎？\n01 learn 2 [acd]$/)
+      expect(judge.explanation).toContain('正確：01 learn 2 b')
+
+      rand.mockReturnValue(0.9)
+      const find = buildPractice(course.lessons[0]).find((i) => i.key === '01:l2')!.find!
+      expect(find.words.slice(0, 3)).toEqual(['01', 'learn', '2'])
+      expect([find.from, find.to]).toEqual([3, 4])
+      expect(['a', 'c', 'd']).toContain(find.words[3])
+    } finally {
+      rand.mockRestore()
     }
   })
 
@@ -113,7 +136,9 @@ describe('with storage', () => {
 
   it('re-queues a wrong answer and keeps the first-attempt result', async () => {
     // 兩題填空，答案都是 likes
-    const items = buildPractice(course.lessons[0]).slice(6)
+    const items = buildPractice(course.lessons[0])
+      .filter((i) => i.question.type === 'fill_in_blank')
+      .sort((a, b) => a.key.localeCompare(b.key))
     await storage.setMeta(PROGRESS_KEY, { '09:l1': 'correct' })
     const { result } = renderHook(() => useCourseSession(items), { wrapper })
 
@@ -132,6 +157,17 @@ describe('with storage', () => {
     expect(result.current.state.phase).toBe('finished')
     expect(result.current.state.first).toEqual({ '01:l7': 'incorrect', '01:l8': 'correct' })
     expect(await storage.getMeta(PROGRESS_KEY)).toEqual({ '09:l1': 'correct', '01:l7': 'incorrect', '01:l8': 'correct' })
+  })
+
+  it('find-the-error counts any word of the wrong part as correct', async () => {
+    const base = course.lessons[0].questions[0]
+    const item = { key: '01:l1', question: base, find: { words: ['She', 'have', 'been', 'here.'], from: 1, to: 3 } }
+    const { result } = renderHook(() => useCourseSession([item, { ...item, key: '01:l2' }]), { wrapper })
+    await act(() => result.current.submit({ kind: 'mc', optionIndex: 2 }))
+    expect(result.current.state.lastGrade).toBe('correct')
+    act(() => result.current.next())
+    await act(() => result.current.submit({ kind: 'mc', optionIndex: 3 }))
+    expect(result.current.state.lastGrade).toBe('incorrect')
   })
 
   it('course page shows the next unfinished lesson, the review block and ticks', async () => {

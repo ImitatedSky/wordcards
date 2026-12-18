@@ -40,7 +40,7 @@ export function McQuestionView({ question, phase, selectedIndex, onSubmit, onNex
       {revealed && (
         <div className="space-y-4">
           {question.explanation && (
-            <p className="rounded-xl bg-secondary px-4 py-3">解說：{question.explanation}</p>
+            <p className="whitespace-pre-line rounded-xl bg-secondary px-4 py-3">解說：{question.explanation}</p>
           )}
           <Button type="button" size="lg" onClick={onNext} className="w-full">
             下一題

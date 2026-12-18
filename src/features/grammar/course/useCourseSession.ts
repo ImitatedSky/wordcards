@@ -25,7 +25,13 @@ export function useCourseSession(items: SessionItem[]) {
 
   async function submit(answer: AnswerInput) {
     if (!current || state.phase !== 'prompting') return
-    const grade = gradeAnswer(current.question, answer)
+    const { find } = current
+    // 找錯題點的是第幾個字，點到錯的那段任何一個字都算對
+    const grade = find
+      ? answer.kind === 'mc' && answer.optionIndex >= find.from && answer.optionIndex < find.to
+        ? 'correct'
+        : 'incorrect'
+      : gradeAnswer(current.question, answer)
     const isFirst = !(current.key in state.first)
     setState((s) => ({
       ...s,
