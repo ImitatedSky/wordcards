@@ -2,5 +2,8 @@
 <resources>
     <style name="Theme.RoutinaWords" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/window_background</item>
+        <!-- 狀態列和手勢列底下是 App 自己的底色，圖示要跟著深淺換 -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
     </style>
 </resources>

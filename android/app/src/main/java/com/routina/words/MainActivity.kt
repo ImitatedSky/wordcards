@@ -15,9 +15,12 @@ import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
+import android.widget.FrameLayout
 import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.webkit.WebViewAssetLoader
 import androidx.webkit.WebViewClientCompat
 import org.json.JSONObject
@@ -105,7 +108,20 @@ class MainActivity : ComponentActivity() {
             .build()
 
         webView = WebView(this)
-        setContentView(webView)
+        // Android 15 起畫面會延伸到狀態列和手勢列底下。網頁沒有自己的頁首可以墊，
+        // 所以把 WebView 放進一個容器，讓容器避開系統列和鍵盤
+        val root = FrameLayout(this)
+        root.addView(webView)
+        ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
+            val bars = insets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or
+                    WindowInsetsCompat.Type.displayCutout() or
+                    WindowInsetsCompat.Type.ime()
+            )
+            view.setPadding(bars.left, bars.top, bars.right, bars.bottom)
+            WindowInsetsCompat.CONSUMED
+        }
+        setContentView(root)
 
         webView.settings.apply {
             javaScriptEnabled = true
